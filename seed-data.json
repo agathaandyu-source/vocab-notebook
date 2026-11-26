@@ -1,6 +1,6 @@
 {
   "version": 8,
-  "exportedAt": "2026-11-12T04:02:09.772Z",
+  "exportedAt": "2026-11-26T05:08:11.147Z",
   "words": [
     {
       "id": "mrgcs6d8xqakh",
@@ -890,10 +890,62 @@
       "word": "critical",
       "phonetic": "/ˈkɹɪtɪkəl/",
       "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/critical-us.mp3",
-      "meaning": "",
+      "meaning": "adj. 关键的；至关重要的；危急的；批评的；挑剔的；批判性的",
       "dateAdded": "2026-07-12T09:35:13.054Z",
-      "sentences": [],
-      "derivedWords": [],
+      "sentences": [
+        {
+          "id": "mwww9zd02jlwr",
+          "text": "Any critical defect must be fixed before go-live.",
+          "translation": "任何严重缺陷都必须在上线前修复。",
+          "usageNote": "adj. critical defect/issue 严重缺陷/关键问题（critical 是缺陷等级之一，高于 major、minor）",
+          "dateAdded": "2026-11-26T01:49:35.939Z"
+        },
+        {
+          "id": "mwww9zd08rj96",
+          "text": "Timely data backup is critical to the success of the migration.",
+          "translation": "及时备份数据对迁移成功至关重要。",
+          "usageNote": "adj. be critical to/for sth 对某事至关重要（critical + to，近义 crucial、essential）",
+          "dateAdded": "2026-11-26T01:49:35.939Z"
+        },
+        {
+          "id": "mwww9zd0vvcqn",
+          "text": "The agency was critical of the delay in submitting the report.",
+          "translation": "客户机构对报告延迟提交提出了批评。",
+          "usageNote": "adj. be critical of sb/sth 批评、不满某人或某事（of 后接对象，语气比 criticise 温和）",
+          "dateAdded": "2026-11-26T01:49:35.939Z"
+        },
+        {
+          "id": "mwww9zd0erkwt",
+          "text": "Critical thinking is an important skill for project managers.",
+          "translation": "批判性思维是项目经理的重要技能。",
+          "usageNote": "adj. critical thinking 批判性思维（理性分析、不盲从，critical 回到\"判断\"的本义）",
+          "dateAdded": "2026-11-26T01:49:35.939Z"
+        },
+        {
+          "id": "mwww9zd0536cn",
+          "text": "The patient is in critical condition.",
+          "translation": "病人病情危急。",
+          "usageNote": "adj. in critical condition 病情危急（医疗和紧急场景）",
+          "dateAdded": "2026-11-26T01:49:35.939Z"
+        }
+      ],
+      "derivedWords": [
+        {
+          "id": "mwww9zd0sbp9d",
+          "word": "critically",
+          "translation": "adv. 严重地；批判地（critically important 极其重要）"
+        },
+        {
+          "id": "mwww9zd04q8kj",
+          "word": "criticise",
+          "translation": "v. 批评；评论（英式拼写，美式 criticize）"
+        },
+        {
+          "id": "mwww9zd0n11pq",
+          "word": "criticism",
+          "translation": "n. 批评；评论"
+        }
+      ],
       "review": null,
       "learned": false,
       "learnedAt": null
@@ -2722,8 +2774,67 @@
       "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/perhaps-us.mp3",
       "meaning": "或许",
       "dateAdded": "2026-07-20T13:32:23.676Z",
-      "sentences": [],
-      "derivedWords": [],
+      "sentences": [
+        {
+          "id": "mwlfcycy33689",
+          "text": "Perhaps it will rain later, so take an umbrella.",
+          "translation": "等会儿可能会下雨，带把伞吧。",
+          "usageNote": "adv. perhaps + 句子 也许……（表示不确定，比 maybe 更正式，常放句首）",
+          "dateAdded": "2026-11-18T01:10:33.201Z"
+        },
+        {
+          "id": "mwlfcycyi9wd5",
+          "text": "Perhaps we could schedule a call with the agency to clarify the requirements.",
+          "translation": "或许我们可以和客户机构约个电话，澄清一下需求。",
+          "usageNote": "adv. Perhaps we could... 委婉提出建议（会议、客户沟通常用，语气比 We should 柔和）",
+          "dateAdded": "2026-11-18T01:10:33.201Z"
+        },
+        {
+          "id": "mwlfcycylj51t",
+          "text": "Perhaps you could share the latest version on the extranet before the meeting.",
+          "translation": "你能不能在会议前把最新版本放到外联网上？",
+          "usageNote": "adv. Perhaps you could... 委婉请求（职场礼貌说法，等于 Could you please...）",
+          "dateAdded": "2026-11-18T01:10:33.201Z"
+        },
+        {
+          "id": "mwlfcycyifkos",
+          "text": "The delay was perhaps caused by the vendor's late submission.",
+          "translation": "延期可能是供应商迟交造成的。",
+          "usageNote": "adv. perhaps + 过去原因 可能是因为……（汇报中不确定原因时的谨慎说法）",
+          "dateAdded": "2026-11-18T01:10:33.201Z"
+        },
+        {
+          "id": "mwlfcycyz40tq",
+          "text": "This is perhaps the most critical milestone in the contract.",
+          "translation": "这也许是合同中最关键的里程碑。",
+          "usageNote": "adv. perhaps the most/best + 形容词 也许是最……的（弱化语气，避免说得太绝对）",
+          "dateAdded": "2026-11-18T01:10:33.201Z"
+        },
+        {
+          "id": "mwlfcycydagaw",
+          "text": "The cost is $50,000, or perhaps a little more, subject to the final scope.",
+          "translation": "费用是五万新元，或者略多一点，以最终范围为准。",
+          "usageNote": "adv. or perhaps 或者可能（报价、预估时留有余地，常配 subject to 以……为准）",
+          "dateAdded": "2026-11-18T01:10:33.201Z"
+        }
+      ],
+      "derivedWords": [
+        {
+          "id": "mwlfcycyy8tcv",
+          "word": "maybe",
+          "translation": "adv. 也许（口语，比 perhaps 随意）"
+        },
+        {
+          "id": "mwlfcycyac4cq",
+          "word": "possibly",
+          "translation": "adv. 可能地；也许"
+        },
+        {
+          "id": "mwlfcycymm2j5",
+          "word": "perchance",
+          "translation": "adv. 或许（古旧、书面）"
+        }
+      ],
       "review": null,
       "learned": false,
       "learnedAt": null
@@ -7478,74 +7589,6 @@
       "learnedAt": null
     },
     {
-      "id": "mvgufs2yc9hf4",
-      "word": "scrutinize",
-      "phonetic": "/ˈskrutəˌnaɪz/",
-      "audio": "",
-      "meaning": "仔细审查；细查；严格检查；推敲",
-      "dateAdded": "2026-10-20T15:34:06.058Z",
-      "sentences": [
-        {
-          "id": "mvgufs2y4nnmg",
-          "text": "The auditors will scrutinize every transaction in the access logs.",
-          "translation": "审计人员会仔细审查访问日志中的每一笔记录。",
-          "usageNote": "scrutinize + 名词（仔细检查某对象，常用于审计、合规、审批场景）",
-          "dateAdded": "2026-10-20T15:34:06.058Z"
-        },
-        {
-          "id": "mvgufs2yhpgiu",
-          "text": "The CAB scrutinised the rollback plan before approving the CR.",
-          "translation": "CAB在批准该CR之前，严格审查了回滚方案。",
-          "usageNote": "scrutinise / scrutinize（英式用 -ise，美式用 -ize，新加坡英语多用英式 -ise）",
-          "dateAdded": "2026-10-20T15:34:06.058Z"
-        },
-        {
-          "id": "mvgufs2ygrmcb",
-          "text": "Every change request is subject to close scrutiny by the review board.",
-          "translation": "每一项变更请求都要接受评审委员会的严格审查。",
-          "usageNote": "close / careful / intense scrutiny（严格的审查，名词搭配）",
-          "dateAdded": "2026-10-20T15:34:06.058Z"
-        },
-        {
-          "id": "mvgufs2yodhyt",
-          "text": "The vendor's proposal came under scrutiny after the cost overrun.",
-          "translation": "成本超支之后，供应商的提案受到了严格审视。",
-          "usageNote": "come under scrutiny（受到审视、被严格检查）",
-          "dateAdded": "2026-10-20T15:34:06.058Z"
-        }
-      ],
-      "derivedWords": [
-        {
-          "id": "mvgufs2y7t8nq",
-          "word": "scrutiny",
-          "translation": "审查；细查；审视（名词）"
-        },
-        {
-          "id": "mvgufs2yd2h8l",
-          "word": "scrutinizer",
-          "translation": "审查者；细查者（较少用）"
-        },
-        {
-          "id": "mvgufs2yeh18o",
-          "word": "scrutinising",
-          "translation": "审查（现在分词，英式）"
-        },
-        {
-          "id": "mvgufs2yjqr75",
-          "word": "scrutineer",
-          "translation": "监票员；检票员（较少用，多见于选举语境）"
-        },
-        {
-          "id": "mvgufs2ys9h6u",
-          "word": "inscrutable",
-          "translation": "难以理解的；莫测高深的"
-        }
-      ],
-      "review": null,
-      "learned": false,
-      "learnedAt": null
-    },
-    {
       "id": "mvguh4xck6gjy",
       "word": "efficiency",
       "phonetic": "/ɪˈfɪʃənsi/",
@@ -8910,7 +8953,7 @@
       "word": "identify",
       "phonetic": "/aɪˈdɛntəˌfaɪ/",
       "audio": "",
-      "meaning": "识别；辨认；找出；认定；确定身份",
+      "meaning": "v. 识别；发现；确认；找出；认出；（identify with）认同；与……有关联",
       "dateAdded": "2026-10-22T14:31:48.729Z",
       "sentences": [
         {
@@ -8953,12 +8996,12 @@
         {
           "id": "mvjn3docg3eqq",
           "word": "identification",
-          "translation": "识别；身份证明；证件"
+          "translation": "n. 识别；身份证明；证件"
         },
         {
           "id": "mvjn3doc8y42c",
           "word": "identifiable",
-          "translation": "可识别的；可辨认的"
+          "translation": "adj. 可识别的；可辨认的"
         },
         {
           "id": "mvjn3doctgjl6",
@@ -8968,7 +9011,7 @@
         {
           "id": "mvjn3doc1bgaf",
           "word": "identity",
-          "translation": "身份；同一性；特性"
+          "translation": "n. 身份；同一性；特性"
         },
         {
           "id": "mvjn3docohbhh",
@@ -8989,8 +9032,8 @@
       "id": "mvnloz6ihdm56",
       "word": "remain",
       "phonetic": "/rɪˈmeɪn/",
-      "audio": "",
-      "meaning": "保持；仍然是；剩余；留下；仍未决定",
+      "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/remain-us.mp3",
+      "meaning": "v. 剩下；留下；保持；仍然；逗留；n. （复数）剩余物；遗迹",
       "dateAdded": "2026-10-25T09:03:41.849Z",
       "sentences": [
         {
@@ -9027,23 +9070,72 @@
           "translation": "请保留原始日志，审计团队会需要它们。",
           "usageNote": "注意 remain 不是\"记得\"，也不表示\"留下来做某事\"；\"留下来\"常用 stay",
           "dateAdded": "2026-10-25T09:03:41.849Z"
+        },
+        {
+          "id": "mwwvvjxmyl2wc",
+          "text": "Only two defects remain to be fixed before the UAT sign-off.",
+          "translation": "UAT 验收前只剩两个缺陷待修复。",
+          "usageNote": "v. remain to be done 还有待……（remain 作剩余讲，常用 remain to be + 过去分词，how many remain 还剩多少）",
+          "dateAdded": "2026-11-26T01:38:22.762Z"
+        },
+        {
+          "id": "mwwvvjxm8vjc4",
+          "text": "Two weeks remain before the tender submission deadline.",
+          "translation": "距离标书递交截止日期还剩两周。",
+          "usageNote": "v. 时间 + remain 还剩多少时间（主语是时间、数量；There remain two weeks 句型较书面）",
+          "dateAdded": "2026-11-26T01:38:22.762Z"
+        },
+        {
+          "id": "mwwvvjxmyecr8",
+          "text": "The remaining budget will be carried over to the next phase of the project.",
+          "translation": "剩余预算将结转到项目下一阶段。",
+          "usageNote": "adj. the remaining budget/items/tasks 剩余的预算/条目/任务（remaining 作形容词，表示\"剩下的\"，项目汇报常用）",
+          "dateAdded": "2026-11-26T01:38:22.762Z"
+        },
+        {
+          "id": "mwwvvjxmllogo",
+          "text": "The system remains stable after the patch was applied.",
+          "translation": "补丁部署后，系统依然保持稳定。",
+          "usageNote": "v. remain + adj. 保持某种状态（remain stable/calm/confidential/valid，不及物，连系动词）",
+          "dateAdded": "2026-11-26T01:38:22.762Z"
+        },
+        {
+          "id": "mwwvvjxm54q8u",
+          "text": "The issue remains unresolved despite several rounds of discussion.",
+          "translation": "尽管讨论了好几轮，问题仍未解决。",
+          "usageNote": "v. remain unresolved/unchanged/pending 仍未解决/未变/待定（进度汇报和问题清单里常用）",
+          "dateAdded": "2026-11-26T01:38:22.762Z"
+        },
+        {
+          "id": "mwwvvjxm59izh",
+          "text": "The terms of this agreement shall remain in force for a period of two years.",
+          "translation": "本协议条款在两年内保持有效。",
+          "usageNote": "v. remain in force/effect 保持有效（合同条款常用，remain valid 保持有效）",
+          "dateAdded": "2026-11-26T01:38:22.762Z"
+        },
+        {
+          "id": "mwwvvjxn3cxuy",
+          "text": "Please remain seated until the meeting ends.",
+          "translation": "请在会议结束前保持就座。",
+          "usageNote": "v. remain + 地点或姿势 留在……；保持……（remain seated/at home/in the office，较正式）",
+          "dateAdded": "2026-11-26T01:38:22.762Z"
         }
       ],
       "derivedWords": [
         {
           "id": "mvnloz6imc2k7",
           "word": "remainder",
-          "translation": "剩余部分；余数"
+          "translation": "n. 剩余部分；余数（the remainder of the budget 预算的其余部分）"
         },
         {
           "id": "mvnloz6i0w8i4",
           "word": "remaining",
-          "translation": "剩余的；尚存的"
+          "translation": "adj. 剩下的；其余的"
         },
         {
           "id": "mvnloz6ibtc7p",
           "word": "remains",
-          "translation": "遗迹；遗骸；剩余物（复数名词）"
+          "translation": "n. 遗迹；遗骸；剩余物（复数名词）"
         },
         {
           "id": "mvnloz6iao4ey",
@@ -10749,6 +10841,2281 @@
       "review": null,
       "learned": false,
       "learnedAt": null
+    },
+    {
+      "id": "mwd0zay2p6xjm",
+      "word": "hence",
+      "phonetic": "/hɛns/",
+      "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/hence-us.mp3",
+      "meaning": "adv. 因此；所以；从今以后；从此处",
+      "dateAdded": "2026-11-12T04:05:52.298Z",
+      "sentences": [
+        {
+          "id": "mwd0zay2oio7h",
+          "text": "The budget was cut; hence, the project was delayed.",
+          "translation": "预算被削减了，因此项目被推迟了。",
+          "usageNote": "adv. 因此、所以（正式，表示结果，常放句首并加逗号）",
+          "dateAdded": "2026-11-12T04:05:52.298Z"
+        },
+        {
+          "id": "mwd0zay2o57da",
+          "text": "The system is easy to use, and hence very popular.",
+          "translation": "这个系统易于使用，因此非常受欢迎。",
+          "usageNote": "and hence 因而（连接前后两部分，表示原因推出结果）",
+          "dateAdded": "2026-11-12T04:05:52.298Z"
+        },
+        {
+          "id": "mwd0zay22tx9l",
+          "text": "Hence the need for a second review.",
+          "translation": "因此才需要再做一次审查。",
+          "usageNote": "Hence + 名词 因此才有……（省略动词，书面语常见）",
+          "dateAdded": "2026-11-12T04:05:52.298Z"
+        },
+        {
+          "id": "mwd0zay27lcgv",
+          "text": "The new policy takes effect two weeks hence.",
+          "translation": "新政策两周后生效。",
+          "usageNote": "时间 + hence 从现在起……之后（较正式、略古旧）",
+          "dateAdded": "2026-11-12T04:05:52.298Z"
+        },
+        {
+          "id": "mwd0zay2xofes",
+          "text": "He lost the key, hence the delay.",
+          "translation": "他把钥匙弄丢了，所以才耽误了。",
+          "usageNote": "hence the + 名词 所以才有……（解释某个结果的原因）",
+          "dateAdded": "2026-11-12T04:05:52.298Z"
+        }
+      ],
+      "derivedWords": [
+        {
+          "id": "mwd0zay238l7i",
+          "word": "henceforth",
+          "translation": "adv. 今后；从今以后"
+        },
+        {
+          "id": "mwd0zay2qaqbc",
+          "word": "henceforward",
+          "translation": "adv. 从此以后（比 henceforth 更少见）"
+        },
+        {
+          "id": "mwd0zay2ojiuk",
+          "word": "thence",
+          "translation": "adv. 从那里；因此（古旧、书面）"
+        }
+      ],
+      "review": null,
+      "learned": false,
+      "learnedAt": null
+    },
+    {
+      "id": "mwd10xh93kcig",
+      "word": "deem",
+      "phonetic": "/dim/",
+      "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/deem-au.mp3",
+      "meaning": "v. 认为；视为；断定（较正式）",
+      "dateAdded": "2026-11-12T04:07:08.157Z",
+      "sentences": [
+        {
+          "id": "mwd10xh9wayiy",
+          "text": "The committee deems the proposal unsuitable.",
+          "translation": "委员会认为这份提案不合适。",
+          "usageNote": "v. deem sth + adj. 认为某事物怎么样（deems 是第三人称单数形式）",
+          "dateAdded": "2026-11-12T04:07:08.157Z"
+        },
+        {
+          "id": "mwd10xh92xpom",
+          "text": "The report was deemed confidential.",
+          "translation": "这份报告被视为机密。",
+          "usageNote": "v. be deemed + adj./n. 被视为……（被动语态，公文、合同常见）",
+          "dateAdded": "2026-11-12T04:07:08.157Z"
+        },
+        {
+          "id": "mwd10xh9driyj",
+          "text": "The goods shall be deemed accepted if no complaint is made within seven days.",
+          "translation": "如果七天内没有提出异议，货物将被视为已验收。",
+          "usageNote": "v. be deemed to be/have done sth 被视为、被推定为……（法律、合同用语）",
+          "dateAdded": "2026-11-12T04:07:08.157Z"
+        },
+        {
+          "id": "mwd10xh9rqjy8",
+          "text": "Please do so if you deem it necessary.",
+          "translation": "如果你认为有必要，请这样做。",
+          "usageNote": "v. deem it + adj. (to do sth) 认为（做某事）怎么样",
+          "dateAdded": "2026-11-12T04:07:08.157Z"
+        },
+        {
+          "id": "mwd10xh9eqctd",
+          "text": "The area was deemed safe for visitors.",
+          "translation": "该区域被认定对游客是安全的。",
+          "usageNote": "v. deem sth safe/appropriate/necessary 认定某事物安全/合适/必要",
+          "dateAdded": "2026-11-12T04:07:08.157Z"
+        }
+      ],
+      "derivedWords": [
+        {
+          "id": "mwd10xh9a80v9",
+          "word": "deemed",
+          "translation": "adj. 被视为的；推定的（deemed approval 视为批准）"
+        },
+        {
+          "id": "mwd10xh91amuh",
+          "word": "misdeem",
+          "translation": "v. 误判；错误地认为（较少见）"
+        },
+        {
+          "id": "mwd10xhaaxgvc",
+          "word": "esteem",
+          "translation": "v. n. 尊重；尊敬"
+        }
+      ],
+      "review": null,
+      "learned": false,
+      "learnedAt": null
+    },
+    {
+      "id": "mwd11moqcaja1",
+      "word": "treatment",
+      "phonetic": "/ˈtritmənt/",
+      "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/treatment-us.mp3",
+      "meaning": "n. 治疗；疗法；对待；待遇；处理；处理方法",
+      "dateAdded": "2026-11-12T04:07:40.826Z",
+      "sentences": [
+        {
+          "id": "mwd11morlhztq",
+          "text": "She is receiving treatment for a knee injury.",
+          "translation": "她正在接受膝盖受伤的治疗。",
+          "usageNote": "n. receive/undergo treatment 接受治疗（不可数；a treatment 指一种疗法）",
+          "dateAdded": "2026-11-12T04:07:40.826Z"
+        },
+        {
+          "id": "mwd11mor4vq5o",
+          "text": "The new treatment has shown promising results.",
+          "translation": "这种新疗法已显示出可喜的效果。",
+          "usageNote": "n. a treatment for sth 针对某病的疗法",
+          "dateAdded": "2026-11-12T04:07:40.826Z"
+        },
+        {
+          "id": "mwd11morfz1yr",
+          "text": "The prisoners complained about their harsh treatment.",
+          "translation": "囚犯们抱怨受到了苛刻的对待。",
+          "usageNote": "n. treatment of sb 对某人的对待（常配 fair/unfair/harsh treatment）",
+          "dateAdded": "2026-11-12T04:07:40.826Z"
+        },
+        {
+          "id": "mwd11morwguj8",
+          "text": "Employees expect equal treatment regardless of rank.",
+          "translation": "员工期望不论职位高低都受到平等对待。",
+          "usageNote": "n. equal/preferential treatment 平等/优惠待遇",
+          "dateAdded": "2026-11-12T04:07:40.826Z"
+        },
+        {
+          "id": "mwd11morid8kw",
+          "text": "Wastewater must go through treatment before being released.",
+          "translation": "废水排放前必须经过处理。",
+          "usageNote": "n. water/waste treatment 水/废物处理（工程、环保场景）",
+          "dateAdded": "2026-11-12T04:07:40.826Z"
+        },
+        {
+          "id": "mwd11mor56ov0",
+          "text": "The road surface needs a protective treatment every few years.",
+          "translation": "路面每隔几年需要做一次防护处理。",
+          "usageNote": "n. surface/chemical treatment 表面/化学处理（养护、材料场景）",
+          "dateAdded": "2026-11-12T04:07:40.826Z"
+        }
+      ],
+      "derivedWords": [
+        {
+          "id": "mwd11morujzeu",
+          "word": "treat",
+          "translation": "v. 治疗；对待；处理；招待"
+        },
+        {
+          "id": "mwd11morafzlo",
+          "word": "treatable",
+          "translation": "adj. 可治疗的；可处理的"
+        },
+        {
+          "id": "mwd11moreynhu",
+          "word": "mistreatment",
+          "translation": "n. 虐待；不当对待"
+        }
+      ],
+      "review": null,
+      "learned": false,
+      "learnedAt": null
+    },
+    {
+      "id": "mwd12w1pqtvwv",
+      "word": "mark",
+      "phonetic": "/mɑrk/",
+      "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/mark-us.mp3",
+      "meaning": "n. 节点；标记；记号；分数；痕迹；v. 标记；打分；纪念",
+      "dateAdded": "2026-11-12T04:08:39.612Z",
+      "sentences": [
+        {
+          "id": "mwd12w1pgs0a5",
+          "text": "The auto dereg job will check whether the account has reached the one year mark.",
+          "translation": "自动注销任务会检查该账户是否已满一年。",
+          "usageNote": "n. the one year/six month mark 满一年/半年的节点（指时间进程中的某个点）",
+          "dateAdded": "2026-11-12T04:08:39.612Z"
+        },
+        {
+          "id": "mwd12w1pkxtjn",
+          "text": "He passed the halfway mark of the race.",
+          "translation": "他跑过了比赛的中点。",
+          "usageNote": "n. the halfway/100 mark 中点/100 这个关口（指数量或进度上的界限）",
+          "dateAdded": "2026-11-12T04:08:39.612Z"
+        },
+        {
+          "id": "mwd12w1pjixjg",
+          "text": "There is a dirty mark on the screen.",
+          "translation": "屏幕上有一块脏印。",
+          "usageNote": "n. 污迹；痕迹；印记",
+          "dateAdded": "2026-11-12T04:08:39.612Z"
+        },
+        {
+          "id": "mwd12w1p1eahq",
+          "text": "She got full marks in the English test.",
+          "translation": "她英语考试得了满分。",
+          "usageNote": "n. marks 分数（英式；美式多用 grade/score）",
+          "dateAdded": "2026-11-12T04:08:39.612Z"
+        },
+        {
+          "id": "mwd12w1pszvpl",
+          "text": "Please mark the correct answer with a tick.",
+          "translation": "请用勾标出正确答案。",
+          "usageNote": "v. mark sth 标记、标出某物",
+          "dateAdded": "2026-11-12T04:08:39.612Z"
+        },
+        {
+          "id": "mwd12w1p4gqiy",
+          "text": "The company held an event to mark its tenth anniversary.",
+          "translation": "公司举办活动来纪念成立十周年。",
+          "usageNote": "v. mark an occasion/anniversary 纪念某个场合/周年",
+          "dateAdded": "2026-11-12T04:08:39.612Z"
+        }
+      ],
+      "derivedWords": [
+        {
+          "id": "mwd12w1pfbaep",
+          "word": "marked",
+          "translation": "adj. 明显的；显著的"
+        },
+        {
+          "id": "mwd12w1pd74d2",
+          "word": "marker",
+          "translation": "n. 标记笔；标志；标记物"
+        },
+        {
+          "id": "mwd12w1plldta",
+          "word": "remark",
+          "translation": "n. v. 评论；说起"
+        }
+      ],
+      "review": null,
+      "learned": false,
+      "learnedAt": null
+    },
+    {
+      "id": "mwetasfscqkal",
+      "word": "permanent",
+      "phonetic": "/ˈpɝmənənt/",
+      "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/permanent-us.mp3",
+      "meaning": "adj. 永久的；长期的；固定的；n. 烫发",
+      "dateAdded": "2026-11-13T10:06:23.607Z",
+      "sentences": [
+        {
+          "id": "mwetasfsyamju",
+          "text": "He finally got a permanent position at the company.",
+          "translation": "他终于在公司拿到了正式职位。",
+          "usageNote": "adj. permanent job/position/staff 长期职位/正式员工（区别于 temporary、contract）",
+          "dateAdded": "2026-11-13T10:06:23.607Z"
+        },
+        {
+          "id": "mwetasfs55a9w",
+          "text": "Please provide your permanent address.",
+          "translation": "请提供你的永久地址。",
+          "usageNote": "adj. permanent address 永久地址",
+          "dateAdded": "2026-11-13T10:06:23.607Z"
+        },
+        {
+          "id": "mwetasfse85ar",
+          "text": "The accident caused permanent damage to his hearing.",
+          "translation": "这次事故对他的听力造成了永久性损伤。",
+          "usageNote": "adj. permanent damage/injury 永久性损害/伤害（强调无法恢复）",
+          "dateAdded": "2026-11-13T10:06:23.607Z"
+        },
+        {
+          "id": "mwetasfsg5e58",
+          "text": "The bridge is a permanent structure, not a temporary one.",
+          "translation": "这座桥是永久性建筑，不是临时的。",
+          "usageNote": "adj. permanent structure/fixture 永久性建筑/固定装置",
+          "dateAdded": "2026-11-13T10:06:23.607Z"
+        },
+        {
+          "id": "mwetasfscpt9c",
+          "text": "The company holds a permanent license, whereas competitors need annual renewals.",
+          "translation": "这家公司持有永久许可，而竞争对手需要每年续期。",
+          "usageNote": "adj. permanent vs perpetual 都可修饰许可，perpetual 更强调永久有效、无需续期",
+          "dateAdded": "2026-11-13T10:06:23.607Z"
+        },
+        {
+          "id": "mwetasfsvcjk4",
+          "text": "Financial records must be retained for seven years, while the signed contract is kept permanently.",
+          "translation": "财务记录需保留七年，已签署的合同则永久保存。",
+          "usageNote": "adj. permanent retention/records 永久保存/永久档案（形容文件保留时间用 permanent，不用 perpetual；没设期限可用 indefinitely 无限期）",
+          "dateAdded": "2026-11-13T10:06:23.607Z"
+        }
+      ],
+      "derivedWords": [
+        {
+          "id": "mwetasfspvjib",
+          "word": "permanently",
+          "translation": "adv. 永久地；长期地"
+        },
+        {
+          "id": "mwetasfschfke",
+          "word": "permanence",
+          "translation": "n. 永久性；持久"
+        },
+        {
+          "id": "mwetasfs0pnld",
+          "word": "impermanent",
+          "translation": "adj. 非永久的；短暂的"
+        }
+      ],
+      "review": null,
+      "learned": false,
+      "learnedAt": null
+    },
+    {
+      "id": "mwetbiwefgwoj",
+      "word": "perpetual",
+      "phonetic": "/pɚˈpɛtʃuəl/",
+      "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/perpetual-us.mp3",
+      "meaning": "adj. 永久的；永恒的；持续不断的；无休止的；终身的",
+      "dateAdded": "2026-11-13T10:06:57.902Z",
+      "sentences": [
+        {
+          "id": "mwetbiwe9vnye",
+          "text": "The company was granted a perpetual license to use the software.",
+          "translation": "公司获得了该软件的永久使用许可。",
+          "usageNote": "adj. perpetual license 永久许可（区别于按年续订的 subscription）",
+          "dateAdded": "2026-11-13T10:06:57.902Z"
+        },
+        {
+          "id": "mwetbiwedi8av",
+          "text": "The island is covered in perpetual snow.",
+          "translation": "这座岛终年被积雪覆盖。",
+          "usageNote": "adj. perpetual snow/motion 终年不化的雪/永动（形容永不停止的状态）",
+          "dateAdded": "2026-11-13T10:06:57.902Z"
+        },
+        {
+          "id": "mwetbiwet18g4",
+          "text": "I'm tired of his perpetual complaints.",
+          "translation": "我受够了他没完没了的抱怨。",
+          "usageNote": "adj. perpetual complaints/noise 没完没了的抱怨/噪音（带不满语气）",
+          "dateAdded": "2026-11-13T10:06:57.902Z"
+        },
+        {
+          "id": "mwetbiwe6tssr",
+          "text": "She lived in perpetual fear of losing her job.",
+          "translation": "她一直活在失业的恐惧中。",
+          "usageNote": "in perpetual fear/doubt 长期处于恐惧/怀疑中",
+          "dateAdded": "2026-11-13T10:06:57.902Z"
+        },
+        {
+          "id": "mwetbiweqgbtx",
+          "text": "The fund provides support in perpetuity.",
+          "translation": "该基金永久提供资助。",
+          "usageNote": "in perpetuity 永久地（法律、合同、财务用语，常见于 perpetual 的名词形式）",
+          "dateAdded": "2026-11-13T10:06:57.902Z"
+        }
+      ],
+      "derivedWords": [
+        {
+          "id": "mwetbiwe3irsb",
+          "word": "perpetually",
+          "translation": "adv. 永久地；不断地"
+        },
+        {
+          "id": "mwetbiwew2ag6",
+          "word": "perpetuate",
+          "translation": "v. 使永久存在；使持续"
+        },
+        {
+          "id": "mwetbiwet9tu1",
+          "word": "perpetuity",
+          "translation": "n. 永久；永续"
+        }
+      ],
+      "review": null,
+      "learned": false,
+      "learnedAt": null
+    },
+    {
+      "id": "mwetjx7qrela3",
+      "word": "sense",
+      "phonetic": "/sɛns/",
+      "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/sense-us.mp3",
+      "meaning": "n. 感觉；官能；意识；理智；道理；意义；预感；v. 感觉到；察觉；预感到；（设备）检测",
+      "dateAdded": "2026-11-13T10:13:29.702Z",
+      "sentences": [
+        {
+          "id": "mwetjx7qa1d1y",
+          "text": "Dogs have a keen sense of smell.",
+          "translation": "狗的嗅觉很灵敏。",
+          "usageNote": "n. sense of smell/sight/hearing 嗅觉/视觉/听觉（五感之一）",
+          "dateAdded": "2026-11-13T10:13:29.702Z"
+        },
+        {
+          "id": "mwetjx7qe4ysp",
+          "text": "She has a strong sense of responsibility.",
+          "translation": "她有很强的责任感。",
+          "usageNote": "n. a sense of + 名词 ……感（sense of humour 幽默感，sense of direction 方向感）",
+          "dateAdded": "2026-11-13T10:13:29.702Z"
+        },
+        {
+          "id": "mwetjx7qc812u",
+          "text": "It makes sense to back up the files before the migration.",
+          "translation": "迁移前先备份文件是合理的。",
+          "usageNote": "v. make sense 有道理；说得通（make sense of sth 弄懂某事）",
+          "dateAdded": "2026-11-13T10:13:29.702Z"
+        },
+        {
+          "id": "mwetjx7qj5vh9",
+          "text": "He had the good sense to ask for help early.",
+          "translation": "他很明智，及早寻求了帮助。",
+          "usageNote": "n. common sense 常识；good sense 明智、理智",
+          "dateAdded": "2026-11-13T10:13:29.702Z"
+        },
+        {
+          "id": "mwetjx7qtorda",
+          "text": "The word has several different senses in this dictionary.",
+          "translation": "这个词在这本词典里有好几个不同的含义。",
+          "usageNote": "n. in the sense of / in a sense 在……意义上；从某种意义上说",
+          "dateAdded": "2026-11-13T10:13:29.702Z"
+        },
+        {
+          "id": "mwetjx7qq0wk9",
+          "text": "The sensor can sense when someone enters the room.",
+          "translation": "传感器能检测到有人进入房间。",
+          "usageNote": "v. sense sth 检测到某事物（设备）",
+          "dateAdded": "2026-11-13T10:13:29.702Z"
+        },
+        {
+          "id": "mwetjx7q6r8ea",
+          "text": "She sensed that something was wrong the moment she walked into the room.",
+          "translation": "她一走进房间就察觉到有些不对劲。",
+          "usageNote": "v. sense that + 从句 察觉到、隐约感觉到……（凭直觉，不一定有证据）",
+          "dateAdded": "2026-11-13T10:13:29.702Z"
+        },
+        {
+          "id": "mwetjx7q6yu7e",
+          "text": "He sensed danger and quietly left the meeting.",
+          "translation": "他预感到有危险，悄悄离开了会议。",
+          "usageNote": "v. sense danger/trouble/tension 预感到危险/麻烦/紧张气氛",
+          "dateAdded": "2026-11-13T10:13:29.702Z"
+        },
+        {
+          "id": "mwetjx7queme0",
+          "text": "I sensed a shift in the mood of the negotiation.",
+          "translation": "我察觉到谈判的气氛发生了变化。",
+          "usageNote": "v. sense a change/shift in sth 察觉到某事物发生了变化",
+          "dateAdded": "2026-11-13T10:13:29.702Z"
+        },
+        {
+          "id": "mwetjx7q3anms",
+          "text": "There was a growing sense of unease among the staff.",
+          "translation": "员工之间逐渐弥漫着一种不安的情绪。",
+          "usageNote": "n. a sense of unease/foreboding/dread 不安/不祥的预感/恐惧感",
+          "dateAdded": "2026-11-13T10:13:29.702Z"
+        }
+      ],
+      "derivedWords": [
+        {
+          "id": "mwetjx7rcs7sq",
+          "word": "sensible",
+          "translation": "adj. 明智的；合理的"
+        },
+        {
+          "id": "mwetjx7rjkqaq",
+          "word": "sensitive",
+          "translation": "adj. 敏感的；灵敏的；机密的"
+        },
+        {
+          "id": "mwetjx7r9280l",
+          "word": "sensor",
+          "translation": "n. 传感器"
+        }
+      ],
+      "review": null,
+      "learned": false,
+      "learnedAt": null
+    },
+    {
+      "id": "mwllg35h6q4l3",
+      "word": "further to",
+      "phonetic": "/ˈfɝðɚ tu/",
+      "audio": "",
+      "meaning": "prep. 继……之后；关于；承接（正式邮件、公文用语）；further to that 除此之外",
+      "dateAdded": "2026-11-18T04:00:57.077Z",
+      "sentences": [
+        {
+          "id": "mwllg35if4hwu",
+          "text": "Further to our discussion this morning, please find the revised timeline attached.",
+          "translation": "继今早的讨论之后，请查收附件中修订后的时间表。",
+          "usageNote": "further to our discussion/call/meeting 继我们的讨论/电话/会议之后（邮件开头最常见）",
+          "dateAdded": "2026-11-18T04:00:57.077Z"
+        },
+        {
+          "id": "mwllg35i5lq32",
+          "text": "Further to your email dated 10 November, we would like to seek clarification on the scope of works.",
+          "translation": "关于您 11 月 10 日的邮件，我们想就工程范围寻求澄清。",
+          "usageNote": "further to your email/letter dated + 日期 关于您某日的邮件/来函（政府往来常带日期，seek clarification 寻求澄清）",
+          "dateAdded": "2026-11-18T04:00:57.077Z"
+        },
+        {
+          "id": "mwllg35iibhci",
+          "text": "Further to the tender clarification, the agency has extended the submission deadline to 5 December.",
+          "translation": "根据投标澄清的结果，客户机构已将递交截止日期延长至 12 月 5 日。",
+          "usageNote": "further to the clarification/addendum 根据澄清/补充文件（标书场景）",
+          "dateAdded": "2026-11-18T04:00:57.077Z"
+        },
+        {
+          "id": "mwllg35ic9j3x",
+          "text": "Further to the UAT session last Friday, we have logged all defects in the tracker.",
+          "translation": "继上周五的 UAT 会议后，我们已把所有缺陷登记在跟踪表里。",
+          "usageNote": "further to the UAT session/review 继 UAT/评审之后（项目汇报，log defects 登记缺陷）",
+          "dateAdded": "2026-11-18T04:00:57.077Z"
+        },
+        {
+          "id": "mwllg35ip4t7t",
+          "text": "Further to the above, kindly confirm the payment milestone by end of this week.",
+          "translation": "基于以上所述，请在本周末前确认付款里程碑。",
+          "usageNote": "further to the above 基于以上所述（邮件中承接上文提出请求）",
+          "dateAdded": "2026-11-18T04:00:57.077Z"
+        },
+        {
+          "id": "mwllg35ihth1r",
+          "text": "Further to that, we would also like to propose a follow-up workshop.",
+          "translation": "除此之外，我们还想提议开一次后续工作坊。",
+          "usageNote": "further to that 除此之外；此外（引出补充内容，较正式）",
+          "dateAdded": "2026-11-18T04:00:57.077Z"
+        }
+      ],
+      "derivedWords": [
+        {
+          "id": "mwllg35inp434",
+          "word": "with reference to",
+          "translation": "prep. 关于（比 further to 更正式，常用于信函）"
+        },
+        {
+          "id": "mwllg35ipnbqg",
+          "word": "following up on",
+          "translation": "v. 跟进（比 further to 口语，适合同事间邮件）"
+        },
+        {
+          "id": "mwllg35ik47cj",
+          "word": "furthermore",
+          "translation": "adv. 此外；而且（连接句子，不能像 further to 那样接名词"
+        }
+      ],
+      "review": null,
+      "learned": false,
+      "learnedAt": null
+    },
+    {
+      "id": "mwm08uwpr1b2i",
+      "word": "apply",
+      "phonetic": "/əˈplaɪ/",
+      "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/apply-1-us.mp3",
+      "meaning": "v. 申请；适用；应用；涂抹；施加",
+      "dateAdded": "2026-11-18T10:55:14.041Z",
+      "sentences": [
+        {
+          "id": "mwm08uwpaqehm",
+          "text": "We applied to the agency for an extension of the submission deadline.",
+          "translation": "我们向客户机构申请延长递交截止日期。",
+          "usageNote": "v. apply to sb/sth for sth 向某人或某机构申请某物（apply to + 对象，for + 所申请的东西）",
+          "dateAdded": "2026-11-18T10:55:14.041Z"
+        },
+        {
+          "id": "mwm08uwphtaje",
+          "text": "The same evaluation criteria will apply to all vendors.",
+          "translation": "同样的评审标准适用于所有供应商。",
+          "usageNote": "v. apply to sb/sth 适用于某人或某事（不及物，主语是规则、条款、政策）",
+          "dateAdded": "2026-11-18T10:55:14.041Z"
+        },
+        {
+          "id": "mwm08uwp7s9nv",
+          "text": "Please apply the latest patch to the UAT environment before the test starts.",
+          "translation": "请在测试开始前，把最新补丁部署到 UAT 环境。",
+          "usageNote": "v. apply sth to sth 把某物应用到某物上（apply a patch/fix/change to sth，IT 项目常见）",
+          "dateAdded": "2026-11-18T10:55:14.041Z"
+        },
+        {
+          "id": "mwm08uwpqvawr",
+          "text": "The late payment penalty is applied to invoices overdue by more than 30 days.",
+          "translation": "逾期超过 30 天的发票会被收取滞纳金。",
+          "usageNote": "v. be applied to sth 被适用于某物（合同、条款中的被动用法）",
+          "dateAdded": "2026-11-18T10:55:14.041Z"
+        },
+        {
+          "id": "mwm08uwphfs18",
+          "text": "The agency decided to apply the same approach to the other roads.",
+          "translation": "客户机构决定把同样的做法用到其他道路上。",
+          "usageNote": "v. apply an approach/method/rule to sth 把方法或规则用到某事上（不说 apply for）",
+          "dateAdded": "2026-11-18T10:55:14.041Z"
+        },
+        {
+          "id": "mwm08uwply65j",
+          "text": "Apply a thin layer of sealant to the cracked surface.",
+          "translation": "在开裂的路面上涂一层薄薄的密封剂。",
+          "usageNote": "v. apply sth to sth 涂抹、施加（养护、材料场景）",
+          "dateAdded": "2026-11-18T10:55:14.041Z"
+        },
+        {
+          "id": "mwm0amdxm7y71",
+          "text": "She applied for a project manager position at the agency.",
+          "translation": "她申请了该机构的项目经理职位。",
+          "usageNote": "v. apply for a job/position 申请职位（apply to 公司，apply for 职位）",
+          "dateAdded": "2026-11-18T10:56:36.308Z"
+        },
+        {
+          "id": "mwm0amdxb4okb",
+          "text": "The vendor applied for a waiver of the late submission penalty.",
+          "translation": "供应商申请豁免逾期递交的罚款。",
+          "usageNote": "v. apply for a waiver/exemption 申请豁免（合同、采购场景）",
+          "dateAdded": "2026-11-18T10:56:36.308Z"
+        },
+        {
+          "id": "mwm0amdxcubtj",
+          "text": "Staff must apply for leave through the HR portal at least three days in advance.",
+          "translation": "员工必须至少提前三天通过人力资源系统申请休假。",
+          "usageNote": "v. apply for leave 申请休假（新加坡办公室口语也说 apply leave，正式写 apply for leave）",
+          "dateAdded": "2026-11-18T10:56:36.308Z"
+        },
+        {
+          "id": "mwm0amdx2r443",
+          "text": "The company has applied for a government grant to develop the AI inspection system.",
+          "translation": "公司已申请政府资助，用于开发 AI 巡检系统。",
+          "usageNote": "v. apply for a grant/funding 申请政府资助（新加坡常见 Enterprise Singapore、IMDA 等资助申请）",
+          "dateAdded": "2026-11-18T10:56:36.308Z"
+        },
+        {
+          "id": "mwm0amdxz0ml3",
+          "text": "Please apply for system access through the agency's extranet before the UAT starts.",
+          "translation": "请在 UAT 开始前，通过客户机构的外联网申请系统访问权限。",
+          "usageNote": "v. apply for access/a pass/a permit 申请访问权限/通行证/许可（政府项目常见）",
+          "dateAdded": "2026-11-18T10:56:36.308Z"
+        }
+      ],
+      "derivedWords": [
+        {
+          "id": "mwm08uwp4qwu8",
+          "word": "applicable",
+          "translation": "adj. 适用的（applicable to sth 适用于某事，合同常见）"
+        },
+        {
+          "id": "mwm08uwp5zu5c",
+          "word": "application",
+          "translation": "n. 申请；应用；涂抹"
+        },
+        {
+          "id": "mwm08uwp0pg8g",
+          "word": "applicant",
+          "translation": "n. 申请人"
+        }
+      ],
+      "review": null,
+      "learned": false,
+      "learnedAt": null
+    },
+    {
+      "id": "mwm0eazntlgvy",
+      "word": "since",
+      "phonetic": "/sɪns/",
+      "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/since-us.mp3",
+      "meaning": "conj. 既然；鉴于；自从；prep. 自……以来；adv. 此后",
+      "dateAdded": "2026-11-18T10:59:28.162Z",
+      "sentences": [
+        {
+          "id": "mwm0eaznu69vj",
+          "text": "Since DOS1 blocks the road tax renewal, we want to test whether the dereg can still go through.",
+          "translation": "既然 DOS1 会阻止路税续缴，我们想测试注销是否仍能通过。",
+          "usageNote": "conj. since + 已知事实, 结论 既然……（原因是对方已知的事实，放句首，比 because 更强调已知）",
+          "dateAdded": "2026-11-18T10:59:28.162Z"
+        },
+        {
+          "id": "mwm0eaznfeo3x",
+          "text": "Since the agency has extended the deadline, we can submit the proposal next week.",
+          "translation": "既然客户机构已延长截止日期，我们可以下周再递交标书。",
+          "usageNote": "conj. Since + 句子, we can/should... 鉴于……我们可以/应该……（邮件、会议里常见）",
+          "dateAdded": "2026-11-18T10:59:28.162Z"
+        },
+        {
+          "id": "mwm0eazn4q5u9",
+          "text": "Since the defect is not critical, we can fix it after the UAT.",
+          "translation": "既然这个缺陷不严重，我们可以在 UAT 之后再修复。",
+          "usageNote": "conj. since + 原因 既然（与 because 区别：because 强调新信息，since 强调双方已知的原因）",
+          "dateAdded": "2026-11-18T10:59:28.162Z"
+        },
+        {
+          "id": "mwm0eaznfxd1k",
+          "text": "We have not received any update from the vendor since last Friday.",
+          "translation": "自上周五以来，我们没有收到供应商的任何更新。",
+          "usageNote": "conj./prep. since + 时间点 自……以来（主句常用现在完成时，如 have not received）",
+          "dateAdded": "2026-11-18T10:59:28.162Z"
+        },
+        {
+          "id": "mwm0eaznl6cbd",
+          "text": "The system has been running smoothly since the patch was applied.",
+          "translation": "补丁部署后，系统一直运行顺畅。",
+          "usageNote": "conj. since + 过去时句子 自从……以来（主句现在完成时，从句一般过去时）",
+          "dateAdded": "2026-11-18T10:59:28.162Z"
+        },
+        {
+          "id": "mwm0eaznkb92w",
+          "text": "The account was closed in March, and we have not heard from the customer since.",
+          "translation": "账户三月份已被注销，此后我们再没有客户的消息。",
+          "usageNote": "adv. since 此后；从那以后（放句末，常与 ever since 连用）",
+          "dateAdded": "2026-11-18T10:59:28.162Z"
+        }
+      ],
+      "derivedWords": [
+        {
+          "id": "mwm0eaznuf19u",
+          "word": "ever since",
+          "translation": "adv./conj. 自从那以后"
+        },
+        {
+          "id": "mwm0eazncekxj",
+          "word": "as",
+          "translation": "conj. 由于（也可表原因，比 since 更口语）"
+        },
+        {
+          "id": "mwm0eaznir5x0",
+          "word": "given that",
+          "translation": "conj. 鉴于（比 since 更正式，合同、公文常用）"
+        }
+      ],
+      "review": null,
+      "learned": false,
+      "learnedAt": null
+    },
+    {
+      "id": "mwm0tbfsd8vyg",
+      "word": "couple",
+      "phonetic": "/ˈkʌpəl/",
+      "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/couple-us.mp3",
+      "meaning": "n. 一对；几个；夫妻；情侣；v. 结合；连接；使同时进行；（技术）耦合",
+      "dateAdded": "2026-11-18T11:11:08.583Z",
+      "sentences": [
+        {
+          "id": "mwm0tbfsc4s1t",
+          "text": "We have a couple of open defects to clarify with the agency before the UAT sign-off.",
+          "translation": "UAT 签收之前，我们还有几个未关闭的缺陷要和客户机构澄清。",
+          "usageNote": "n. a couple of + 复数名词 几个；两三个（口语常指不确定的少数，不一定正好是两个）",
+          "dateAdded": "2026-11-18T11:11:08.583Z"
+        },
+        {
+          "id": "mwm0tbfssinjw",
+          "text": "The couple applied for a BTO flat through HDB.",
+          "translation": "这对夫妻通过建屋局申请了一套预购组屋。",
+          "usageNote": "n. a couple 一对夫妻或情侣（新加坡常见场景：BTO、HDB 申请）",
+          "dateAdded": "2026-11-18T11:11:08.583Z"
+        },
+        {
+          "id": "mwm0tbfs8lbm4",
+          "text": "The agency wants to couple the dereg with the road tax renewal in a single transaction.",
+          "translation": "客户机构希望把注销和路税续缴合并在一笔交易里完成。",
+          "usageNote": "v. couple A with B 把 A 和 B 结合起来、一起处理（聊天中常简写为 couple，如 dereg couple renew road tax）",
+          "dateAdded": "2026-11-18T11:11:08.583Z"
+        },
+        {
+          "id": "mwm0tbfstdc6u",
+          "text": "The project delay, coupled with the manpower shortage, pushed the go-live date to January.",
+          "translation": "项目延期，再加上人手不足，把上线日期推到了一月。",
+          "usageNote": "v. A, coupled with B, ... A 加上 B（过去分词作状语，表示叠加因素，汇报和邮件里常用）",
+          "dateAdded": "2026-11-18T11:11:08.583Z"
+        },
+        {
+          "id": "mwm0tbfsocxve",
+          "text": "Costs are expected to rise, coupled with stricter requirements from the agency.",
+          "translation": "预计成本会上升，加上客户机构的要求更严格。",
+          "usageNote": "v. be coupled with sth 伴随着、再加上某事（被动形式，比 combined with 更书面）",
+          "dateAdded": "2026-11-18T11:11:08.583Z"
+        },
+        {
+          "id": "mwm0tbfsff4xg",
+          "text": "The two modules are tightly coupled, so any change will affect both.",
+          "translation": "这两个模块高度耦合，任何改动都会影响两边。",
+          "usageNote": "v. be tightly/loosely coupled （系统、模块）紧密/松散耦合（IT 技术用语，对应名词 coupling）",
+          "dateAdded": "2026-11-18T11:11:08.583Z"
+        }
+      ],
+      "derivedWords": [
+        {
+          "id": "mwm0tbfsihb1w",
+          "word": "coupling",
+          "translation": "n. 耦合；连接；联轴器"
+        },
+        {
+          "id": "mwm0tbfs56z0r",
+          "word": "coupled",
+          "translation": "adj. 结合的；耦合的"
+        },
+        {
+          "id": "mwm0tbfsu5zw1",
+          "word": "decouple",
+          "translation": "v. 解耦；使分离（IT 架构常用，如 decouple the front end from the back end）"
+        }
+      ],
+      "review": null,
+      "learned": false,
+      "learnedAt": null
+    },
+    {
+      "id": "mwmtrbibyym0j",
+      "word": "through",
+      "phonetic": "/θru/",
+      "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/through-1-us.mp3",
+      "meaning": "prep. 穿过；通过（渠道、方式）；凭借；从头到尾；因为；（美式）到……为止；adv. 穿过；彻底；完成；adj. 直达的；完成的",
+      "dateAdded": "2026-11-19T00:41:24.227Z",
+      "sentences": [
+        {
+          "id": "mwmtrbic2xpjl",
+          "text": "Please submit the request through the agency's extranet.",
+          "translation": "请通过客户机构的外联网提交申请。",
+          "usageNote": "prep. through + 渠道/系统 通过某渠道或系统（through the portal/extranet/email，最常见的职场用法）",
+          "dateAdded": "2026-11-19T00:41:24.227Z"
+        },
+        {
+          "id": "mwmtrbic060x5",
+          "text": "We learned about the change through an email from the agency.",
+          "translation": "我们是通过客户机构的一封邮件得知这项变更的。",
+          "usageNote": "prep. learn/hear about sth through sth 通过某途径得知（through 强调途径或手段）",
+          "dateAdded": "2026-11-19T00:41:24.227Z"
+        },
+        {
+          "id": "mwmtrbichv3rm",
+          "text": "The transaction went through successfully after the patch was applied.",
+          "translation": "补丁部署后，这笔交易成功通过了。",
+          "usageNote": "v. go through 顺利通过；被批准；go through sth 仔细检查、逐项过一遍（截图里的 pass through 是类似用法，指交易能否走完）",
+          "dateAdded": "2026-11-19T00:41:24.227Z"
+        },
+        {
+          "id": "mwmtrbicq3n0g",
+          "text": "Let's go through the test cases one by one before the UAT starts.",
+          "translation": "UAT 开始前，我们把测试用例逐条过一遍。",
+          "usageNote": "v. go through sth 逐项检查、过一遍（会议、评审常用）",
+          "dateAdded": "2026-11-19T00:41:24.227Z"
+        },
+        {
+          "id": "mwmtrbicttw8m",
+          "text": "The project runs through to March next year.",
+          "translation": "该项目一直持续到明年三月。",
+          "usageNote": "prep./adv. through to + 时间 一直到（强调持续的整段时间）",
+          "dateAdded": "2026-11-19T00:41:24.227Z"
+        },
+        {
+          "id": "mwmtrbicf4ff2",
+          "text": "The office is open Monday through Friday.",
+          "translation": "办公室周一至周五开放。",
+          "usageNote": "prep. Monday through Friday 周一至周五（美式，含周五；英式、新加坡更常说 Monday to Friday）",
+          "dateAdded": "2026-11-19T00:41:24.227Z"
+        },
+        {
+          "id": "mwmtrbic9fn0i",
+          "text": "We are through with the first round of testing.",
+          "translation": "我们已经完成了第一轮测试。",
+          "usageNote": "adj. be through with sth 完成某事；结束某事（口语）",
+          "dateAdded": "2026-11-19T00:41:24.227Z"
+        }
+      ],
+      "derivedWords": [
+        {
+          "id": "mwmtrbic313ru",
+          "word": "throughout",
+          "translation": "prep. 贯穿；遍及（throughout the project 在整个项目期间）"
+        },
+        {
+          "id": "mwmtrbicklhl6",
+          "word": "throughput",
+          "translation": "n. 吞吐量；产出量"
+        },
+        {
+          "id": "mwmtrbicus1ob",
+          "word": "breakthrough",
+          "translation": "n. 突破；重大进展"
+        }
+      ],
+      "review": null,
+      "learned": false,
+      "learnedAt": null
+    },
+    {
+      "id": "mwrmxzfyhwdzf",
+      "word": "absorb",
+      "phonetic": "/əbˈzɔrb/",
+      "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/absorb-us.mp3",
+      "meaning": "v. 吸收；吸引（注意力）；使全神贯注；承担（费用）；消化（信息）；使并入",
+      "dateAdded": "2026-11-22T09:29:28.750Z",
+      "sentences": [
+        {
+          "id": "mwrmxzfybrwbd",
+          "text": "He was fully absorbed in the world of classical poetry.",
+          "translation": "他完全沉浸在古典诗词的世界里。",
+          "usageNote": "v. be absorbed in sth 全神贯注于某事（be absorbed in + 事物，强调完全投入，被动形式）",
+          "dateAdded": "2026-11-22T09:29:28.750Z"
+        },
+        {
+          "id": "mwrmxzfycq8jn",
+          "text": "The students were so absorbed in the video project that they forgot about lunch.",
+          "translation": "学生们太专注于视频项目，连午饭都忘了。",
+          "usageNote": "v. be absorbed in sth 沉浸在某事中（absorbed 后面接 in，不是 on 或 at）",
+          "dateAdded": "2026-11-22T09:29:28.750Z"
+        },
+        {
+          "id": "mwrmxzfyx9yer",
+          "text": "The sponge quickly absorbs water.",
+          "translation": "海绵能迅速吸水。",
+          "usageNote": "v. absorb sth 吸收（水、热、光、声音，本义，absorb 和 absorption 常用于材料和科学场景）",
+          "dateAdded": "2026-11-22T09:29:28.750Z"
+        },
+        {
+          "id": "mwrmxzfy8z7a2",
+          "text": "The vendor will absorb the additional cost caused by the delay.",
+          "translation": "供应商将承担延期造成的额外费用。",
+          "usageNote": "v. absorb the cost 承担费用（合同、报价谈判常用，指自行消化成本，不转嫁给对方）",
+          "dateAdded": "2026-11-22T09:29:28.750Z"
+        },
+        {
+          "id": "mwrmxzfyf3u6h",
+          "text": "It takes time for new officers to absorb all the information about the system.",
+          "translation": "新来的官员需要时间消化系统相关的所有信息。",
+          "usageNote": "v. absorb information 消化、吸收信息（学习或培训场景，比 understand 更强调理解并记住）",
+          "dateAdded": "2026-11-22T09:29:28.750Z"
+        },
+        {
+          "id": "mwrmxzfy1r4uf",
+          "text": "The smaller company was absorbed into a larger group last year.",
+          "translation": "这家小公司去年被并入了一个更大的集团。",
+          "usageNote": "v. be absorbed into sth 被并入某组织（公司、机构合并重组场景",
+          "dateAdded": "2026-11-22T09:29:28.750Z"
+        }
+      ],
+      "derivedWords": [],
+      "review": null,
+      "learned": false,
+      "learnedAt": null
+    },
+    {
+      "id": "mwrnhfn64p850",
+      "word": "inspire",
+      "phonetic": "/ˌɪnsˈpaɪr/",
+      "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/inspire-uk.mp3",
+      "meaning": "v. 激励；鼓舞；启发；给予灵感；唤起（感情）；使产生（信心、敬意）",
+      "dateAdded": "2026-11-22T09:44:36.210Z",
+      "sentences": [
+        {
+          "id": "mwrnhfn6ylxge",
+          "text": "She turns to poetry to connect with ancient poets, whose deep ideas and true emotions always inspire her.",
+          "translation": "她通过诗歌与古代诗人对话，诗人们深刻的思想和真挚的情感总是激励着她。",
+          "usageNote": "v. inspire sb 激励、启发某人（主语是事物或人，宾语是被激励的人，whose ... inspire her 是定语从句）",
+          "dateAdded": "2026-11-22T09:44:36.210Z"
+        },
+        {
+          "id": "mwrnhfn6ienbj",
+          "text": "The minister's speech inspired the officers to embrace digital transformation.",
+          "translation": "部长的讲话激励官员们积极拥抱数字化转型。",
+          "usageNote": "v. inspire sb to do sth 激励某人去做某事（政府讲话、公司全员大会常用）",
+          "dateAdded": "2026-11-22T09:44:36.210Z"
+        },
+        {
+          "id": "mwrnhfn6kjh3y",
+          "text": "Her kindness inspired confidence in the whole team.",
+          "translation": "她的善意让整个团队充满了信心。",
+          "usageNote": "v. inspire confidence/trust/respect 唤起信心/信任/敬意（inspire + 抽象名词，让别人产生某种感受）",
+          "dateAdded": "2026-11-22T09:44:36.210Z"
+        },
+        {
+          "id": "mwrnhfn66hahp",
+          "text": "The project was inspired by similar systems used in Japan and Korea.",
+          "translation": "这个项目的灵感来自日本和韩国使用的类似系统。",
+          "usageNote": "v. be inspired by sth 受……启发；灵感来自……（方案介绍、标书背景常用，也可写 inspired by）",
+          "dateAdded": "2026-11-22T09:44:36.210Z"
+        },
+        {
+          "id": "mwrnhfn6w156z",
+          "text": "Inspired b",
+          "translation": "",
+          "usageNote": "",
+          "dateAdded": "2026-11-22T09:44:36.210Z"
+        }
+      ],
+      "derivedWords": [],
+      "review": null,
+      "learned": false,
+      "learnedAt": null
+    },
+    {
+      "id": "mwrnluenip27f",
+      "word": "strength",
+      "phonetic": "/strɛŋkθ/",
+      "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/strength-us.mp3",
+      "meaning": "n. 力量；体力；精神力量；实力；强度；优势；长处",
+      "dateAdded": "2026-11-22T09:48:01.967Z",
+      "sentences": [
+        {
+          "id": "mwrnlueojt6xw",
+          "text": "During the challenging final year of high school, she found strength in Wang Wei's poem Song of an Old General.",
+          "translation": "在充满挑战的高中最后一年，她从王维的《老将行》中找到了力量。",
+          "usageNote": "n. find strength in sth 从某事中获得力量（strength 在这里指精神上的力量和支撑，find/draw strength from sth 也可以）",
+          "dateAdded": "2026-11-22T09:48:01.967Z"
+        },
+        {
+          "id": "mwrnlueoyigy8",
+          "text": "Regular exercise builds muscle strength and improves stamina.",
+          "translation": "经常锻炼能增强肌肉力量，提高耐力。",
+          "usageNote": "n. physical/muscle strength 体力/肌肉力量（strength 本义，健身和体能场景）",
+          "dateAdded": "2026-11-22T09:48:01.967Z"
+        },
+        {
+          "id": "mwrnlueohsyj6",
+          "text": "One of our key strengths is our experience in AI-powered inspection for transport infrastructure.",
+          "translation": "我们的主要优势之一，是在交通基础设施 AI 巡检方面的经验。",
+          "usageNote": "n. key/main strength 主要优势（标书的 strengths and weaknesses 分析、面试自我介绍常用，复数 strengths 指多个优点）",
+          "dateAdded": "2026-11-22T09:48:01.967Z"
+        },
+        {
+          "id": "mwrnlueo6dj1v",
+          "text": "The team has the strength to deliver the project on tight timelines.",
+          "translation": "团队有实力在紧迫的时间表内交付项目。",
+          "usageNote": "n. have the strength to do sth 有实力做某事（强调能力和资源）",
+          "dateAdded": "2026-11-22T09:48:01.967Z"
+        },
+        {
+          "id": "mwrnlueo02c9k",
+          "text": "The strength of the road surface depends on the quality of the materials.",
+          "translation": "路面的强度取决于材料的质量。",
+          "usageNote": "n. the strength of sth 某物的强度（工程、材料场景，tensile strength 抗拉强度）",
+          "dateAdded": "2026-11-22T09:48:01.967Z"
+        },
+        {
+          "id": "mwrnlueoxlolt",
+          "text": "We need to build on our strengths and address our weaknesses.",
+          "translation": "我们需要发挥自己的优势，并解决不足之处。",
+          "usageNote": "n. strengths and weaknesses 优势与不足（SWOT 分析、绩效评估常用，play to one's strengths 发挥长处）",
+          "dateAdded": "2026-11-22T09:48:01.967Z"
+        },
+        {
+          "id": "mwrnlueom5w90",
+          "text": "The agency expressed strength of feeling about the delay.",
+          "translation": "客户机构对这次延误表达了强烈的不满。",
+          "usageNote": "n. strength of feeling/opinion 强烈的感受/观点（较书面，指情绪或态度的强烈程度）",
+          "dateAdded": "2026-11-22T09:48:01.967Z"
+        }
+      ],
+      "derivedWords": [
+        {
+          "id": "mwrnlueookzkx",
+          "word": "strong",
+          "translation": "adj. 强的；强壮的；坚定的"
+        },
+        {
+          "id": "mwrnlueow9iln",
+          "word": "strengthen",
+          "translation": "v. 加强；巩固；增强（strengthen the relationship 巩固关系）"
+        },
+        {
+          "id": "mwrnlueojpcbf",
+          "word": "strongly",
+          "translation": "adv. 强烈地；坚定地（strongly recommend 强烈建议）"
+        }
+      ],
+      "review": null,
+      "learned": false,
+      "learnedAt": null
+    },
+    {
+      "id": "mwrogec3c9x36",
+      "word": "belief",
+      "phonetic": "/bɪˈlif/",
+      "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/belief-us.mp3",
+      "meaning": "n. 信念；信仰；看法；相信；（对某事的）信心",
+      "dateAdded": "2026-11-22T10:11:47.475Z",
+      "sentences": [
+        {
+          "id": "mwrogec3oiq4k",
+          "text": "Their original ideas guide me to form my own beliefs while accepting different values.",
+          "translation": "他们原创的思想引导我形成自己的信念，同时接纳不同的价值观。",
+          "usageNote": "n. form/hold beliefs 形成/持有信念（belief 指一个人认为是真的东西，beliefs 复数指一套信念）",
+          "dateAdded": "2026-11-22T10:11:47.475Z"
+        },
+        {
+          "id": "mwrogec3bs3ta",
+          "text": "Everyone has the right to hold their own religious beliefs.",
+          "translation": "每个人都有权持有自己的宗教信仰。",
+          "usageNote": "n. religious/political beliefs 宗教信仰/政治信念（belief 作信仰讲时，常与 religious 搭配）",
+          "dateAdded": "2026-11-22T10:11:47.475Z"
+        },
+        {
+          "id": "mwrogec3x2ljw",
+          "text": "It is a common belief that more testing leads to fewer defects after go-live.",
+          "translation": "人们普遍认为，测试越多，上线后的缺陷就越少。",
+          "usageNote": "n. a common/widespread belief 普遍看法（It is a common belief that... 引出大家的普遍想法，报告和文章常用）",
+          "dateAdded": "2026-11-22T10:11:47.475Z"
+        },
+        {
+          "id": "mwrogec3wyx3v",
+          "text": "There is a growing belief within the agency that digital services should be available around the clock.",
+          "translation": "客户机构内部越来越多人认为，数字服务应该全天候提供。",
+          "usageNote": "n. a growing belief that... 越来越多人相信……（会议和政策文件里描述趋势常用）",
+          "dateAdded": "2026-11-22T10:11:47.475Z"
+        },
+        {
+          "id": "mwrogec3w06tz",
+          "text": "We have every belief that the team can deliver the project on time.",
+          "translation": "我们完全相信团队能够按时交付项目。",
+          "usageNote": "n. have belief in sb/sth 对某人或某事有信心（belief in + 对象，也说 have faith in）",
+          "dateAdded": "2026-11-22T10:11:47.475Z"
+        },
+        {
+          "id": "mwrogec3gdumq",
+          "text": "The decision was made in the belief that it would reduce costs.",
+          "translation": "做出这个决定是出于它能降低成本的想法。",
+          "usageNote": "n. in the belief that... 出于……的想法（正式表达，说明做某事的依据，较书面）",
+          "dateAdded": "2026-11-22T10:11:47.475Z"
+        },
+        {
+          "id": "mwrogec3kvvsh",
+          "text": "Contrary to popular belief, regular maintenance saves mo",
+          "translation": "",
+          "usageNote": "",
+          "dateAdded": "2026-11-22T10:11:47.475Z"
+        }
+      ],
+      "derivedWords": [],
+      "review": null,
+      "learned": false,
+      "learnedAt": null
+    },
+    {
+      "id": "mwroqbbe94650",
+      "word": "trend",
+      "phonetic": "/trɛnd/",
+      "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/trend-uk.mp3",
+      "meaning": "n. 趋势；走向；潮流；时尚；热门话题；v. 趋向；（社交媒体上）成为热门",
+      "dateAdded": "2026-11-22T10:19:30.122Z",
+      "sentences": [
+        {
+          "id": "mwroqbbeyw50k",
+          "text": "Unlike most classmates attracted to pop idols and online trends, she takes little interest in the products of the digital age.",
+          "translation": "与大多数被流行偶像和网络潮流吸引的同学不同，她对数字时代的产品兴趣不大。",
+          "usageNote": "n. online/social media trends 网络潮流/社交媒体热点（指一时流行的东西，可数名词）",
+          "dateAdded": "2026-11-22T10:19:30.122Z"
+        },
+        {
+          "id": "mwroqbbe6ciuo",
+          "text": "The data shows an upward trend in the number of road defects reported this year.",
+          "translation": "数据显示，今年上报的路面缺陷数量呈上升趋势。",
+          "usageNote": "n. an upward/downward trend 上升/下降趋势（trend in sth 某方面的趋势；报告、汇报里描述数据变化最常用）",
+          "dateAdded": "2026-11-22T10:19:30.122Z"
+        },
+        {
+          "id": "mwroqbbe4l7g4",
+          "text": "Based on the trend over the past three years, maintenance costs will continue to rise.",
+          "translation": "根据过去三年的趋势，养护成本将继续上升。",
+          "usageNote": "n. based on the trend 根据趋势（trend analysis 趋势分析，标书和项目汇报常用）",
+          "dateAdded": "2026-11-22T10:19:30.122Z"
+        },
+        {
+          "id": "mwroqbbe02c64",
+          "text": "We are monitoring industry trends in AI-powered asset inspection.",
+          "translation": "我们正在关注 AI 资产巡检领域的行业动向。",
+          "usageNote": "n. industry/market trends 行业/市场趋势（follow/monitor trends 关注趋势，政府采购和商业分析常见）",
+          "dateAdded": "2026-11-22T10:19:30.122Z"
+        },
+        {
+          "id": "mwroqbbepqzjo",
+          "text": "The agency is keen to follow the global trend towards smart and sustainable transport.",
+          "translation": "客户机构很想顺应全球智慧和可持续交通的趋势。",
+          "usageNote": "n. the trend towards sth 朝向某方向的趋势（follow the trend 顺应趋势，set the trend 引领潮流）",
+          "dateAdded": "2026-11-22T10:19:30.122Z"
+        },
+        {
+          "id": "mwroqbbe8zryz",
+          "text": "The topic has been trending on social media since this morning.",
+          "translation": "这个话题从今天早上起就在社交媒体上成为热门。",
+          "usageNote": "v. be trending 正在成为热门（trending 作动词，指社交媒体上的热门话题，trending topic 热门话题）",
+          "dateAdded": "2026-11-22T10:19:30.122Z"
+        },
+        {
+          "id": "mwroqbbe4srw2",
+          "text": "Fuel prices have been trending down for the past few months.",
+          "translation": "燃油价格过去几个月一直呈下降趋势。",
+          "usageNote": "v. trend up/down 呈上升/下降趋势（动词用法，财务和数据报告里常见）",
+          "dateAdded": "2026-11-22T10:19:30.122Z"
+        }
+      ],
+      "derivedWords": [
+        {
+          "id": "mwroqbbe0rp5j",
+          "word": "trendy",
+          "translation": "adj. 时髦的；流行的（口语，略带随意）"
+        },
+        {
+          "id": "mwroqbbe7dffa",
+          "word": "trendsetter",
+          "translation": "n. 引领潮流的人"
+        },
+        {
+          "id": "mwroqbbef1isd",
+          "word": "tendency",
+          "translation": "n. 倾向；趋势（比 trend 更偏人或事物的内在倾向）"
+        }
+      ],
+      "review": null,
+      "learned": false,
+      "learnedAt": null
+    },
+    {
+      "id": "mwrrlbe7ds2qx",
+      "word": "scene",
+      "phonetic": "/sin/",
+      "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/scene-us.mp3",
+      "meaning": "n. 场景；情景；（事件发生的）现场；（戏剧、电影的）一场、一幕；景色；争吵的场面；（某领域的）圈子",
+      "dateAdded": "2026-11-22T11:39:35.790Z",
+      "sentences": [
+        {
+          "id": "mwrrlbe72giei",
+          "text": "The author introduces the topic by describing a real scene on the stage of a TV show.",
+          "translation": "作者通过描写电视节目舞台上的一个真实场景来引入话题。",
+          "usageNote": "n. describe a scene 描写一个场景（a real/vivid scene 真实/生动的场景，写作和阅读题里常见）",
+          "dateAdded": "2026-11-22T11:39:35.790Z"
+        },
+        {
+          "id": "mwrrlbe7lfduc",
+          "text": "The police arrived at the scene of the accident within five minutes.",
+          "translation": "警方在五分钟内赶到了事故现场。",
+          "usageNote": "n. the scene of sth 某事发生的现场（the scene of the accident/crime 事故/案发现场，on the scene 在现场）",
+          "dateAdded": "2026-11-22T11:39:35.790Z"
+        },
+        {
+          "id": "mwrrlbe7p8s8n",
+          "text": "The inspection team was already on the scene when the road defect was reported.",
+          "translation": "道路缺陷被上报时，巡检团队已经在现场了。",
+          "usageNote": "n. on the scene 在现场；到场（强调第一时间在事发地点，和 on site 近义，但 scene 多指突发事件的现场）",
+          "dateAdded": "2026-11-22T11:39:35.790Z"
+        },
+        {
+          "id": "mwrrlbe73kui0",
+          "text": "The opening scene of the film shows a busy train station.",
+          "translation": "这部电影的开场一幕展示的是一个繁忙的火车站。",
+          "usageNote": "n. a scene in a film/play 电影或戏剧的一场（opening scene 开场，the final scene 最后一幕）",
+          "dateAdded": "2026-11-22T11:39:35.790Z"
+        },
+        {
+          "id": "mwrrlbe7oramz",
+          "text": "The view of Marina Bay at night is a beautiful scene.",
+          "translation": "夜晚的滨海湾是一幅美景。",
+          "usageNote": "n. a beautiful/peaceful scene 美丽/宁静的景色（指眼前所见的一幅画面）",
+          "dateAdded": "2026-11-22T11:39:35.790Z"
+        },
+        {
+          "id": "mwrrlbe7qe0ok",
+          "text": "Let's discuss this in the meeting room instead of making a scene in front of the agency.",
+          "translation": "我们到会议室里讨论吧，别在客户机构面前闹出难看的场面。",
+          "usageNote": "n. make a scene 当众吵闹；制造难堪的场面（口语，含贬义）",
+          "dateAdded": "2026-11-22T11:39:35.790Z"
+        },
+        {
+          "id": "mwrrlbe7eefx3",
+          "text": "Singapore has a growing start-up scene focused on AI and smart mobility.",
+          "translation": "新加坡有一个日益壮大的初创圈，聚焦 AI 和智慧出行。",
+          "usageNote": "n. the start-up/music/art scene 某个领域的圈子或生态（the scene 泛指某领域的活跃情况，行业分析常用）",
+          "dateAdded": "2026-11-22T11:39:35.790Z"
+        }
+      ],
+      "derivedWords": [
+        {
+          "id": "mwrrlbe75d1i1",
+          "word": "scenery",
+          "translation": "n. 风景；景色（不可数，指一整片自然风光）"
+        },
+        {
+          "id": "mwrrlbe76j3kh",
+          "word": "scenic",
+          "translation": "adj. 风景优美的（a scenic route 风景优美的路线）"
+        },
+        {
+          "id": "mwrrlbe7f575j",
+          "word": "scenario",
+          "translation": "n. 情景；设想；方案（IT 测试里的 test scenario 测试场景）"
+        }
+      ],
+      "review": null,
+      "learned": false,
+      "learnedAt": null
+    },
+    {
+      "id": "mwvfl85qaii5t",
+      "word": "concept",
+      "phonetic": "/ˈkɑnsɛpt/",
+      "audio": "",
+      "meaning": "n. 概念；观念",
+      "dateAdded": "2026-11-25T01:14:40.910Z",
+      "sentences": [
+        {
+          "id": "mwvfl85qn2jjm",
+          "text": "\"Non-user period\" is the concept, and what the page displays is \"Nonuser\".",
+          "translation": "\"Non-user period\" 是概念，页面上实际显示的是 \"Nonuser\"。",
+          "usageNote": "指业务上用来理解和解释的说法，不一定是系统里的实际字段",
+          "dateAdded": "2026-11-25T01:14:40.910Z"
+        }
+      ],
+      "derivedWords": [
+        {
+          "id": "mwvfl85qkpc9j",
+          "word": "conceptual",
+          "translation": "adj. 概念上的"
+        },
+        {
+          "id": "mwvfl85q2x1li",
+          "word": "conceptualize",
+          "translation": "v. 使概念化"
+        }
+      ],
+      "review": null,
+      "learned": false,
+      "learnedAt": null
+    },
+    {
+      "id": "mwvfl85q97aae",
+      "word": "under",
+      "phonetic": "/ˈʌndɚ/",
+      "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/under-us.mp3",
+      "meaning": "prep. 在……之下；处于……状态；受……约束；adv. 在下面",
+      "dateAdded": "2026-11-25T01:14:40.910Z",
+      "sentences": [
+        {
+          "id": "mwvfl85qtgun7",
+          "text": "The vehicle is placed under laid-up status during long-term repair.",
+          "translation": "车辆在长期维修期间被置于封存状态。",
+          "usageNote": "under + 状态/规则/程序，表示处于某种状态或受其约束",
+          "dateAdded": "2026-11-25T01:14:40.910Z"
+        },
+        {
+          "id": "mwvfl85qrv1hd",
+          "text": "The application is still under review.",
+          "translation": "该申请仍在审核中。",
+          "usageNote": "under review = 审核中",
+          "dateAdded": "2026-11-25T01:14:40.910Z"
+        }
+      ],
+      "derivedWords": [
+        {
+          "id": "mwvfl85q6go1n",
+          "word": "underneath",
+          "translation": "prep. 在……下面"
+        }
+      ],
+      "review": null,
+      "learned": false,
+      "learnedAt": null
+    },
+    {
+      "id": "mwvfl85qdi706",
+      "word": "during",
+      "phonetic": "/ˈdʊrɪŋ/",
+      "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/during-us.mp3",
+      "meaning": "prep. 在……期间",
+      "dateAdded": "2026-11-25T01:14:40.910Z",
+      "sentences": [
+        {
+          "id": "mwvfl85rvjqew",
+          "text": "A non-user period is a period during which the vehicle is not used on the road.",
+          "translation": "Non-user period 指车辆不在道路上使用的那段期间。",
+          "usageNote": "介词 + which 引导定语从句，during which = during this period",
+          "dateAdded": "2026-11-25T01:14:40.910Z"
+        },
+        {
+          "id": "mwvfl85rt9igw",
+          "text": "Please do not close the page during the upload.",
+          "translation": "上传期间请不要关闭页面。",
+          "usageNote": "during + 名词，表示在某段时间内",
+          "dateAdded": "2026-11-25T01:14:40.910Z"
+        }
+      ],
+      "derivedWords": [
+        {
+          "id": "mwvfl85rpjrjg",
+          "word": "duration",
+          "translation": "n. 持续时间"
+        }
+      ],
+      "review": null,
+      "learned": false,
+      "learnedAt": null
+    },
+    {
+      "id": "mwvfl85rmraq4",
+      "word": "laid-up",
+      "phonetic": "/leɪd ʌp/",
+      "audio": "",
+      "meaning": "adj. 封存的；停用的；卧床不起的",
+      "dateAdded": "2026-11-25T01:14:40.910Z",
+      "sentences": [
+        {
+          "id": "mwvfl85rzk45z",
+          "text": "The owner placed the vehicle under laid-up status for long-term storage.",
+          "translation": "车主为了长期存放，把车辆置于封存状态。",
+          "usageNote": "laid-up status = 封存状态，指车辆暂时撤出道路使用",
+          "dateAdded": "2026-11-25T01:14:40.910Z"
+        }
+      ],
+      "derivedWords": [
+        {
+          "id": "mwvfl85rot1bp",
+          "word": "lay up",
+          "translation": "v. 封存；储存"
+        },
+        {
+          "id": "mwvfl85rcdpbw",
+          "word": "lay-up",
+          "translation": "n. 封存期；停用"
+        }
+      ],
+      "review": null,
+      "learned": false,
+      "learnedAt": null
+    },
+    {
+      "id": "mwvfxtgm9v00r",
+      "word": "which",
+      "phonetic": "/wɪtʃ/",
+      "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/which-us.mp3",
+      "meaning": "pron. 哪一个；那个（指代前面的事物，引导定语从句）；adj. 哪一个（用于疑问）",
+      "dateAdded": "2026-11-25T01:24:28.390Z",
+      "sentences": [
+        {
+          "id": "mwvfxtgmxmg6l",
+          "text": "A non-user period is a period during which the vehicle is not used on the road.",
+          "translation": "Non-user period 指车辆不在道路上使用的那段期间。",
+          "usageNote": "during which = during this period，which 指代前面的名词 a period；先拆成两句话再合并",
+          "dateAdded": "2026-11-25T01:24:28.390Z"
+        },
+        {
+          "id": "mwvfxtgmuilfd",
+          "text": "Non-User is one of the reasons for which a rebate record can be cancelled or locked.",
+          "translation": "Non-User 是 rebate record 可能被取消或锁定的原因之一。",
+          "usageNote": "for which = for these reasons；口语中常省略为 that 或直接省略",
+          "dateAdded": "2026-11-25T01:24:28.390Z"
+        },
+        {
+          "id": "mwvfxtgm4dvlo",
+          "text": "This is the document in which the requirements are described.",
+          "translation": "这是描述需求的文档。",
+          "usageNote": "in which = in this document，表示在其中",
+          "dateAdded": "2026-11-25T01:24:28.390Z"
+        },
+        {
+          "id": "mwvfxtgm3xoid",
+          "text": "The date on which the report was generated is shown at the top.",
+          "translation": "报告生成的日期显示在顶部。",
+          "usageNote": "on which = on this date，常用于具体的某一天",
+          "dateAdded": "2026-11-25T01:24:28.390Z"
+        },
+        {
+          "id": "mwvfxtgmnu83v",
+          "text": "The conditions under which a vehicle is placed under laid-up status are stated in the guideline.",
+          "translation": "车辆被置于封存状态的条件在指引中有说明。",
+          "usageNote": "under which = under these conditions，表示在某种条件或规则下",
+          "dateAdded": "2026-11-25T01:24:28.390Z"
+        },
+        {
+          "id": "mwvfxtgmvzrbj",
+          "text": "The portal through which owners submit applications is available online.",
+          "translation": "车主提交申请所用的门户网站已经上线。",
+          "usageNote": "through which = through this portal，表示通过某个渠道或途径",
+          "dateAdded": "2026-11-25T01:24:28.390Z"
+        },
+        {
+          "id": "mwvfxtgm51m26",
+          "text": "The method by which the amount is calculated is explained in the document.",
+          "translation": "金额的计算方法在文档中有说明。",
+          "usageNote": "by which = by this method，表示通过某种方式或方法",
+          "dateAdded": "2026-11-25T01:24:28.390Z"
+        },
+        {
+          "id": "mwvfxtgm4tong",
+          "text": "The tool with which we generate the report was updated yesterday.",
+          "translation": "我们用来生成报告的工具昨天已经更新。",
+          "usageNote": "with which = with this tool，表示使用某种工具",
+          "dateAdded": "2026-11-25T01:24:28.390Z"
+        },
+        {
+          "id": "mwvfxtgmhzmin",
+          "text": "The group to which the user belongs determines the access rights.",
+          "translation": "用户所属的用户组决定访问权限。",
+          "usageNote": "to which = to this group，常搭配 belong to",
+          "dateAdded": "2026-11-25T01:24:28.390Z"
+        },
+        {
+          "id": "mwvfxtgmhp3ys",
+          "text": "The report shows the vehicles which are placed under laid-up status.",
+          "translation": "报告显示了处于封存状态的车辆。",
+          "usageNote": "which 作从句主语，后面直接接动词，可换成 that",
+          "dateAdded": "2026-11-25T01:24:28.390Z"
+        },
+        {
+          "id": "mwvfxtgm0lfqg",
+          "text": "The system will be down for maintenance, during which time users cannot log in.",
+          "translation": "系统将停机维护，在此期间用户无法登录。",
+          "usageNote": "逗号 + 介词 + which：补充说明，不能换成 that",
+          "dateAdded": "2026-11-25T01:24:28.390Z"
+        },
+        {
+          "id": "mwvfxtgmyh5as",
+          "text": "Which status is displayed on the page?",
+          "translation": "页面上显示的是哪一个状态？",
+          "usageNote": "疑问用法，which 在名词前，表示在有限范围内选择",
+          "dateAdded": "2026-11-25T01:24:28.390Z"
+        }
+      ],
+      "derivedWords": [
+        {
+          "id": "mwvfxtgmktyk1",
+          "word": "whichever",
+          "translation": "pron. 无论哪一个"
+        },
+        {
+          "id": "mwvfxtgnr100l",
+          "word": "whom",
+          "translation": "pron. 谁（宾格，指人时代替 which）"
+        },
+        {
+          "id": "mwvfxtgnn2fwu",
+          "word": "whose",
+          "translation": "pron. 谁的；其"
+        }
+      ],
+      "review": null,
+      "learned": false,
+      "learnedAt": null
+    },
+    {
+      "id": "mwvg1hjgzxw0p",
+      "word": "especially",
+      "phonetic": "/əˈspɛʃli/",
+      "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/especially-us.mp3",
+      "meaning": "adv. 尤其；特别；格外；专门地",
+      "dateAdded": "2026-11-25T01:27:19.563Z",
+      "sentences": [
+        {
+          "id": "mwvg1hjgjxfsv",
+          "text": "Data security is important in all government projects, especially those involving citizen information.",
+          "translation": "数据安全在所有政府项目中都很重要，尤其是涉及市民信息的项目。",
+          "usageNote": "adv. especially + 名词短语 尤其是……（放在补充说明前，用来突出其中最重要的一项）",
+          "dateAdded": "2026-11-25T01:27:19.563Z"
+        },
+        {
+          "id": "mwvg1hjghbqiu",
+          "text": "Please remember to attend the UAT briefing, especially if you have not used the system before.",
+          "translation": "请记得参加 UAT 简报会，尤其是你以前没用过这个系统的话。",
+          "usageNote": "adv. especially if/when + 从句 尤其是在……的情况下（邮件里提醒收件人特别注意的常用说法）",
+          "dateAdded": "2026-11-25T01:27:19.563Z"
+        },
+        {
+          "id": "mwvg1hjg3pgcx",
+          "text": "The agency is especially concerned about the delay in the delivery of the final report.",
+          "translation": "客户机构特别关注最终报告交付延迟一事。",
+          "usageNote": "adv. especially + 形容词 特别……（especially concerned/important/critical，修饰形容词加强语气）",
+          "dateAdded": "2026-11-25T01:27:19.563Z"
+        },
+        {
+          "id": "mwvg1hjg1cjet",
+          "text": "The inspection system is especially useful for monitoring roads in remote areas.",
+          "translation": "这套巡检系统对于监测偏远地区的道路尤其有用。",
+          "usageNote": "adv. especially useful/helpful/relevant 尤其有用/有帮助/相关（标书里强调产品优势常见）",
+          "dateAdded": "2026-11-25T01:27:19.563Z"
+        },
+        {
+          "id": "mwvg1hjgnvav8",
+          "text": "Thank you all for your support, especially the agency's technical team, who worked late to resolve the issue.",
+          "translation": "感谢大家的支持，尤其要感谢客户机构的技术团队，他们加班解决了问题。",
+          "usageNote": "especially + 人 尤其感谢某人（感谢邮件里点名致谢，比 in particular 更常见）",
+          "dateAdded": "2026-11-25T01:27:19.563Z"
+        },
+        {
+          "id": "mwvg1hjg9dbdc",
+          "text": "This guide was written especially for first-time users of the extranet.",
+          "translation": "这份指南是专门为首次使用外联网的用户编写的。",
+          "usageNote": "adv. especially for sb 专门为某人（强调专门针对，近义 specially）",
+          "dateAdded": "2026-11-25T01:27:19.563Z"
+        },
+        {
+          "id": "mwvo1883yuhr2",
+          "text": "Especially when it rains, the road surface needs to be inspected more frequently.",
+          "translation": "尤其是下雨的时候，路面需要更频繁地检查。",
+          "usageNote": "adv. Especially + 短语或从句 放句首（后接 when/in/during 等引导的短语或从句；引导完整独立句子时更自然的是 In particular 或 Particularly）",
+          "dateAdded": "2026-11-25T05:11:04.419Z"
+        },
+        {
+          "id": "mwvo1883t0wfc",
+          "text": "The dashboard was specially designed for the agency's inspection officers, so it only shows the data they need.",
+          "translation": "这个仪表盘是专门为客户机构的巡检官员设计的，所以只显示他们需要的数据。",
+          "usageNote": "adv. specially + 过去分词 专门……的（specially designed/built/trained/prepared，强调为某个特定目的而做，不表示\"尤其\"）",
+          "dateAdded": "2026-11-25T05:11:04.419Z"
+        }
+      ],
+      "derivedWords": [
+        {
+          "id": "mwvg1hjgq7d20",
+          "word": "special",
+          "translation": "adj. 特别的；专门的；n. 特价"
+        },
+        {
+          "id": "mwvg1hjgtg39s",
+          "word": "specially",
+          "translation": "adv. 专门地；特地（强调为某目的专门做，He made it specially for you）"
+        },
+        {
+          "id": "mwvg1hjgpk3ep",
+          "word": "particularly",
+          "translation": "adv. 特别；尤其（比 especially 稍书面，句首更自然，可引导完整句子或短语）"
+        }
+      ],
+      "review": null,
+      "learned": false,
+      "learnedAt": null
+    },
+    {
+      "id": "mwww27deqx7lv",
+      "word": "retain",
+      "phonetic": "/rɪˈteɪn/",
+      "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/retain-us.mp3",
+      "meaning": "v. 保留；保持；留住；记住；（正式）聘请；挡住（水、热）",
+      "dateAdded": "2026-11-26T01:43:33.074Z",
+      "sentences": [
+        {
+          "id": "mwww27det5c8a",
+          "text": "Financial records must be retained for seven years, while the signed contract is kept permanently.",
+          "translation": "财务记录需保留七年，已签署的合同则永久保存。",
+          "usageNote": "v. retain records/documents/data 保留记录/文件/数据（retention period 保留期限，政府和合同条款常见）",
+          "dateAdded": "2026-11-26T01:43:33.074Z"
+        },
+        {
+          "id": "mwww27depkhp5",
+          "text": "The agency requires all project documents to be retained for at least five years after project completion.",
+          "translation": "客户机构要求所有项目文件在项目完成后至少保留五年。",
+          "usageNote": "v. be retained for + 时间 保留多长时间（被动语态，文件管理和合规条款常用）",
+          "dateAdded": "2026-11-26T01:43:33.074Z"
+        },
+        {
+          "id": "mwww27de8htll",
+          "text": "The company has retained its position as the leading vendor for road inspection systems.",
+          "translation": "公司保住了道路巡检系统头号供应商的地位。",
+          "usageNote": "v. retain one's position/status/title 保持地位/身份/头衔（强调没有失去原有的东西）",
+          "dateAdded": "2026-11-26T01:43:33.074Z"
+        },
+        {
+          "id": "mwww27des21vt",
+          "text": "We aim to retain our key staff throughout the project by offering competitive benefits.",
+          "translation": "我们希望通过有竞争力的福利，在整个项目期间留住核心员工。",
+          "usageNote": "v. retain staff/talent/customers 留住员工/人才/客户（HR 和商业场景，反义 lose；员工留存 staff retention）",
+          "dateAdded": "2026-11-26T01:43:33.074Z"
+        },
+        {
+          "id": "mwww27de6lpsm",
+          "text": "Young learners find it easier to retain new vocabulary when they use it in sentences.",
+          "translation": "年轻学习者把新词用在句子里，会更容易记住。",
+          "usageNote": "v. retain information/knowledge/vocabulary 记住信息/知识/词汇（强调记忆保留住，近义 remember，更书面）",
+          "dateAdded": "2026-11-26T01:43:33.074Z"
+        },
+        {
+          "id": "mwww27def9sxo",
+          "text": "The agency has retained a legal consultant to review the contract terms.",
+          "translation": "客户机构聘请了一位法律顾问来审核合同条款。",
+          "usageNote": "v. retain a consultant/lawyer 聘请顾问/律师（较正式，指预先聘用并付定金，招标和法律场景）",
+          "dateAdded": "2026-11-26T01:43:33.074Z"
+        },
+        {
+          "id": "mwww27dec0vuz",
+          "text": "The thick wall retains heat during the cold months.",
+          "translation": "厚墙在寒冷月份里能保温。",
+          "usageNote": "v. retain heat/water/moisture 保温/储水/保湿（物理和工程场景，指留住不让流失）",
+          "dateAdded": "2026-11-26T01:43:33.074Z"
+        }
+      ],
+      "derivedWords": [
+        {
+          "id": "mwww27dejkw3q",
+          "word": "retention",
+          "translation": "n. 保留；保持；记忆力；留存（data retention 数据留存，retention money 保固金）"
+        },
+        {
+          "id": "mwww27decqg0m",
+          "word": "retainer",
+          "translation": "n. 聘用费；定金；固定顾问费"
+        },
+        {
+          "id": "mwww27delvwq7",
+          "word": "retentive",
+          "translation": "adj. 记忆力强的；保持力强的（a retentive memory 强记性）"
+        }
+      ],
+      "review": null,
+      "learned": false,
+      "learnedAt": null
+    },
+    {
+      "id": "mwww3tu1onacf",
+      "word": "archive",
+      "phonetic": "/ˈɑrˌkaɪv/",
+      "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/archive-us.mp3",
+      "meaning": "n. 档案；档案馆；存档文件；v. 存档；归档；把……存入档案库",
+      "dateAdded": "2026-11-26T01:44:48.841Z",
+      "sentences": [
+        {
+          "id": "mwww3tu1kwlgm",
+          "text": "All project documents will be archived after the project is completed.",
+          "translation": "所有项目文件将在项目完成后归档。",
+          "usageNote": "v. archive sth 把某物存档（archive documents/emails/data 归档文件/邮件/数据，被动 be archived）",
+          "dateAdded": "2026-11-26T01:44:48.841Z"
+        },
+        {
+          "id": "mwww3tu17cvxz",
+          "text": "Please archive the old emails to free up space in your mailbox.",
+          "translation": "请把旧邮件归档，以腾出邮箱空间。",
+          "usageNote": "v. archive emails/chats 归档邮件/聊天记录（邮箱的 Archive 按钮，归档后不删除，只是移出收件箱）",
+          "dateAdded": "2026-11-26T01:44:48.841Z"
+        },
+        {
+          "id": "mwww3tu1f90g6",
+          "text": "The signed contract is kept in the company archive for future reference.",
+          "translation": "已签署的合同存放在公司档案库中，以备日后查阅。",
+          "usageNote": "n. the archive(s) 档案库；档案室（in the archive 在档案库里，national archives 国家档案馆）",
+          "dateAdded": "2026-11-26T01:44:48.841Z"
+        },
+        {
+          "id": "mwww3tu16vnab",
+          "text": "The agency requires inspection reports to be stored in a digital archive for ten years.",
+          "translation": "客户机构要求巡检报告在电子档案库中保存十年。",
+          "usageNote": "n. a digital archive 电子档案库（digital archiving 数字化归档，政府项目的文件管理要求常见）",
+          "dateAdded": "2026-11-26T01:44:48.841Z"
+        },
+        {
+          "id": "mwww3tu15iasl",
+          "text": "Archived records can still be retrieved upon request.",
+          "translation": "已归档的记录仍可应要求调取。",
+          "usageNote": "adj. archived 已归档的（archived records/files 已归档记录/文件，retrieve 调取，archive 之后仍可查）",
+          "dateAdded": "2026-11-26T01:44:48.841Z"
+        },
+        {
+          "id": "mwww3tu1o1xou",
+          "text": "The old system data was migrated to an archive before the decommissioning.",
+          "translation": "旧系统的数据在退役前被迁移到了归档库。",
+          "usageNote": "n. 数据迁移场景 migrate to an archive 迁移到归档库（IT 项目里 decommission 退役前常见步骤）",
+          "dateAdded": "2026-11-26T01:44:48.841Z"
+        }
+      ],
+      "derivedWords": [
+        {
+          "id": "mwww3tu152iq9",
+          "word": "archival",
+          "translation": "adj. 档案的；存档的（archival records 档案记录）"
+        },
+        {
+          "id": "mwww3tu11j1k3",
+          "word": "archivist",
+          "translation": "n. 档案管理员"
+        },
+        {
+          "id": "mwww3tu1iq305",
+          "word": "retain",
+          "translation": "v. 保留；保持（比 archive 更泛，不一定转移到专门的存储）"
+        }
+      ],
+      "review": null,
+      "learned": false,
+      "learnedAt": null
+    },
+    {
+      "id": "mwww9zcze9wrl",
+      "word": "criterion",
+      "phonetic": "/kraɪˈtɪriən/",
+      "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/criterion-us.mp3",
+      "meaning": "n. （判断、评估的）标准；准则；（复数）criteria",
+      "dateAdded": "2026-11-26T01:49:35.939Z",
+      "sentences": [
+        {
+          "id": "mwww9zcz283xl",
+          "text": "The tender will be evaluated against the following criteria: technical capability, price, and past experience.",
+          "translation": "标书将按以下标准评审：技术能力、价格和过往经验。",
+          "usageNote": "n. evaluation/selection criteria 评审/遴选标准（criteria 是复数；单数 one criterion，标书和采购文件极常见）",
+          "dateAdded": "2026-11-26T01:49:35.939Z"
+        },
+        {
+          "id": "mwww9zczh6xjk",
+          "text": "Each test case must meet the acceptance criteria agreed with the agency before sign-off.",
+          "translation": "每个测试用例在验收前都必须满足与客户机构商定的验收标准。",
+          "usageNote": "n. acceptance criteria 验收标准（UAT 和项目交付常用，meet the criteria 满足标准）",
+          "dateAdded": "2026-11-26T01:49:35.939Z"
+        },
+        {
+          "id": "mwww9zczxed7l",
+          "text": "Price is the most important criterion in this evaluation.",
+          "translation": "价格是本次评审中最重要的标准。",
+          "usageNote": "n. the most important criterion 最重要的标准（单数用 criterion，a criterion for sth 某事的一个标准）",
+          "dateAdded": "2026-11-26T01:49:35.939Z"
+        },
+        {
+          "id": "mwww9zcz23a79",
+          "text": "Applicants who do not fulfil the eligibility criteria will not be considered.",
+          "translation": "不符合资格标准的申请人将不予考虑。",
+          "usageNote": "n. eligibility criteria 资格标准（fulfil/meet/satisfy the criteria 符合标准，政府申请和补助场景）",
+          "dateAdded": "2026-11-26T01:49:35.939Z"
+        }
+      ],
+      "derivedWords": [
+        {
+          "id": "mwww9zczveukn",
+          "word": "criteria",
+          "translation": "n. 标准（criterion 的复数）"
+        },
+        {
+          "id": "mwww9zczxw9x0",
+          "word": "criterial",
+          "translation": "adj. 作为标准的（较少用）"
+        },
+        {
+          "id": "mwww9zczgnqlp",
+          "word": "critic",
+          "translation": "n. 评论家；批评者"
+        }
+      ],
+      "review": null,
+      "learned": false,
+      "learnedAt": null
+    },
+    {
+      "id": "mwwwe5dw2ixw3",
+      "word": "reflect",
+      "phonetic": "/rɪˈflɛkt/",
+      "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/reflect-us.mp3",
+      "meaning": "v. 反映；体现；显示；反射；（reflect on）反思",
+      "dateAdded": "2026-11-26T01:52:50.371Z",
+      "sentences": [
+        {
+          "id": "mwwwe5dwz8434",
+          "text": "The document has been updated to reflect the latest change.",
+          "translation": "文件已更新，以反映最新的变更。",
+          "usageNote": "v. reflect the change/update/situation 反映变更/更新/情况（reflect + 宾语，指让文件或数据与实际情况一致）",
+          "dateAdded": "2026-11-26T01:52:50.371Z"
+        },
+        {
+          "id": "mwwwe5dwsuajc",
+          "text": "The revised timeline reflects the agency's request to extend the UAT by two weeks.",
+          "translation": "修订后的时间表体现了客户机构将 UAT 延长两周的要求。",
+          "usageNote": "v. reflect the request/feedback/requirement 体现要求/反馈/需求（A reflects B，A 是文件或方案，B 是依据）",
+          "dateAdded": "2026-11-26T01:52:50.371Z"
+        },
+        {
+          "id": "mwwwe5dwh8zs6",
+          "text": "The final price reflects the additional scope agreed during the clarification session.",
+          "translation": "最终价格体现了澄清会议上商定的新增范围。",
+          "usageNote": "v. A reflects B A 体现了 B（价格、报告、数据与背后原因对应）",
+          "dateAdded": "2026-11-26T01:52:50.371Z"
+        },
+        {
+          "id": "mwwwe5dwlruz7",
+          "text": "Please update the tracker to reflect the current status of each defect.",
+          "translation": "请更新跟踪表，以反映每个缺陷的当前状态。",
+          "usageNote": "v. update sth to reflect sth 更新某物以反映某事（工作邮件里最常用的固定结构）",
+          "dateAdded": "2026-11-26T01:52:50.371Z"
+        },
+        {
+          "id": "mwwwe5dwv2w6d",
+          "text": "The drop in complaints reflects the improvements made to the system.",
+          "translation": "投诉数量的下降体现了系统改进的成效。",
+          "usageNote": "v. A reflects B 数据变化反映某原因（汇报数据时常用）",
+          "dateAdded": "2026-11-26T01:52:50.371Z"
+        },
+        {
+          "id": "mwwwe5dwekr6o",
+          "text": "Students reflect on their personal growth with the help of a writing guide.",
+          "translation": "学生们在写作指南的帮助下回顾自己的个人成长。",
+          "usageNote": "v. reflect on sth 反思、回顾某事（对比：这里加 on，主语是人，你图里夏令营文章的原句）",
+          "dateAdded": "2026-11-26T01:52:50.371Z"
+        }
+      ],
+      "derivedWords": [
+        {
+          "id": "mwwwe5dwt4kdm",
+          "word": "reflection",
+          "translation": "n. 反映；反思；倒影"
+        },
+        {
+          "id": "mwwwe5dwp2ktm",
+          "word": "reflective",
+          "translation": "adj. 反射的；深思的"
+        },
+        {
+          "id": "mwwwe5dwfet02",
+          "word": "reflect on",
+          "translation": "v. 反思；回顾（主语是人）"
+        }
+      ],
+      "review": null,
+      "learned": false,
+      "learnedAt": null
+    },
+    {
+      "id": "mwwwor6y8g1c2",
+      "word": "manage",
+      "phonetic": "/ˈmænədʒ/",
+      "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/manage-us.mp3",
+      "meaning": "v. 设法做到；勉强做到；管理；经营；应付；处理",
+      "dateAdded": "2026-11-26T02:01:05.193Z",
+      "sentences": [
+        {
+          "id": "mwwwor6y9lk19",
+          "text": "I managed to retain the VRN after the vehicle was deregistered.",
+          "translation": "车辆注销后，我设法保留了车牌号。",
+          "usageNote": "v. manage to do sth 设法做到某事（暗示有难度但成功了；否定 fail to do sth 或 did not manage to do sth 没能做到）",
+          "dateAdded": "2026-11-26T02:01:05.193Z"
+        },
+        {
+          "id": "mwwwor6y8v0cl",
+          "text": "The team managed to fix all the critical defects before the UAT sign-off.",
+          "translation": "团队设法在 UAT 验收前修复了所有严重缺陷。",
+          "usageNote": "v. manage to do sth 成功做到（汇报里强调克服困难，比 could 更强调结果达成）",
+          "dateAdded": "2026-11-26T02:01:05.193Z"
+        },
+        {
+          "id": "mwwwor6ypg8ag",
+          "text": "We did not manage to complete the data migration within the planned window.",
+          "translation": "我们没能在计划的时间窗口内完成数据迁移。",
+          "usageNote": "v. did not manage to do sth 没能做到（否定形式，委婉说明未完成，过去式 managed）",
+          "dateAdded": "2026-11-26T02:01:05.193Z"
+        },
+        {
+          "id": "mwwwor6yyg0p2",
+          "text": "She manages a team of ten engineers across Singapore and Shanghai.",
+          "translation": "她管理着一支横跨新加坡和上海的十人工程师团队。",
+          "usageNote": "v. manage sb/sth 管理某人或某事（manage a team/project/budget 管理团队/项目/预算）",
+          "dateAdded": "2026-11-26T02:01:05.193Z"
+        },
+        {
+          "id": "mwwwor6yco3sa",
+          "text": "The agency manages the road maintenance contracts for the whole island.",
+          "translation": "客户机构负责管理全岛的道路养护合同。",
+          "usageNote": "v. manage contracts/accounts/risks 管理合同/账户/风险（政府和商业场景）",
+          "dateAdded": "2026-11-26T02:01:05.193Z"
+        },
+        {
+          "id": "mwwwor6ywwo4o",
+          "text": "How do you manage so many tasks at the same time?",
+          "translation": "你是怎么同时应付这么多任务的？",
+          "usageNote": "v. manage 应付；处理（manage with/without sth 凑合着用/没有某物也能应付）",
+          "dateAdded": "2026-11-26T02:01:05.193Z"
+        },
+        {
+          "id": "mwwwor6ykz1j0",
+          "text": "Can you manage the heavy files on your own, or do you need help?",
+          "translation": "这些大文件你一个人搬得动吗，还是需要帮忙？",
+          "usageNote": "v. can/could manage 能应付得来（口语，Can you manage? 你一个人行吗？）",
+          "dateAdded": "2026-11-26T02:01:05.193Z"
+        }
+      ],
+      "derivedWords": [
+        {
+          "id": "mwwwor6yq3k4g",
+          "word": "management",
+          "translation": "n. 管理；经营；管理层"
+        },
+        {
+          "id": "mwwwor6ytwu5i",
+          "word": "manager",
+          "translation": "n. 经理；管理者"
+        },
+        {
+          "id": "mwwwor6y8ux38",
+          "word": "manageable",
+          "translation": "adj. 可管理的；可应付的（a manageable workload 可应付的工作量）"
+        }
+      ],
+      "review": null,
+      "learned": false,
+      "learnedAt": null
+    },
+    {
+      "id": "mwwwwoz0mzoh2",
+      "word": "so that",
+      "phonetic": "/soʊ ðæt/",
+      "audio": "",
+      "meaning": "conj. 以便；为了让；（引导结果）因此",
+      "dateAdded": "2026-11-26T02:07:15.563Z",
+      "sentences": [
+        {
+          "id": "mwwwwoz0rpy2j",
+          "text": "Please let us know which letters are affected so that the users can be aware when reviewing the letter templates.",
+          "translation": "请告知我们哪些信件受影响，以便用户在审阅信件模板时能留意到。",
+          "usageNote": "conj. 主句 + so that + 从句（can/will） 以便……（表目的，从句里常用 can/could/will/would，前面不加逗号）",
+          "dateAdded": "2026-11-26T02:07:15.563Z"
+        },
+        {
+          "id": "mwwwwoz005ai9",
+          "text": "I will send the document early so that you have enough time to review it.",
+          "translation": "我会提早发送文件，让你有足够的时间审阅。",
+          "usageNote": "conj. so that + 现在时 以便（主句是将来或祈使时，从句可用一般现在时）",
+          "dateAdded": "2026-11-26T02:07:15.563Z"
+        },
+        {
+          "id": "mwwwwoz06luto",
+          "text": "We scheduled the UAT briefing in advance so that all users could attend.",
+          "translation": "我们提前安排了 UAT 简报会，好让所有用户都能参加。",
+          "usageNote": "conj. so that + could 以便能够（主句是过去时，从句用 could/would）",
+          "dateAdded": "2026-11-26T02:07:15.563Z"
+        },
+        {
+          "id": "mwwwwoz0raib4",
+          "text": "Please confirm by Friday so that we can proceed with the next phase.",
+          "translation": "请在周五前确认，以便我们推进下一阶段。",
+          "usageNote": "conj. Please + 动词 + so that we can... 请……以便我们能……（邮件里提出请求并说明原因，极常见）",
+          "dateAdded": "2026-11-26T02:07:15.563Z"
+        },
+        {
+          "id": "mwwwwoz0ljezs",
+          "text": "The report was written in simple language so that the agency officers could easily follow it.",
+          "translation": "报告用通俗的语言撰写，让客户机构的官员容易理解。",
+          "usageNote": "conj. so that + could 以便……（说明写作或设计的目的）",
+          "dateAdded": "2026-11-26T02:07:15.563Z"
+        },
+        {
+          "id": "mwwwwoz02tzyb",
+          "text": "The users were given the wrong password, so that they could not log in.",
+          "translation": "用户拿到了错误的密码，结果无法登录。",
+          "usageNote": "conj. , so that + 结果 因此、结果（表结果，前面有逗号，较书面且少见，口语更常用 so）",
+          "dateAdded": "2026-11-26T02:07:15.563Z"
+        }
+      ],
+      "derivedWords": [
+        {
+          "id": "mwwwwoz0r9hxo",
+          "word": "in order that",
+          "translation": "conj. 为了；以便（比 so that 更正式，较少用）"
+        },
+        {
+          "id": "mwwwwoz01ca4u",
+          "word": "so as to",
+          "translation": "为了（接动词原形，如 so as to save time；主语与主句相同时用）"
+        },
+        {
+          "id": "mwwwwoz0agp6a",
+          "word": "in order to",
+          "translation": "为了（最常用，后接动词原形）"
+        }
+      ],
+      "review": null,
+      "learned": false,
+      "learnedAt": null
+    },
+    {
+      "id": "mwwwx20rk57gu",
+      "word": "aware",
+      "phonetic": "/əˈwɛr/",
+      "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/aware-us.mp3",
+      "meaning": "adj. 意识到的；知道的；察觉到的；有认识的；有……意识的",
+      "dateAdded": "2026-11-26T02:07:32.475Z",
+      "sentences": [
+        {
+          "id": "mwwwx20r1uco4",
+          "text": "Please be aware that the system will be down for maintenance this Saturday.",
+          "translation": "请注意，系统本周六将停机维护。",
+          "usageNote": "adj. Please be aware that + 从句 请注意……（正式邮件里的提醒，语气比 Please note 稍柔和）",
+          "dateAdded": "2026-11-26T02:07:32.475Z"
+        },
+        {
+          "id": "mwwwx20rn5a5s",
+          "text": "The agency is aware of the delay and has asked for a revised timeline.",
+          "translation": "客户机构已知悉延误，并要求提供修订后的时间表。",
+          "usageNote": "adj. be aware of sth 知道、意识到某事（be aware of + 名词，of 不能省）",
+          "dateAdded": "2026-11-26T02:07:32.475Z"
+        },
+        {
+          "id": "mwwwx20rdsaaz",
+          "text": "We were not aware that the requirements had changed until the clarification session.",
+          "translation": "直到澄清会议，我们才知道需求已经变了。",
+          "usageNote": "adj. be aware that + 从句 意识到……（否定 not aware 表示不知情，会议纪要和问题复盘常用）",
+          "dateAdded": "2026-11-26T02:07:32.475Z"
+        },
+        {
+          "id": "mwwwx20royz4v",
+          "text": "As far as I am aware, the payment has not been released yet.",
+          "translation": "据我所知，款项还没有拨付。",
+          "usageNote": "adj. as far as I am aware 据我所知（说明信息来源有限，口头和邮件里留有余地的说法）",
+          "dateAdded": "2026-11-26T02:07:32.475Z"
+        },
+        {
+          "id": "mwwwx20r4jspn",
+          "text": "All staff should be made aware of the new data protection guidelines.",
+          "translation": "所有员工都应被告知新的数据保护指引。",
+          "usageNote": "adj. make sb aware of sth 让某人意识到某事（政府机构培训和内部通知常用）",
+          "dateAdded": "2026-11-26T02:07:32.475Z"
+        },
+        {
+          "id": "mwwwx20rjywat",
+          "text": "Users must be aware of the risks of sharing confidential files over email.",
+          "translation": "用户必须认识到通过邮件分享机密文件的风险。",
+          "usageNote": "adj. be aware of the risk(s) 意识到风险（合规、信息安全培训常见搭配）",
+          "dateAdded": "2026-11-26T02:07:32.475Z"
+        },
+        {
+          "id": "mwwwx20rm1wpj",
+          "text": "She is very aware of how her words affect the team.",
+          "translation": "她很清楚自己的话会如何影响团队。",
+          "usageNote": "adj. be very/well/fully aware of sth 十分清楚某事（加 very/well/fully 加强语气；self-aware 有自知之明的）",
+          "dateAdded": "2026-11-26T02:07:32.475Z"
+        }
+      ],
+      "derivedWords": [
+        {
+          "id": "mwwwx20rven8i",
+          "word": "awareness",
+          "translation": "n. 意识；认识；知晓（raise awareness 提高意识，awareness campaign 宣传活动，政府推广常见）"
+        },
+        {
+          "id": "mwwwx20rzja3r",
+          "word": "unaware",
+          "translation": "adj. 没有意识到的；不知道的（be unaware of sth）"
+        },
+        {
+          "id": "mwwwx20r0e52v",
+          "word": "aware of vs know",
+          "translation": "aware 强调意识到、留意到，know 是泛指知道，aware 更正式"
+        }
+      ],
+      "review": null,
+      "learned": false,
+      "learnedAt": null
+    },
+    {
+      "id": "mwx1fpwmljgs0",
+      "word": "distinction",
+      "phonetic": "/dɪˈstɪŋkʃən/",
+      "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/distinction-us.mp3",
+      "meaning": "n. 区别；差别；区分；荣誉；优秀；（考试）优异成绩；特质",
+      "dateAdded": "2026-11-26T04:14:01.702Z",
+      "sentences": [
+        {
+          "id": "mwx1fpwnj8xyy",
+          "text": "There is a clear distinction between a defect and a change request.",
+          "translation": "缺陷和变更请求之间有明确的区别。",
+          "usageNote": "n. a distinction between A and B A 与 B 的区别（clear/important/subtle distinction 明确/重要/细微的区别，近义 difference，更正式）",
+          "dateAdded": "2026-11-26T04:14:01.702Z"
+        },
+        {
+          "id": "mwx1fpwne7rmv",
+          "text": "We need to make a distinction between critical and minor defects when prioritising the fixes.",
+          "translation": "排定修复优先级时，我们需要区分严重缺陷和次要缺陷。",
+          "usageNote": "v. make/draw a distinction between A and B 区分 A 和 B（make a distinction 强调主动区分，政府文件和合同条款常用）",
+          "dateAdded": "2026-11-26T04:14:01.702Z"
+        },
+        {
+          "id": "mwx1fpwn5fp08",
+          "text": "The contract does not distinguish between planned and unplanned downtime, and this distinction should be clarified.",
+          "translation": "合同没有区分计划内和计划外的停机，这一区别需要澄清。",
+          "usageNote": "n. this distinction 这一区别（承接上文，邮件和文件里常用指代前面提到的区分）",
+          "dateAdded": "2026-11-26T04:14:01.702Z"
+        },
+        {
+          "id": "mwx1fpwnrieym",
+          "text": "She graduated with distinction in Civil Engineering.",
+          "translation": "她以优异成绩毕业于土木工程专业。",
+          "usageNote": "n. with distinction 以优异成绩（考试、学位的最高等级，a distinction in sth 某科获得优异）",
+          "dateAdded": "2026-11-26T04:14:01.702Z"
+        },
+        {
+          "id": "mwx1fpwnqo3pq",
+          "text": "He served the agency with distinction for over twenty years.",
+          "translation": "他为该机构出色服务了二十多年。",
+          "usageNote": "n. with distinction 出色地（形容工作或服务非常杰出，较正式，常见于致辞和表彰）",
+          "dateAdded": "2026-11-26T04:14:01.702Z"
+        },
+        {
+          "id": "mwx1fpwntdqt7",
+          "text": "Singapore has the distinction of having one of the most efficient public transport systems in the world.",
+          "translation": "新加坡的特别之处在于拥有世界上最高效的公共交通系统之一。",
+          "usageNote": "n. have the distinction of doing sth 以……而著称（强调独特的、值得称道的特点，较书面）",
+          "dateAdded": "2026-11-26T04:14:01.702Z"
+        },
+        {
+          "id": "mwx1fpwnrhos0",
+          "text": "The report draws a distinction between short-term fixes and long-term improvements.",
+          "translation": "报告区分了短期修复和长期改进。",
+          "usageNote": "n. draw a distinction between A and B 区分 A 与 B（draw 和 make 都可以，报告和评审文件常见）",
+          "dateAdded": "2026-11-26T04:14:01.702Z"
+        },
+        {
+          "id": "mwx1fpwn8jq1y",
+          "text": "Please distinguish the urgent requests from the routine ones before sending them to the agency.",
+          "translation": "请在发给客户机构之前，把紧急请求和常规请求区分开。",
+          "usageNote": "（衍生词 distinguish）v. distinguish A from B 把 A 和 B 区分开（distinguish between A and B 也可以，强调辨别两者）",
+          "dateAdded": "2026-11-26T04:14:01.702Z"
+        },
+        {
+          "id": "mwx1fpwn453bf",
+          "text": "It is difficult to distinguish the old letter template from the revised one at first glance.",
+          "translation": "乍一看很难分辨旧的信件模板和修订后的模板。",
+          "usageNote": "（衍生词 distinguish）v. be difficult/easy to distinguish 难以/容易分辨（distinguish 作\"辨认出\"讲，常搭配 difficult/hard）",
+          "dateAdded": "2026-11-26T04:14:01.702Z"
+        },
+        {
+          "id": "mwx1fpwnewang",
+          "text": "The two systems have distinct functions, so they should not be merged.",
+          "translation": "这两个系统功能各不相同，所以不应合并。",
+          "usageNote": "（衍生词 distinct）adj. distinct functions/roles 明显不同的功能/角色（distinct from sth 与某物不同，强调清楚分明）",
+          "dateAdded": "2026-11-26T04:14:01.702Z"
+        },
+        {
+          "id": "mwx1fpwn11xu7",
+          "text": "There is a distinct possibility that the go-live will be delayed.",
+          "translation": "上线很有可能会延迟。",
+          "usageNote": "（衍生词 distinct）adj. a distinct possibility/improvement 明显的可能性/改进（distinct 作\"清晰、明确\"讲，a",
+          "dateAdded": "2026-11-26T04:14:01.702Z"
+        },
+        {
+          "id": "mwx1gibuv2w0f",
+          "text": "The agency's new dashboard has a distinctive layout that makes it easy to spot overdue tasks.",
+          "translation": "客户机构的新仪表盘布局很有特色，容易看出逾期任务。",
+          "usageNote": "（衍生词 distinctive）adj. a distinctive feature/design 有特色的功能/设计（强调与众不同、一眼能认出，标书介绍产品卖点常用）",
+          "dateAdded": "2026-11-26T04:14:38.538Z"
+        }
+      ],
+      "derivedWords": [
+        {
+          "id": "mwx1gibvvn2v3",
+          "word": "distinguish",
+          "translation": "v. 区分；辨别；使杰出"
+        },
+        {
+          "id": "mwx1gibvp3ias",
+          "word": "distinct",
+          "translation": "adj. 明显不同的；清晰的；独特的"
+        },
+        {
+          "id": "mwx1gibv4nswf",
+          "word": "distinctive",
+          "translation": "adj. 有特色的；与众不同的"
+        }
+      ],
+      "review": null,
+      "learned": false,
+      "learnedAt": null
     }
   ],
   "tombstones": {
@@ -10769,6 +13136,8 @@
     "mrhuhpqa3puae": "2026-10-19T14:07:12.594Z",
     "mroaox5jv6hbp": "2026-10-22T04:10:48.018Z",
     "mrj3crarpw29v": "2026-10-22T04:11:40.339Z",
-    "mvnlkrt0nika7": "2026-10-25T09:02:45.822Z"
+    "mvnlkrt0nika7": "2026-10-25T09:02:45.822Z",
+    "mvgufs2yc9hf4": "2026-11-20T05:56:49.763Z",
+    "mwrnchy5d8ddi": "2026-11-22T09:40:55.220Z"
   }
 }
