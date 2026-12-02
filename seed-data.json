@@ -1,6 +1,6 @@
 {
   "version": 8,
-  "exportedAt": "2026-11-26T05:08:11.147Z",
+  "exportedAt": "2026-12-02T16:20:51.975Z",
   "words": [
     {
       "id": "mrgcs6d8xqakh",
@@ -92,9 +92,9 @@
       ],
       "derivedWords": [],
       "review": {
-        "stage": 3,
+        "stage": 4,
         "cycleStart": "2026-07-13T10:49:57.857Z",
-        "nextDue": "2026-07-19T16:00:00.000Z",
+        "nextDue": "2026-07-27T16:00:00.000Z",
         "completed": false
       },
       "learned": true,
@@ -11848,14 +11848,58 @@
           "dateAdded": "2026-11-22T09:44:36.210Z"
         },
         {
+          "id": "mx5eusuovgwnb",
+          "text": "She has inspired many of today's children's and fantasy authors.",
+          "translation": "她启发了许多当今的儿童文学和奇幻作家。",
+          "usageNote": "inspire sb to do sth 激励某人去做某事；inspire confidence / trust 使人产生信心 / 信任",
+          "dateAdded": "2026-12-02T00:51:49.776Z"
+        },
+        {
+          "id": "mx5eusup101fd",
+          "text": "The pilot project inspired other agencies to adopt the same system.",
+          "translation": "这个试点项目启发了其他机构采用同一套系统。",
+          "usageNote": "",
+          "dateAdded": "2026-12-02T00:51:49.776Z"
+        },
+        {
           "id": "mwrnhfn6w156z",
           "text": "Inspired b",
           "translation": "",
           "usageNote": "",
           "dateAdded": "2026-11-22T09:44:36.210Z"
+        },
+        {
+          "id": "mx5fxtx1vq6ff",
+          "text": "The demo from the Shanghai team inspired us to rethink how we process the inspection data.",
+          "translation": "上海团队的演示启发我们重新思考如何处理检测数据。",
+          "usageNote": "会议场景，讨论方案时表达\"受到启发\"",
+          "dateAdded": "2026-12-02T01:22:10.740Z"
+        },
+        {
+          "id": "mx5fxtx1gg9jc",
+          "text": "Thank you for your comments. They inspired us to refine the acceptance criteria before the next UAT round.",
+          "translation": "谢谢您的意见，它们启发我们在下一轮 UAT 前完善验收标准。",
+          "usageNote": "邮件场景，回复 LTA 或同事的反馈",
+          "dateAdded": "2026-12-02T01:22:10.740Z"
         }
       ],
-      "derivedWords": [],
+      "derivedWords": [
+        {
+          "id": "mx5eusupklbil",
+          "word": "inspiration",
+          "translation": "n. 灵感；鼓舞"
+        },
+        {
+          "id": "mx5eusup05bjp",
+          "word": "inspiring",
+          "translation": "adj. 鼓舞人心的"
+        },
+        {
+          "id": "mx5eusupfzriz",
+          "word": "inspired",
+          "translation": "adj. 受到启发的；有灵感的"
+        }
+      ],
       "review": null,
       "learned": false,
       "learnedAt": null
@@ -13094,6 +13138,20 @@
           "translation": "客户机构的新仪表盘布局很有特色，容易看出逾期任务。",
           "usageNote": "（衍生词 distinctive）adj. a distinctive feature/design 有特色的功能/设计（强调与众不同、一眼能认出，标书介绍产品卖点常用）",
           "dateAdded": "2026-11-26T04:14:38.538Z"
+        },
+        {
+          "id": "mwx3luhtzg002",
+          "text": "The two modules have distinct functions, so they should not be merged.",
+          "translation": "这两个模块功能明显不同，所以不应合并。",
+          "usageNote": "（衍生词 distinct）adj. distinct functions/roles 明显不同的功能/角色（distinct from sth 与某物不同，强调分得清楚、明显不同）",
+          "dateAdded": "2026-11-26T05:14:46.816Z"
+        },
+        {
+          "id": "mwx3tkefj2jol",
+          "text": "The two letter templates look similar, but the wording of the second paragraph is distinct, not distinctive.",
+          "translation": "这两份信件模板看起来很像，但第二段的措辞是明显不同，而不是有特色。",
+          "usageNote": "distinct vs distinctive：distinct 重在\"分得清、明显不同\"（distinct from），distinctive 重在\"有辨识度、有特色\"（不与 from 搭配）",
+          "dateAdded": "2026-11-26T05:20:46.982Z"
         }
       ],
       "derivedWords": [
@@ -13111,6 +13169,642 @@
           "id": "mwx1gibv4nswf",
           "word": "distinctive",
           "translation": "adj. 有特色的；与众不同的"
+        }
+      ],
+      "review": null,
+      "learned": false,
+      "learnedAt": null
+    },
+    {
+      "id": "mwxoo6pp13p2z",
+      "word": "legacy",
+      "phonetic": "/ˈlɛɡəsi/",
+      "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/legacy-us.mp3",
+      "meaning": "n. 遗产；遗留物；遗留影响；adj. （系统、软件）遗留的；旧的；沿用下来的",
+      "dateAdded": "2026-11-26T15:04:27.901Z",
+      "sentences": [
+        {
+          "id": "mwxoo6pprz6gp",
+          "text": "The data from the legacy system will be migrated to the new platform before go-live.",
+          "translation": "旧系统的数据将在上线前迁移到新平台。",
+          "usageNote": "adj. legacy system/data/application 遗留系统/数据/应用（legacy + 名词，指旧的、待替换或迁移的，IT 项目里极常见）",
+          "dateAdded": "2026-11-26T15:04:27.901Z"
+        },
+        {
+          "id": "mwxoo6pphygpo",
+          "text": "The agency wants to retire the legacy system once the new one is stable.",
+          "translation": "客户机构希望新系统稳定后就停用旧系统。",
+          "usageNote": "adj. retire/decommission a legacy system 停用、下线旧系统（decommission 退役，迁移项目的收尾步骤）",
+          "dateAdded": "2026-11-26T15:04:27.901Z"
+        },
+        {
+          "id": "mwxoo6ppckb2m",
+          "text": "Some of the defects were caused by compatibility issues with the legacy interface.",
+          "translation": "部分缺陷是由与旧接口的兼容性问题引起的。",
+          "usageNote": "adj. legacy interface/code/format 旧接口/旧代码/旧格式（排查问题时常说 legacy 部分，compatibility 兼容性）",
+          "dateAdded": "2026-11-26T15:04:27.901Z"
+        },
+        {
+          "id": "mwxoo6pp64f8m",
+          "text": "The letter templates inherited some wording from the legacy version, which needs to be updated.",
+          "translation": "信件模板沿用了旧版本的一些措辞，需要更新。",
+          "usageNote": "adj. the legacy version 旧版本（对比 the latest version；inherit from the legacy 沿用旧内容）",
+          "dateAdded": "2026-11-26T15:04:27.901Z"
+        },
+        {
+          "id": "mwxoo6pp83bqu",
+          "text": "The late founder left a legacy of innovation that the company still follows today.",
+          "translation": "已故创始人留下了创新的传统，公司至今仍遵循。",
+          "usageNote": "n. a legacy of sth 某种遗留的影响或传统（leave a legacy 留下遗产或影响，较书面）",
+          "dateAdded": "2026-11-26T15:04:27.901Z"
+        },
+        {
+          "id": "mwxoo6pp53mx8",
+          "text": "Mr Lee Kuan Yew's legacy continues to shape Singapore's public policy.",
+          "translation": "李光耀先生留下的遗产继续影响着新加坡的公共政策。",
+          "usageNote": "n. sb's legacy 某人的遗产、影响（人物、历史语境，也可指物质遗产 inheritance）",
+          "dateAdded": "2026-11-26T15:04:27.901Z"
+        },
+        {
+          "id": "mwxoo6pp55z2k",
+          "text": "The project team is dealing with the legacy of poorly documented code from earlier phases.",
+          "translation": "项目团队正在处理前期阶段留下的、文档不足的代码问题。",
+          "usageNote": "n. the legacy of sth 某事留下的后果（常带负面意味，如 the legacy of technical debt 技术债遗留问题）",
+          "dateAdded": "2026-11-26T15:04:27.901Z"
+        }
+      ],
+      "derivedWords": [
+        {
+          "id": "mwxoo6pp8n1hv",
+          "word": "legacy system",
+          "translation": "n. 遗留系统（IT 常用词，与 new system 相对）"
+        },
+        {
+          "id": "mwxoo6pqp0efa",
+          "word": "inherit",
+          "translation": "v. 继承；沿袭（inherit sth from sb/sth）"
+        },
+        {
+          "id": "mwxoo6pqll31x",
+          "word": "heritage",
+          "translation": "n. 遗产；传统（偏文化和历史，如 heritage site 文化遗产地）"
+        }
+      ],
+      "review": null,
+      "learned": false,
+      "learnedAt": null
+    },
+    {
+      "id": "mx2l4m5dd9kye",
+      "word": "probably",
+      "phonetic": "/ˈprɑbəˌbli/",
+      "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/probably-us.mp3",
+      "meaning": "adv. 很可能，大概（把握约七八成）",
+      "dateAdded": "2026-11-30T01:24:06.816Z",
+      "sentences": [
+        {
+          "id": "mx2l4m5dgbf8i",
+          "text": "The batch job will probably finish before 6pm, but I'll confirm once the logs are checked.",
+          "translation": "批处理任务很可能在下午六点前完成，不过等日志查完我再确认。",
+          "usageNote": "放在助动词后、实义动词前：will probably finish、is probably caused by；否定句放在 won't 前：We probably won't make the deadline.（不要写成 won't probably）。单独回答 Probably. 表示「大概吧」。把握程度：definitely > probably > possibly / maybe。 新加坡职场：The issue is probably caused by the data format. 问题很可能是数据格式引起的。Probably we can go live next week. 句首也可以，语气更口语。",
+          "dateAdded": "2026-11-30T01:24:06.816Z"
+        }
+      ],
+      "derivedWords": [
+        {
+          "id": "mx2l4m5d4yzpr",
+          "word": "probable",
+          "translation": "adj. 很可能的，It is probable that the vendor will reply today."
+        },
+        {
+          "id": "mx2l4m5dxhhuu",
+          "word": "probability",
+          "translation": "n. 可能性，概率，There is a high probability of delay."
+        },
+        {
+          "id": "mx2l4m5d8cmfm",
+          "word": "probably not",
+          "translation": "固定说法，大概不会，Will UAT finish on time? Probably not."
+        }
+      ],
+      "review": null,
+      "learned": false,
+      "learnedAt": null
+    },
+    {
+      "id": "mx402nn147eql",
+      "word": "given that",
+      "phonetic": "/ˈɡɪvən ðæt/",
+      "audio": "",
+      "meaning": "conj. 考虑到；鉴于；假定",
+      "dateAdded": "2026-12-01T01:10:15.852Z",
+      "sentences": [
+        {
+          "id": "mx402nn1pq4yf",
+          "text": "Given that the UAT starts on Monday, we need to freeze the test data by Friday.",
+          "translation": "考虑到 UAT 周一开始，我们需要在周五之前冻结测试数据。",
+          "usageNote": "Given that + 主语 + 动词，放句首，表示已知的前提，后面接建议或结论。",
+          "dateAdded": "2026-12-01T01:10:15.852Z"
+        },
+        {
+          "id": "mx402nn1506i7",
+          "text": "We will go live in phases, given that the timeline is tight.",
+          "translation": "鉴于时间紧迫，我们将分阶段上线。",
+          "usageNote": "也可以放句中，前面加逗号。同类说法：considering that、seeing that。",
+          "dateAdded": "2026-12-01T01:10:15.852Z"
+        },
+        {
+          "id": "mx402nn19o5ka",
+          "text": "Given the tight timeline, we will go live in phases.",
+          "translation": "鉴于时间紧迫，我们将分阶段上线。",
+          "usageNote": "given 后面直接接名词时没有 that。",
+          "dateAdded": "2026-12-01T01:10:15.852Z"
+        },
+        {
+          "id": "mx402nn1grd9c",
+          "text": "The system must respond within a given time.",
+          "translation": "系统必须在规定时间内响应。",
+          "usageNote": "衍生词 given 作形容词，表示特定的、规定的。",
+          "dateAdded": "2026-12-01T01:10:15.852Z"
+        },
+        {
+          "id": "mx402nn166huu",
+          "text": "Please give us the test data by Wednesday.",
+          "translation": "请在周三之前把测试数据给我们。",
+          "usageNote": "衍生词 give 作动词，表示给、提供。",
+          "dateAdded": "2026-12-01T01:10:15.852Z"
+        }
+      ],
+      "derivedWords": [
+        {
+          "id": "mx402nn1ledkp",
+          "word": "given",
+          "translation": "adj. 特定的；规定的"
+        },
+        {
+          "id": "mx402nn1ifwiw",
+          "word": "give",
+          "translation": "v. 给；提供"
+        }
+      ],
+      "review": null,
+      "learned": false,
+      "learnedAt": null
+    },
+    {
+      "id": "mx408h9et94en",
+      "word": "trial",
+      "phonetic": "/ˈtraɪəl/",
+      "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/trial-us.mp3",
+      "meaning": "n. 试验；试用；试运行；审判；考验；adj. 试验性的；试用的",
+      "dateAdded": "2026-12-01T01:14:47.521Z",
+      "sentences": [
+        {
+          "id": "mx408h9ej3zu1",
+          "text": "We will do a trial run of the new batch job on Thursday before the actual go-live.",
+          "translation": "正式上线之前，我们周四会先对新的批处理任务做一次试运行。",
+          "usageNote": "trial run：试运行，正式启用前先跑一遍，看有没有问题。",
+          "dateAdded": "2026-12-01T01:14:47.521Z"
+        },
+        {
+          "id": "mx408h9ecac3o",
+          "text": "The vendor offers a 30-day free trial of the monitoring tool.",
+          "translation": "供应商为这个监控工具提供 30 天免费试用。",
+          "usageNote": "free trial：免费试用；on trial 表示在试用中。",
+          "dateAdded": "2026-12-01T01:14:47.521Z"
+        },
+        {
+          "id": "mx408h9euhblj",
+          "text": "The trial period for the new process ends on 31 December.",
+          "translation": "新流程的试运行期在 12 月 31 日结束。",
+          "usageNote": "trial period：试用期或试运行期，在这里 trial 当形容词用，修饰后面的名词。",
+          "dateAdded": "2026-12-01T01:14:47.521Z"
+        },
+        {
+          "id": "mx408h9e799rw",
+          "text": "We fixed the issue through trial and error.",
+          "translation": "我们通过反复试验解决了这个问题。",
+          "usageNote": "trial and error：反复试验，不断试错。",
+          "dateAdded": "2026-12-01T01:14:47.521Z"
+        },
+        {
+          "id": "mx408h9eisarw",
+          "text": "The case will go to trial next month.",
+          "translation": "这个案子下个月开庭审理。",
+          "usageNote": "go to trial：开庭；on trial 在这里表示被审判，要看上下文。",
+          "dateAdded": "2026-12-01T01:14:47.521Z"
+        },
+        {
+          "id": "mx408h9eeb0lb",
+          "text": "Dealing with unexpected downtime was a real trial for the team.",
+          "translation": "应对突发停机对团队来说是一次真正的考验。",
+          "usageNote": "这里 trial 指令人吃苦头的事或考验，多为书面用法。",
+          "dateAdded": "2026-12-01T01:14:47.521Z"
+        }
+      ],
+      "derivedWords": [
+        {
+          "id": "mx408h9e74sab",
+          "word": "trial run",
+          "translation": "n. 试运行"
+        },
+        {
+          "id": "mx408h9eb71er",
+          "word": "trial period",
+          "translation": "n. 试用期；试运行期"
+        },
+        {
+          "id": "mx408h9eyl94l",
+          "word": "pilot",
+          "translation": "n. 试点；试运行（近义词，更强调小范围先行）"
+        }
+      ],
+      "review": null,
+      "learned": false,
+      "learnedAt": null
+    },
+    {
+      "id": "mx4u2pl0mqw9y",
+      "word": "quite simply",
+      "phonetic": "/kwaɪt ˈsɪmpli/",
+      "audio": "",
+      "meaning": "adv. 简直；说白了；干脆就是",
+      "dateAdded": "2026-12-01T15:10:06.852Z",
+      "sentences": [
+        {
+          "id": "mx4u2pl0hotbn",
+          "text": "Quite simply, the vendor did not meet the UAT requirements.",
+          "translation": "说白了，供应商没有达到 UAT 的要求。",
+          "usageNote": "放在句首或谓语前，用来强调接下来的话是直截了当的事实；常见于评价、书评和报告",
+          "dateAdded": "2026-12-01T15:10:06.852Z"
+        },
+        {
+          "id": "mx4u2pl035wt8",
+          "text": "The tender was quite simply too expensive for the agency.",
+          "translation": "这份标书对该机构来说实在太贵了。",
+          "usageNote": "",
+          "dateAdded": "2026-12-01T15:10:06.852Z"
+        }
+      ],
+      "derivedWords": [
+        {
+          "id": "mx4u2pl0lmebx",
+          "word": "quite",
+          "translation": "adv. 相当；完全"
+        },
+        {
+          "id": "mx4u2pl1xy7qf",
+          "word": "simply",
+          "translation": "adv. 简单地；仅仅；简直"
+        },
+        {
+          "id": "mx4u2pl1yfun8",
+          "word": "simple",
+          "translation": "adj. 简单的"
+        }
+      ],
+      "review": null,
+      "learned": false,
+      "learnedAt": null
+    },
+    {
+      "id": "mx5eusup1m19i",
+      "word": "fantasy",
+      "phonetic": "/ˈfæntəsi/",
+      "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/fantasy-us.mp3",
+      "meaning": "n. 幻想；空想；奇幻文学",
+      "dateAdded": "2026-12-02T00:51:49.776Z",
+      "sentences": [
+        {
+          "id": "mx5eusuprads6",
+          "text": "Howl's Moving Castle is a classic fantasy novel.",
+          "translation": "《哈尔的移动城堡》是一部经典的奇幻小说。",
+          "usageNote": "作定语修饰名词，如 fantasy author / novel / world；作\"文学类型\"时不可数，指\"一个幻想\"时可数（a fantasy）",
+          "dateAdded": "2026-12-02T00:51:49.776Z"
+        },
+        {
+          "id": "mx5eusupudt0c",
+          "text": "The timeline in the proposal is pure fantasy; the vendor cannot deliver in two weeks.",
+          "translation": "提案里的时间表纯属空想，供应商不可能两周内交付。",
+          "usageNote": "pure fantasy 表示\"不切实际的空想\"",
+          "dateAdded": "2026-12-02T00:51:49.776Z"
+        },
+        {
+          "id": "mx5fxtx19urvi",
+          "text": "Fixing all defects, finishing UAT and deploying in one week is pure fantasy.",
+          "translation": "一周内修完所有缺陷、完成 UAT 并上线，纯属空想。",
+          "usageNote": "会议场景，口语直白，对内部同事说可以；对 LTA 要委婉些，用 unrealistic",
+          "dateAdded": "2026-12-02T01:22:10.740Z"
+        },
+        {
+          "id": "mx5fxtx1sfimn",
+          "text": "Kindly note that the proposed timeline is not realistic given the open defects.",
+          "translation": "请注意，鉴于仍有未解决的缺陷，所提议的时间表并不现实。",
+          "usageNote": "邮件场景，正式邮件不用 fantasy，改用 unrealistic 或 not realistic",
+          "dateAdded": "2026-12-02T01:22:10.740Z"
+        }
+      ],
+      "derivedWords": [
+        {
+          "id": "mx5eusup1fk7h",
+          "word": "fantastic",
+          "translation": "adj. 极好的；奇异的"
+        },
+        {
+          "id": "mx5eusuppohd2",
+          "word": "fantasize",
+          "translation": "v. 幻想"
+        }
+      ],
+      "review": null,
+      "learned": false,
+      "learnedAt": null
+    },
+    {
+      "id": "mx5eusup1nvzx",
+      "word": "among",
+      "phonetic": "/əˈmʌŋ/",
+      "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/among-us.mp3",
+      "meaning": "prep. 在……之中（三者及以上）；属于……之一",
+      "dateAdded": "2026-12-02T00:51:49.776Z",
+      "sentences": [
+        {
+          "id": "mx5eusupnm223",
+          "text": "Among the issues raised during UAT, data accuracy was the most urgent.",
+          "translation": "在 UAT 期间提出的问题中，数据准确性最紧迫。",
+          "usageNote": "among 后接复数名词或群体；放在句首时常引起倒装，如 Among the attendees were officers from the agency.",
+          "dateAdded": "2026-12-02T00:51:49.776Z"
+        },
+        {
+          "id": "mx5eusuplnpg7",
+          "text": "The agency is among the first to adopt AI-based inspection.",
+          "translation": "该机构是最早采用 AI 巡检的机构之一。",
+          "usageNote": "among the + 最高级 = ……之一；between 一般只用于两者之间",
+          "dateAdded": "2026-12-02T00:51:49.776Z"
+        },
+        {
+          "id": "mx5fxtx18xpxm",
+          "text": "Among the open defects, the data mismatch in the PPS report is the most critical.",
+          "translation": "在未解决的缺陷中，PPS 报告里的数据不一致问题最严重。",
+          "usageNote": "会议场景；among 后接复数名词或群体，放句首时可引起倒装",
+          "dateAdded": "2026-12-02T01:22:10.740Z"
+        },
+        {
+          "id": "mx5fxtx171rg0",
+          "text": "Kindly note that, among the 12 defects raised during UAT, 9 have been fixed and retested.",
+          "translation": "请注意，在 UAT 期间提出的 12 个缺陷中，9 个已修复并重新测试。",
+          "usageNote": "邮件场景，汇报进度",
+          "dateAdded": "2026-12-02T01:22:10.740Z"
+        }
+      ],
+      "derivedWords": [
+        {
+          "id": "mx5eusupuz278",
+          "word": "amongst",
+          "translation": "prep. 同 among（更书面，英式常用）"
+        }
+      ],
+      "review": null,
+      "learned": false,
+      "learnedAt": null
+    },
+    {
+      "id": "mx5eusupsef47",
+      "word": "enthral",
+      "phonetic": "/ɛnθˈrɔl/",
+      "audio": "",
+      "meaning": "v. 使着迷；深深吸引（美式拼写 enthrall）",
+      "dateAdded": "2026-12-02T00:51:49.776Z",
+      "sentences": [
+        {
+          "id": "mx5eusup89xpu",
+          "text": "Her stories have enthralled children and adults for decades.",
+          "translation": "她的故事几十年来一直让孩子和成年人着迷。",
+          "usageNote": "常用被动：be enthralled by / with sth",
+          "dateAdded": "2026-12-02T00:51:49.776Z"
+        },
+        {
+          "id": "mx5eusupswsux",
+          "text": "The officials were enthralled by the live demo of the inspection platform.",
+          "translation": "官员们被巡检平台的现场演示深深吸引。",
+          "usageNote": "会议场景，描述客户对演示的反应；日常会议邮件中更常用 impressed by",
+          "dateAdded": "2026-12-02T00:51:49.776Z"
+        }
+      ],
+      "derivedWords": [
+        {
+          "id": "mx5eusup98rb4",
+          "word": "enthralled",
+          "translation": "adj. 着迷的"
+        },
+        {
+          "id": "mx5eusup33htt",
+          "word": "enthralling",
+          "translation": "adj. 引人入胜的"
+        }
+      ],
+      "review": null,
+      "learned": false,
+      "learnedAt": null
+    },
+    {
+      "id": "mx5eusup576og",
+      "word": "ever since",
+      "phonetic": "/ˈɛvɚ sɪns/",
+      "audio": "",
+      "meaning": "adv. 从那以后一直；conj. 自从……以来一直",
+      "dateAdded": "2026-12-02T00:51:49.776Z",
+      "sentences": [
+        {
+          "id": "mx5eusup6vwh0",
+          "text": "The system has been stable ever since we deployed the patch.",
+          "translation": "自从部署了补丁，系统一直很稳定。",
+          "usageNote": "作连词引导时间从句；主句多用现在完成时",
+          "dateAdded": "2026-12-02T00:51:49.776Z"
+        },
+        {
+          "id": "mx5eusupas461",
+          "text": "The contract was awarded in 2023, and the team has worked with the agency ever since.",
+          "translation": "合同于 2023 年授予，团队从那时起一直与该机构合作。",
+          "usageNote": "作副词时放在句末，指\"从那时到现在\"",
+          "dateAdded": "2026-12-02T00:51:49.776Z"
+        },
+        {
+          "id": "mx5fxtx1u5b9w",
+          "text": "The batch job has been failing ever since we upgraded the database.",
+          "translation": "自从升级数据库后，这个批处理任务就一直失败。",
+          "usageNote": "会议场景，描述问题的起因；作连词引导时间从句，主句多用现在完成时",
+          "dateAdded": "2026-12-02T01:22:10.740Z"
+        },
+        {
+          "id": "mx5fxtx1r3q95",
+          "text": "We have been monitoring the job ever since the fix was deployed on Monday, and no errors have been observed.",
+          "translation": "自周一部署修复以来，我们一直在监控该任务，没有发现错误。",
+          "usageNote": "邮件场景，向 LTA 汇报修复后的情况",
+          "dateAdded": "2026-12-02T01:22:10.740Z"
+        }
+      ],
+      "derivedWords": [],
+      "review": null,
+      "learned": false,
+      "learnedAt": null
+    },
+    {
+      "id": "mx5eusupa7r58",
+      "word": "describe A as B",
+      "phonetic": "/dɪˈskraɪb ə æz bi/",
+      "audio": "",
+      "meaning": "v. 把 A 描述为 B；称 A 为 B",
+      "dateAdded": "2026-12-02T00:51:49.776Z",
+      "sentences": [
+        {
+          "id": "mx5eusuqk6y5a",
+          "text": "The vendor described the delay as a minor issue.",
+          "translation": "供应商把这次延误说成是小问题。",
+          "usageNote": "B 可以是名词或形容词；被动形式为 A is described as B",
+          "dateAdded": "2026-12-02T00:51:49.776Z"
+        },
+        {
+          "id": "mx5eusuqor35c",
+          "text": "The new platform has been described as a game changer by the agency.",
+          "translation": "该机构称这个新平台是改变游戏规则的产品。",
+          "usageNote": "",
+          "dateAdded": "2026-12-02T00:51:49.776Z"
+        },
+        {
+          "id": "mx5fxtx1779e6",
+          "text": "She was described by Neil Gaiman as the best children's writer of the last forty years.",
+          "translation": "尼尔·盖曼称她为过去四十年最好的儿童文学作家。",
+          "usageNote": "A is described as B 是被动形式",
+          "dateAdded": "2026-12-02T01:22:10.740Z"
+        },
+        {
+          "id": "mx5fxtx106knu",
+          "text": "How would you describe this bug, as a blocker or as a minor issue?",
+          "translation": "你会把这个 bug 定为阻塞性问题，还是小问题？",
+          "usageNote": "会议场景，讨论缺陷严重程度",
+          "dateAdded": "2026-12-02T01:22:10.740Z"
+        },
+        {
+          "id": "mx5fxtx1pget4",
+          "text": "LTA described the requirement as mandatory for go-live.",
+          "translation": "LTA 将该需求定为上线的必要条件。",
+          "usageNote": "邮件场景，转述客户对需求的定性",
+          "dateAdded": "2026-12-02T01:22:10.740Z"
+        }
+      ],
+      "derivedWords": [
+        {
+          "id": "mx5eusuqjigyf",
+          "word": "description",
+          "translation": "n. 描述；说明"
+        },
+        {
+          "id": "mx5eusuqxazke",
+          "word": "descriptive",
+          "translation": "adj. 描述性的"
+        }
+      ],
+      "review": null,
+      "learned": false,
+      "learnedAt": null
+    },
+    {
+      "id": "mx5fxtx1vputj",
+      "word": "humorous",
+      "phonetic": "/ˈhjumɚəs/",
+      "audio": "",
+      "meaning": "adj. 幽默的；有趣的；好笑的",
+      "dateAdded": "2026-12-02T01:22:10.740Z",
+      "sentences": [
+        {
+          "id": "mx5fxtx18vi2o",
+          "text": "Her magical, humorous stories have enthralled children and adults.",
+          "translation": "她充满魔法又幽默的故事一直让孩子和成年人着迷。",
+          "usageNote": "形容人指有幽默感，形容事物指逗人发笑；美式和英式拼写相同（不写 humourous）",
+          "dateAdded": "2026-12-02T01:22:10.740Z"
+        },
+        {
+          "id": "mx5fxtx1kqh3e",
+          "text": "He made a humorous comment to ease the tension during the defect review.",
+          "translation": "他在缺陷评审时说了句幽默的话来缓和气氛。",
+          "usageNote": "会议场景，描述气氛",
+          "dateAdded": "2026-12-02T01:22:10.740Z"
+        },
+        {
+          "id": "mx5fxtx11p76d",
+          "text": "Thanks for the humorous reminder about the deadline; message received.",
+          "translation": "谢谢你那句幽默的截止日期提醒，我收到了。",
+          "usageNote": "邮件场景，同事之间轻松的回复；对 LTA 正式邮件不用",
+          "dateAdded": "2026-12-02T01:22:10.740Z"
+        }
+      ],
+      "derivedWords": [
+        {
+          "id": "mx5fxtx1fgdlx",
+          "word": "humor",
+          "translation": "n. 幽默（英式 humour）"
+        },
+        {
+          "id": "mx5fxtx110n39",
+          "word": "humorously",
+          "translation": "adv. 幽默地"
+        },
+        {
+          "id": "mx5fxtx1af2k4",
+          "word": "humorist",
+          "translation": "n. 幽默作家"
+        }
+      ],
+      "review": null,
+      "learned": false,
+      "learnedAt": null
+    },
+    {
+      "id": "mx6c1gx98lbcz",
+      "word": "illustrate",
+      "meaning": "v. 给……配插图；举例说明；阐明",
+      "phonetic": "/ˈɪləˌstreɪt/",
+      "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/illustrate-uk.mp3",
+      "dateAdded": "2026-12-02T16:20:48.237Z",
+      "sentences": [
+        {
+          "id": "mx6c1gx9ldc0z",
+          "text": "The book was illustrated by a well-known artist.",
+          "translation": "这本书由一位知名画家配插图。",
+          "usageNote": "be illustrated by + 画师，书籍版权页常写 Illustrated by …",
+          "dateAdded": "2026-12-02T16:20:48.237Z"
+        },
+        {
+          "id": "mx6c1gx9j0jtj",
+          "text": "Could you illustrate this issue with an example from the UAT data?",
+          "translation": "你能用 UAT 数据里的一个例子来说明这个问题吗？",
+          "usageNote": "会议场景，请对方举例说明",
+          "dateAdded": "2026-12-02T16:20:48.237Z"
+        },
+        {
+          "id": "mx6c1gx91bvz7",
+          "text": "As illustrated in the diagram below, the batch job runs after the daily data load completes.",
+          "translation": "如下图所示，批处理任务在每日数据加载完成后运行。",
+          "usageNote": "邮件场景，引出附图或表格",
+          "dateAdded": "2026-12-02T16:20:48.237Z"
+        }
+      ],
+      "derivedWords": [
+        {
+          "id": "mx6c1gx950lw1",
+          "word": "illustration",
+          "translation": "n. 插图；例证"
+        },
+        {
+          "id": "mx6c1gx9vihte",
+          "word": "illustrator",
+          "translation": "n. 插画师"
+        },
+        {
+          "id": "mx6c1gx9hd858",
+          "word": "illustrative",
+          "translation": "adj. 说明性的；作例证的"
         }
       ],
       "review": null,
@@ -13138,6 +13832,7 @@
     "mrj3crarpw29v": "2026-10-22T04:11:40.339Z",
     "mvnlkrt0nika7": "2026-10-25T09:02:45.822Z",
     "mvgufs2yc9hf4": "2026-11-20T05:56:49.763Z",
-    "mwrnchy5d8ddi": "2026-11-22T09:40:55.220Z"
+    "mwrnchy5d8ddi": "2026-11-22T09:40:55.220Z",
+    "mx3zzpasro73d": "2026-12-01T01:10:07.185Z"
   }
 }
