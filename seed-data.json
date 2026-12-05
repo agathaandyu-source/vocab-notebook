@@ -1,6 +1,6 @@
 {
   "version": 8,
-  "exportedAt": "2026-12-02T16:20:51.975Z",
+  "exportedAt": "2026-12-05T10:03:09.720Z",
   "words": [
     {
       "id": "mrgcs6d8xqakh",
@@ -1811,7 +1811,7 @@
       "word": "whereas",
       "phonetic": "/(h)wɛɹˈæz/",
       "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/whereas-us.mp3",
-      "meaning": "然而，表示相反",
+      "meaning": "conj. 而；然而（表示相反）；鉴于（法律文书）",
       "dateAdded": "2026-07-12T14:27:17.133Z",
       "sentences": [
         {
@@ -1820,9 +1820,55 @@
           "translation": "他喜欢茶，而我喜欢咖啡。",
           "usageNote": "",
           "dateAdded": "2026-07-12T14:27:17.133Z"
+        },
+        {
+          "id": "mxa8cvu7hrqom",
+          "text": "Siti is handling the tickets, whereas Wei Ming is preparing the report.",
+          "translation": "Siti 负责处理工单，而 Wei Ming 负责准备报告。",
+          "usageNote": "A, whereas B：前后两件事形成对比，中间用逗号，两边都是完整的句子。",
+          "dateAdded": "2026-12-05T09:48:47.023Z"
+        },
+        {
+          "id": "mxa8cvu7vfk1v",
+          "text": "The old system takes two hours to process the batch, whereas the new one takes only ten minutes.",
+          "translation": "旧系统处理这批数据要两小时，而新系统只要十分钟。",
+          "usageNote": "对比新旧、前后、数量差异时最常用，报告里很自然。",
+          "dateAdded": "2026-12-05T09:48:47.023Z"
+        },
+        {
+          "id": "mxa8cvu7uigts",
+          "text": "Whereas the first phase focuses on data migration, the second phase will cover user training.",
+          "translation": "第一阶段侧重数据迁移，而第二阶段会涵盖用户培训。",
+          "usageNote": "放句首时，Whereas 引导前半句，后半句是对比的另一面，后面用逗号隔开。",
+          "dateAdded": "2026-12-05T09:48:47.023Z"
+        },
+        {
+          "id": "mxa8cvu7pj24g",
+          "text": "WHEREAS the Authority requires the Contractor to deliver the system by 31 March 2027, the parties agree as follows.",
+          "translation": "鉴于管理局要求承包商在 2027 年 3 月 31 日之前交付系统，双方同意如下。",
+          "usageNote": "合同开头的 Whereas 条款（recitals）表示「鉴于……」，是背景说明，不是对比。你读招标文件和合同时会遇到。",
+          "dateAdded": "2026-12-05T09:48:47.023Z"
+        },
+        {
+          "id": "mxa8cvu7949d1",
+          "text": "Some users prefer the mobile app, while others use the web portal.",
+          "translation": "有些用户喜欢手机应用，另一些用户用网页门户。",
+          "usageNote": "while 也可以表示对比，口语里更常用；whereas 更正式，且不会和「当……时」的 while 混淆。",
+          "dateAdded": "2026-12-05T09:48:47.023Z"
         }
       ],
-      "derivedWords": [],
+      "derivedWords": [
+        {
+          "id": "mxa8cvu7te4h1",
+          "word": "whereby",
+          "translation": "conj. 凭此；据此（通过某种方式或规则）"
+        },
+        {
+          "id": "mxa8cvu7xcu5s",
+          "word": "while",
+          "translation": "conj. 而；当……时；虽然（近义，更口语）"
+        }
+      ],
       "review": {
         "stage": 0,
         "cycleStart": "2026-07-12T14:46:05.979Z",
@@ -13763,9 +13809,9 @@
     {
       "id": "mx6c1gx98lbcz",
       "word": "illustrate",
-      "meaning": "v. 给……配插图；举例说明；阐明",
       "phonetic": "/ˈɪləˌstreɪt/",
       "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/illustrate-uk.mp3",
+      "meaning": "v. 给……配插图；举例说明；阐明",
       "dateAdded": "2026-12-02T16:20:48.237Z",
       "sentences": [
         {
@@ -13805,6 +13851,556 @@
           "id": "mx6c1gx9hd858",
           "word": "illustrative",
           "translation": "adj. 说明性的；作例证的"
+        }
+      ],
+      "review": null,
+      "learned": false,
+      "learnedAt": null
+    },
+    {
+      "id": "mx89b1wwuxov0",
+      "word": "misfortune",
+      "phonetic": "/mɪˈsfɔrtʃən/",
+      "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/misfortune-us.mp3",
+      "meaning": "n. 不幸；厄运；不幸的事",
+      "dateAdded": "2026-12-04T00:39:48.847Z",
+      "sentences": [
+        {
+          "id": "mx89b1wwgdwco",
+          "text": "It is quite a misfortune to be born the eldest of three.",
+          "translation": "生为三个孩子中的老大，是相当不幸的事。",
+          "usageNote": "a misfortune 可数，指一件不幸的事；misfortune 不可数，指厄运；比 bad luck 更书面",
+          "dateAdded": "2026-12-04T00:39:48.847Z"
+        },
+        {
+          "id": "mx89b1ww3qdaa",
+          "text": "It was just a misfortune that the server went down during the demo.",
+          "translation": "演示期间服务器宕机，纯属不走运。",
+          "usageNote": "会议场景，说明是意外而非人为失误",
+          "dateAdded": "2026-12-04T00:39:48.847Z"
+        },
+        {
+          "id": "mx89b1wwonhzl",
+          "text": "Unfortunately, the overnight data load failed; we will rerun the batch job this morning.",
+          "translation": "很遗憾，昨晚的数据加载失败了，我们今早会重新运行批处理任务。",
+          "usageNote": "邮件场景，misfortune 偏书面，邮件里更常用它的派生词 unfortunately",
+          "dateAdded": "2026-12-04T00:39:48.847Z"
+        }
+      ],
+      "derivedWords": [
+        {
+          "id": "mx89b1wwz6fhr",
+          "word": "unfortunate",
+          "translation": "adj. 不幸的；遗憾的"
+        },
+        {
+          "id": "mx89b1wwegi1p",
+          "word": "unfortunately",
+          "translation": "adv. 不幸地；遗憾的是"
+        },
+        {
+          "id": "mx89b1wwf3ebt",
+          "word": "fortune",
+          "translation": "n. 运气；财富"
+        }
+      ],
+      "review": null,
+      "learned": false,
+      "learnedAt": null
+    },
+    {
+      "id": "mx89b1wwnk3kc",
+      "word": "set out",
+      "phonetic": "/sɛt aʊt/",
+      "audio": "",
+      "meaning": "phr. v. 出发；着手（做某事）；列明；阐述",
+      "dateAdded": "2026-12-04T00:39:48.847Z",
+      "sentences": [
+        {
+          "id": "mx89b1wwkvtf8",
+          "text": "The three sisters set out to seek their fortunes.",
+          "translation": "三姐妹出发去闯荡谋生。",
+          "usageNote": "set out to do sth 着手 / 打算做某事；set out for + 地点 出发前往",
+          "dateAdded": "2026-12-04T00:39:48.847Z"
+        },
+        {
+          "id": "mx89b1ww36ks3",
+          "text": "We set out to cut the report run time, but the first fix did not work.",
+          "translation": "我们本来打算缩短报告运行时间，但第一次修复没有奏效。",
+          "usageNote": "会议场景，交代最初的目标",
+          "dateAdded": "2026-12-04T00:39:48.847Z"
+        },
+        {
+          "id": "mx89b1wwv5fkt",
+          "text": "The requirements are set out in Section 3 of the attached document.",
+          "translation": "需求列在附件文档的第 3 节。",
+          "usageNote": "邮件场景，be set out in 表示\"被列明在……\"",
+          "dateAdded": "2026-12-04T00:39:48.847Z"
+        }
+      ],
+      "derivedWords": [
+        {
+          "id": "mx89b1wwefj4t",
+          "word": "set off",
+          "translation": "phr. v. 出发；引发"
+        },
+        {
+          "id": "mx89b1wwcaguf",
+          "word": "set up",
+          "translation": "phr. v. 设立；搭建"
+        }
+      ],
+      "review": null,
+      "learned": false,
+      "learnedAt": null
+    },
+    {
+      "id": "mx89b1wwzx99f",
+      "word": "seek",
+      "phonetic": "/sik/",
+      "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/seek-us.mp3",
+      "meaning": "v. 寻找；寻求；设法获得（过去式、过去分词均为 sought）",
+      "dateAdded": "2026-12-04T00:39:48.847Z",
+      "sentences": [
+        {
+          "id": "mx89b1wwaifv5",
+          "text": "The three sisters set out to seek their fortunes.",
+          "translation": "三姐妹出发去闯荡谋生。",
+          "usageNote": "seek one's fortune 闯荡谋出路；seek 比 look for 更正式",
+          "dateAdded": "2026-12-04T00:39:48.847Z"
+        },
+        {
+          "id": "mx89b1wwisyz4",
+          "text": "We need to seek LTA's approval before changing the report format.",
+          "translation": "更改报告格式前，我们需要先获得 LTA 的批准。",
+          "usageNote": "会议场景；seek approval / clarification / advice 是常用搭配",
+          "dateAdded": "2026-12-04T00:39:48.847Z"
+        },
+        {
+          "id": "mx89b1wwejblj",
+          "text": "We would like to seek your confirmation on the revised UAT schedule.",
+          "translation": "想请您确认修订后的 UAT 时间表。",
+          "usageNote": "邮件场景，正式礼貌的请求；seek to do sth 表示力图做某事",
+          "dateAdded": "2026-12-04T00:39:48.847Z"
+        }
+      ],
+      "derivedWords": [
+        {
+          "id": "mx89b1wwpidwm",
+          "word": "seeker",
+          "translation": "n. 寻求者"
+        },
+        {
+          "id": "mx89b1wxcqrze",
+          "word": "sought-after",
+          "translation": "adj. 抢手的；受欢迎的"
+        }
+      ],
+      "review": null,
+      "learned": false,
+      "learnedAt": null
+    },
+    {
+      "id": "mx89b1wxpf0yi",
+      "word": "well to do",
+      "phonetic": "/wɛl tu du/",
+      "audio": "",
+      "meaning": "adj. 富裕的；家境殷实的",
+      "dateAdded": "2026-12-04T00:39:48.847Z",
+      "sentences": [
+        {
+          "id": "mx89b1wx9wj4t",
+          "text": "Her parents were well to do.",
+          "translation": "她的父母家境殷实。",
+          "usageNote": "作定语时常写成 well-to-do（a well-to-do family）；比 rich 委婉，近义词 well off",
+          "dateAdded": "2026-12-04T00:39:48.847Z"
+        },
+        {
+          "id": "mx89b1wxma0ub",
+          "text": "The pilot area is mostly well-to-do housing estates, so the traffic data may not represent the whole island.",
+          "translation": "试点区域大多是富裕住宅区，所以交通数据可能无法代表全岛。",
+          "usageNote": "会议场景，说明数据样本的偏差；邮件里很少用，描述人群时多用 affluent",
+          "dateAdded": "2026-12-04T00:39:48.847Z"
+        }
+      ],
+      "derivedWords": [
+        {
+          "id": "mx89b1wxr1hup",
+          "word": "well off",
+          "translation": "adj. 富裕的"
+        },
+        {
+          "id": "mx89b1wx7hj8n",
+          "word": "affluent",
+          "translation": "adj. 富裕的（更正式）"
+        },
+        {
+          "id": "mx89b1wxbuekq",
+          "word": "the well-to-do",
+          "translation": "n. 富人（总称）"
+        }
+      ],
+      "review": null,
+      "learned": false,
+      "learnedAt": null
+    },
+    {
+      "id": "mx89b1wxiowex",
+      "word": "prosperous",
+      "phonetic": "/ˈprɑspɚəs/",
+      "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/prosperous-us.mp3",
+      "meaning": "adj. 繁荣的；兴旺的；富裕的",
+      "dateAdded": "2026-12-04T00:39:48.847Z",
+      "sentences": [
+        {
+          "id": "mx89b1wx10t8d",
+          "text": "Market Chipping is a prosperous town.",
+          "translation": "市场奇平（Market Chipping）是个繁荣的小镇。",
+          "usageNote": "形容地方、国家、生意、人",
+          "dateAdded": "2026-12-04T00:39:48.847Z"
+        },
+        {
+          "id": "mx89b1wxs4eyx",
+          "text": "A prosperous transport network depends on well-maintained roads and rail.",
+          "translation": "繁荣的交通网络离不开维护良好的道路和铁路。",
+          "usageNote": "会议场景，谈项目的大背景和价值",
+          "dateAdded": "2026-12-04T00:39:48.847Z"
+        },
+        {
+          "id": "mx89b1wxcr5pv",
+          "text": "We look forward to a long and prosperous partnership with LTA.",
+          "translation": "期待与 LTA 建立长久而兴旺的合作关系。",
+          "usageNote": "邮件场景，结尾客套话",
+          "dateAdded": "2026-12-04T00:39:48.847Z"
+        }
+      ],
+      "derivedWords": [
+        {
+          "id": "mx89b1wxnpc1y",
+          "word": "prosper",
+          "translation": "v. 繁荣；成功"
+        },
+        {
+          "id": "mx89b1wxtqp6p",
+          "word": "prosperity",
+          "translation": "n. 繁荣；富裕"
+        }
+      ],
+      "review": null,
+      "learned": false,
+      "learnedAt": null
+    },
+    {
+      "id": "mx89b1wyaorw1",
+      "word": "eldest",
+      "phonetic": "/ˈɛldəst/",
+      "audio": "",
+      "meaning": "adj. 最年长的（用于兄弟姐妹）；n. 最年长者",
+      "dateAdded": "2026-12-04T00:39:48.847Z",
+      "sentences": [
+        {
+          "id": "mx89b1wysro5s",
+          "text": "Sophie Hatter was the eldest of three sisters.",
+          "translation": "苏菲·哈特是三姐妹中的老大。",
+          "usageNote": "eldest 只用于家庭成员；the eldest of three 指三者中最大的；两者之间用 elder",
+          "dateAdded": "2026-12-04T00:39:48.847Z"
+        },
+        {
+          "id": "mx89b1wyjqnxd",
+          "text": "I'm the eldest of three, so I'm used to coordinating everyone.",
+          "translation": "我是三个孩子里的老大，所以习惯协调大家。",
+          "usageNote": "会议场景，开场闲聊或自我介绍",
+          "dateAdded": "2026-12-04T00:39:48.847Z"
+        },
+        {
+          "id": "mx89b1wy8rqwj",
+          "text": "Kindly note that the oldest open defect dates back to October.",
+          "translation": "请注意，最早未解决的缺陷可以追溯到十月。",
+          "usageNote": "邮件场景，描述事物的新旧用 oldest，不用 eldest",
+          "dateAdded": "2026-12-04T00:39:48.847Z"
+        }
+      ],
+      "derivedWords": [
+        {
+          "id": "mx89b1wyls6y9",
+          "word": "elder",
+          "translation": "adj. 年长的（两者比较）"
+        },
+        {
+          "id": "mx89b1wyfph8l",
+          "word": "elderly",
+          "translation": "adj. 上了年纪的"
+        }
+      ],
+      "review": null,
+      "learned": false,
+      "learnedAt": null
+    },
+    {
+      "id": "mx89b1wysb38e",
+      "word": "quite",
+      "phonetic": "/kwaɪt/",
+      "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/quite-1-us.mp3",
+      "meaning": "adv. 相当；颇；完全；十分",
+      "dateAdded": "2026-12-04T00:39:48.847Z",
+      "sentences": [
+        {
+          "id": "mx89b1wyqygn1",
+          "text": "It is quite a misfortune.",
+          "translation": "这可真是不幸。",
+          "usageNote": "quite a + 名词 = 好一个……、相当……的，语序是 quite a，不是 a quite；quite + 不可分级形容词 = 完全（quite impossible）",
+          "dateAdded": "2026-12-04T00:39:48.847Z"
+        },
+        {
+          "id": "mx89b1wy3qzph",
+          "text": "The test results were quite good, but we still need to fix two defects.",
+          "translation": "测试结果相当不错，但我们还需要修复两个缺陷。",
+          "usageNote": "会议场景；英式 quite good 语气偏克制，意思是不错但留有余地",
+          "dateAdded": "2026-12-04T00:39:48.847Z"
+        },
+        {
+          "id": "mx89b1wyv4xzs",
+          "text": "Kindly note that the data volume is quite large, so the report may take up to an hour to generate.",
+          "translation": "请注意，数据量相当大，所以生成报告最多可能需要一小时。",
+          "usageNote": "邮件场景，提醒句",
+          "dateAdded": "2026-12-04T00:39:48.847Z"
+        }
+      ],
+      "derivedWords": [
+        {
+          "id": "mx89b1wykh22g",
+          "word": "quite simply",
+          "translation": "adv. 简直；说白了"
+        },
+        {
+          "id": "mx89b1wylbapf",
+          "word": "quite a few",
+          "translation": "pron. 不少；相当多"
+        },
+        {
+          "id": "mx89b1wyvfb6z",
+          "word": "quite a bit",
+          "translation": "adv. 很多；相当多"
+        }
+      ],
+      "review": null,
+      "learned": false,
+      "learnedAt": null
+    },
+    {
+      "id": "mx89h3ebxl8j3",
+      "word": "boot",
+      "phonetic": "/but/",
+      "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/boot-us.mp3",
+      "meaning": "n. 靴子；（英式）汽车后备箱；v. 启动（电脑、系统）；踢",
+      "dateAdded": "2026-12-04T00:44:30.707Z",
+      "sentences": [
+        {
+          "id": "mx89h3ecjqdmn",
+          "text": "In Ingary, things like seven-league boots really exist.",
+          "translation": "在英格利国，七里靴这类东西真实存在。",
+          "usageNote": "n. 靴子，通常成对用复数 boots；seven-league boots 是童话里一步跨七里格的魔法靴，引申为\"飞速前进\"",
+          "dateAdded": "2026-12-04T00:44:30.707Z"
+        },
+        {
+          "id": "mx89h3ecnfjr0",
+          "text": "After the patch, the server takes about ten minutes to boot up.",
+          "translation": "打完补丁后，服务器大约要十分钟才能启动完成。",
+          "usageNote": "会议场景；boot up 指开机、系统启动；boot time 指启动时间",
+          "dateAdded": "2026-12-04T00:44:30.707Z"
+        },
+        {
+          "id": "mx89h3ecjmdyf",
+          "text": "Kindly note that the application may take a few minutes to boot up after the restart, so please wait before logging in.",
+          "translation": "请注意，重启后应用可能需要几分钟才能启动完成，请稍候再登录。",
+          "usageNote": "邮件场景，通知系统维护后的状态",
+          "dateAdded": "2026-12-04T00:44:30.707Z"
+        },
+        {
+          "id": "mx89h3ecr084j",
+          "text": "Please put the luggage in the boot of the car.",
+          "translation": "请把行李放进汽车后备箱。",
+          "usageNote": "英式用法，美式叫 trunk；习语 get the boot 表示\"被解雇\"",
+          "dateAdded": "2026-12-04T00:44:30.707Z"
+        }
+      ],
+      "derivedWords": [
+        {
+          "id": "mx89h3ecbnldg",
+          "word": "reboot",
+          "translation": "v./n. 重启"
+        },
+        {
+          "id": "mx89h3ecktx0g",
+          "word": "bootable",
+          "translation": "adj. 可启动的"
+        },
+        {
+          "id": "mx89h3ecmfnuk",
+          "word": "bootstrap",
+          "translation": "v./n. 自举；引导加载"
+        }
+      ],
+      "review": null,
+      "learned": false,
+      "learnedAt": null
+    },
+    {
+      "id": "mx89lpq9lqr06",
+      "word": "even",
+      "phonetic": "/ˈivɪn/",
+      "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/even-us.mp3",
+      "meaning": "adv. 甚至；连……都；（加强比较级）更加；conj. 即使（even if / even though）；adj. 平的；均匀的；偶数的",
+      "dateAdded": "2026-12-04T00:48:06.273Z",
+      "sentences": [
+        {
+          "id": "mx89lpqadjusl",
+          "text": "She was not even the child of a poor woodcutter.",
+          "translation": "她甚至连穷樵夫的孩子都不是。",
+          "usageNote": "even 放在被强调的词或短语前；not even 表示\"连……都不\"，把程度推到极点",
+          "dateAdded": "2026-12-04T00:48:06.273Z"
+        },
+        {
+          "id": "mx89lpqap5kpb",
+          "text": "Even the senior developers could not reproduce the bug.",
+          "translation": "连资深开发人员都无法重现这个 bug。",
+          "usageNote": "会议场景，强调问题难度",
+          "dateAdded": "2026-12-04T00:48:06.273Z"
+        },
+        {
+          "id": "mx89lpqa0hhjt",
+          "text": "Kindly note that even if the fix is deployed today, the report will only reflect the new data from tomorrow.",
+          "translation": "请注意，即使今天部署了修复，报告也要从明天起才会反映新数据。",
+          "usageNote": "邮件场景；even if 引导假设性让步，even though 引导已发生的事实",
+          "dateAdded": "2026-12-04T00:48:06.273Z"
+        },
+        {
+          "id": "mx89lpqa7jj5k",
+          "text": "The new query is even faster than the previous version.",
+          "translation": "新的查询比之前的版本还要快。",
+          "usageNote": "会议场景；even + 比较级 = 更加，不能用 very 修饰比较级",
+          "dateAdded": "2026-12-04T00:48:06.273Z"
+        }
+      ],
+      "derivedWords": [
+        {
+          "id": "mx89lpqax1whv",
+          "word": "evenly",
+          "translation": "adv. 均匀地；平均地"
+        },
+        {
+          "id": "mx89lpqa2qx7o",
+          "word": "uneven",
+          "translation": "adj. 不平的；不均匀的"
+        },
+        {
+          "id": "mx89lpqamr2gv",
+          "word": "evenness",
+          "translation": "n. 平坦；均匀"
+        }
+      ],
+      "review": null,
+      "learned": false,
+      "learnedAt": null
+    },
+    {
+      "id": "mx8aa771dig2q",
+      "word": "used to",
+      "phonetic": "/juzd tu/",
+      "audio": "",
+      "meaning": "phr. 过去常常（做某事）；习惯于（做某事）；被用来（做某事）",
+      "dateAdded": "2026-12-04T01:07:08.653Z",
+      "sentences": [
+        {
+          "id": "mx8aa771mxnrb",
+          "text": "I used to get up early.",
+          "translation": "我以前经常早起。",
+          "usageNote": "used to do：后接动词原形，说的是过去的习惯或状态，通常暗示现在已经不同",
+          "dateAdded": "2026-12-04T01:07:08.653Z"
+        },
+        {
+          "id": "mx8aa771vuipw",
+          "text": "I'm used to getting up early.",
+          "translation": "我习惯了早起。",
+          "usageNote": "be used to doing：这里的 to 是介词，后面接名词或动词的 -ing 形式，表示现在已经习惯",
+          "dateAdded": "2026-12-04T01:07:08.653Z"
+        },
+        {
+          "id": "mx8aa771w95pk",
+          "text": "This app is used to learn English.",
+          "translation": "这个应用被用来学习英语。",
+          "usageNote": "be used to do：is used 是 use 的被动形式，to learn English 说明用途，to 后接动词原形",
+          "dateAdded": "2026-12-04T01:07:08.653Z"
+        }
+      ],
+      "derivedWords": [
+        {
+          "id": "mx8aa771sakfm",
+          "word": "use",
+          "translation": "v. 使用"
+        },
+        {
+          "id": "mx8aa771oe6og",
+          "word": "usage",
+          "translation": "n. 用法；使用"
+        }
+      ],
+      "review": null,
+      "learned": false,
+      "learnedAt": null
+    },
+    {
+      "id": "mxa8v3q6v7dav",
+      "word": "linking verb",
+      "meaning": "n. 系动词；连系动词（也叫 copula，不能单独作谓语，后接表语，表示主语的身份、特征或状态）",
+      "phonetic": "/ˈlɪŋkɪŋ vɝb/",
+      "audio": "",
+      "dateAdded": "2026-12-05T10:02:57.053Z",
+      "sentences": [
+        {
+          "id": "mxa8v3q7gv85e",
+          "text": "She seems happy today.",
+          "translation": "她今天看起来很开心。",
+          "usageNote": "be 类：be 动词（am / is / are / was / were）加 seem，表示身份或状态",
+          "dateAdded": "2026-12-05T10:02:57.053Z"
+        },
+        {
+          "id": "mxa8v3q7h6gcf",
+          "text": "Please keep quiet. The baby is sleeping.",
+          "translation": "请保持安静，宝宝在睡觉。",
+          "usageNote": "保持类：keep、remain、stay，表示保持某种状态",
+          "dateAdded": "2026-12-05T10:02:57.053Z"
+        },
+        {
+          "id": "mxa8v3q7ycpvw",
+          "text": "It's getting dark outside.",
+          "translation": "外面天渐渐黑了。",
+          "usageNote": "变化类：get、become、turn、grow，表示变成某种状态",
+          "dateAdded": "2026-12-05T10:02:57.053Z"
+        },
+        {
+          "id": "mxa8v3q7cx8gc",
+          "text": "This soup smells good.",
+          "translation": "这汤闻起来很香。",
+          "usageNote": "感官类：look、feel、smell、sound、taste，后面接形容词，不接副词（不说 smells well）",
+          "dateAdded": "2026-12-05T10:02:57.053Z"
+        }
+      ],
+      "derivedWords": [
+        {
+          "id": "mxa8v3q7mb0gb",
+          "word": "link",
+          "translation": "v. 连接；联系"
+        },
+        {
+          "id": "mxa8v3q7pwbof",
+          "word": "linking",
+          "translation": "adj. 连接的"
+        },
+        {
+          "id": "mxa8v3q7tvujo",
+          "word": "copula",
+          "translation": "n. 系词（语法术语）"
         }
       ],
       "review": null,
