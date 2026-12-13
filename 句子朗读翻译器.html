@@ -1,0 +1,535 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>句子朗读翻译器 / Sentence Reader</title>
+<style>
+  * { box-sizing: border-box; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+    background: #f5f5f0;
+    color: #2c2c2a;
+  }
+  h1 { font-size: 20px; font-weight: 600; margin-bottom: 4px; }
+  .sub { color: #888780; font-size: 13px; margin-bottom: 20px; }
+  textarea {
+    width: 100%;
+    min-height: 140px;
+    padding: 12px;
+    border: 1px solid #d3d1c7;
+    border-radius: 8px;
+    font-size: 15px;
+    line-height: 1.6;
+    resize: vertical;
+    font-family: inherit;
+  }
+  .controls {
+    display: flex;
+    gap: 10px;
+    margin: 12px 0 20px;
+    align-items: center;
+    flex-wrap: wrap;
+  }
+  button {
+    padding: 8px 16px;
+    border: 1px solid #b4b2a9;
+    border-radius: 8px;
+    background: white;
+    cursor: pointer;
+    font-size: 14px;
+  }
+  button:hover { background: #efeee8; }
+  button.primary {
+    background: #26215c;
+    color: white;
+    border-color: #26215c;
+  }
+  button.primary:hover { background: #3c3489; }
+  select {
+    padding: 7px 10px;
+    border-radius: 8px;
+    border: 1px solid #b4b2a9;
+    font-size: 13px;
+    background: white;
+  }
+  .row {
+    background: white;
+    border: 1px solid #e5e4de;
+    border-radius: 10px;
+    padding: 12px 14px;
+    margin-bottom: 10px;
+    display: flex;
+    gap: 12px;
+    align-items: flex-start;
+  }
+  .row-num {
+    color: #b4b2a9;
+    font-size: 12px;
+    min-width: 20px;
+    padding-top: 3px;
+  }
+  .row-content { flex: 1; }
+  .en-text { font-size: 16px; line-height: 1.6; margin-bottom: 4px; }
+  .zh-text {
+    font-size: 14px;
+    color: #5f5e5a;
+    line-height: 1.5;
+    min-height: 20px;
+  }
+  .zh-text.loading { color: #b4b2a9; font-style: italic; }
+  .ipa-text {
+    font-size: 13px;
+    color: #3c3489;
+    line-height: 1.7;
+    margin-bottom: 4px;
+    font-family: "Lucida Sans Unicode", "Segoe UI", "Noto Sans", sans-serif;
+  }
+  .ipa-text.loading { color: #b4b2a9; font-style: italic; }
+  .ipa-miss { color: #b4b2a9; }
+  .play-btn {
+    background: #eeedfe;
+    border: 1px solid #cecbf6;
+    color: #26215c;
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    font-size: 14px;
+    flex-shrink: 0;
+    padding: 0;
+  }
+  .play-btn:hover { background: #cecbf6; }
+  .play-btn.playing { background: #7f77dd; color: white; }
+  .play-btn.listening { background: #f0997b; color: white; }
+  .check-result {
+    font-size: 13px;
+    margin-top: 6px;
+    line-height: 1.6;
+  }
+  .word-ok { color: #0f6e56; }
+  .word-bad { color: #993c1d; text-decoration: line-through; text-decoration-color: #f0997b; }
+  .check-score { font-weight: 500; margin-right: 6px; }
+  #status {
+    font-size: 13px;
+    color: #888780;
+    margin-bottom: 10px;
+  }
+  #result { margin-top: 10px; }
+</style>
+</head>
+<body>
+
+<h1>句子朗读翻译器</h1>
+<div class="sub">粘贴一段英文，自动按句拆分 · 逐句朗读 · 自动翻译成中文</div>
+
+<div class="controls" style="margin-bottom:8px;">
+  <span style="color:#888780;font-size:13px;">默认示例：</span>
+  <button onclick="loadSample('learning')">学习方法</button>
+  <button onclick="loadSample('standup')">每日站会汇报</button>
+  <button onclick="loadSample('resume')">简历</button>
+</div>
+
+<textarea id="input" placeholder="在此粘贴英文作文……">Learning a new language takes patience and consistent practice. Many people give up too early because they expect quick results. However, small daily habits, like reading one paragraph or listening to one short recording, can lead to real progress over time. The key is to stay curious and keep going even when it feels slow.</textarea>
+
+<div class="controls">
+  <button class="primary" onclick="processText()">拆分并翻译</button>
+  <button onclick="clearAll()">清空</button>
+  <span style="color:#888780;font-size:13px;">语速</span>
+  <select id="rateSelect">
+    <option value="0.7">慢</option>
+    <option value="0.85">较慢</option>
+    <option value="1" selected>正常</option>
+    <option value="1.15">较快</option>
+  </select>
+  <select id="voiceSelect"></select>
+  <span style="color:#888780;font-size:13px;">音高</span>
+  <select id="pitchSelect">
+    <option value="0.9">低沉</option>
+    <option value="1" selected>正常</option>
+    <option value="1.1">上扬</option>
+  </select>
+</div>
+<div class="sub" style="margin:-14px 0 16px;">提示：Chrome/Edge 里名字带 "Natural" 或 "Online" 的发音人听感更接近真人口语，比系统默认机械音自然</div>
+
+<div id="status"></div>
+<div id="result"></div>
+
+<script>
+let sentences = [];
+let voices = [];
+
+function loadVoices() {
+  voices = speechSynthesis.getVoices().filter(v => v.lang.startsWith('en'));
+  const naturalPattern = /natural|online|neural/i;
+  voices.sort((a, b) => {
+    const aNat = naturalPattern.test(a.name) ? 0 : 1;
+    const bNat = naturalPattern.test(b.name) ? 0 : 1;
+    return aNat - bNat;
+  });
+  const sel = document.getElementById('voiceSelect');
+  sel.innerHTML = '';
+  voices.forEach((v, i) => {
+    const opt = document.createElement('option');
+    opt.value = i;
+    opt.textContent = (naturalPattern.test(v.name) ? '★ ' : '') + v.name + ' (' + v.lang + ')';
+    sel.appendChild(opt);
+  });
+}
+speechSynthesis.onvoiceschanged = loadVoices;
+loadVoices();
+
+function splitSentences(text) {
+  text = text.trim();
+  if (!text) return [];
+  // 按句末标点拆分，同时保留标点；简单处理常见缩写避免误拆
+  const abbrevPattern = /\b(Mr|Mrs|Ms|Dr|Prof|Sr|Jr|vs|etc|e\.g|i\.e|St|U\.S|U\.K)\.$/;
+  const raw = text.split(/(?<=[;:])\s+|(?<=[.!?])\s+(?=[A-Z"'])/);
+
+  // 第一遍：把明显是缩写导致的误拆合并回上一句
+  let step1 = [];
+  for (let i = 0; i < raw.length; i++) {
+    let seg = raw[i].trim();
+    if (!seg) continue;
+    if (step1.length && abbrevPattern.test(step1[step1.length - 1])) {
+      step1[step1.length - 1] += ' ' + seg;
+    } else {
+      step1.push(seg);
+    }
+  }
+
+  // 第二遍：编号（如 "2." "(3)" "1)"）会被上面的规则粘在上一句末尾
+  // （因为编号后面紧跟大写字母，正则在编号前不会切分）。
+  // 这里把粘在句尾的编号切下来，挪到下一句开头。
+  const trailingListMarker = /[.!?]\s+(\(?\d{1,3}[.)）、]\)?)\s*$/;
+  for (let i = 0; i < step1.length - 1; i++) {
+    const m = step1[i].match(trailingListMarker);
+    if (m) {
+      step1[i] = step1[i].slice(0, m.index + 1).trim();
+      step1[i + 1] = m[1] + ' ' + step1[i + 1];
+    }
+  }
+
+  return step1.length ? step1 : [text];
+}
+
+async function translateSentence(text) {
+  // 主接口：MyMemory
+  try {
+    const res = await fetch('https://api.mymemory.translated.net/get?q=' + encodeURIComponent(text) + '&langpair=en|zh-CN');
+    const data = await res.json();
+    if (data.responseData && data.responseData.translatedText && !/MYMEMORY WARNING/i.test(data.responseData.translatedText)) {
+      return data.responseData.translatedText;
+    }
+  } catch (e) {
+    console.warn('MyMemory 接口失败，切换备用接口', e);
+  }
+
+  // 备用接口：Google 翻译（免 key 端点）
+  try {
+    const res2 = await fetch('https://translate.googleapis.com/translate_a/single?client=gtx&sl=en&tl=zh-CN&dt=t&q=' + encodeURIComponent(text));
+    const data2 = await res2.json();
+    if (data2 && data2[0]) {
+      return data2[0].map(seg => seg[0]).join('');
+    }
+  } catch (e2) {
+    console.warn('备用接口也失败', e2);
+  }
+
+  return '(翻译失败，请检查网络或按 F12 看控制台报错)';
+}
+
+// ---- 音标：逐词查 dictionaryapi.dev，拼成整句 ----
+const ipaCache = new Map(); // word(lowercase) -> ipa string 或 null
+
+async function lookupIpa(word) {
+  const key = word.toLowerCase();
+  if (ipaCache.has(key)) return ipaCache.get(key);
+  let ipa = null;
+  try {
+    const res = await fetch('https://api.dictionaryapi.dev/api/v2/entries/en/' + encodeURIComponent(key));
+    if (res.ok) {
+      const data = await res.json();
+      const entry = data && data[0];
+      if (entry) {
+        ipa = entry.phonetic ||
+          (entry.phonetics || []).map(p => p.text).find(Boolean) || null;
+      }
+    }
+  } catch (e) {
+    ipa = null;
+  }
+  ipaCache.set(key, ipa);
+  return ipa;
+}
+
+async function loadAllIpa() {
+  const runId = ++ipaRunId;
+  // 收集所有句子里的不重复单词，限制并发为 4，避免被限流
+  const words = new Set();
+  sentences.forEach(s => {
+    (s.match(/[A-Za-z]+(?:'[A-Za-z]+)?/g) || []).forEach(w => words.add(w.toLowerCase()));
+  });
+  const queue = [...words].filter(w => !ipaCache.has(w));
+  let pos = 0;
+  async function worker() {
+    while (pos < queue.length) {
+      const w = queue[pos++];
+      await lookupIpa(w);
+      if (runId !== ipaRunId) return;
+    }
+  }
+  await Promise.all([worker(), worker(), worker(), worker()]);
+  if (runId !== ipaRunId) return; // 已被新一轮拆分取代
+
+  sentences.forEach((s, idx) => {
+    const el = document.getElementById('ipa-' + idx);
+    if (!el) return;
+    const tokens = s.match(/[A-Za-z]+(?:'[A-Za-z]+)?|\d+/g) || [];
+    el.innerHTML = tokens.map(t => {
+      const ipa = ipaCache.get(t.toLowerCase());
+      if (ipa) return escapeHtml(ipa);
+      return `<span class="ipa-miss">${escapeHtml(t)}</span>`;
+    }).join(' ');
+    el.classList.remove('loading');
+  });
+}
+let ipaRunId = 0;
+
+async function processText() {
+  const text = document.getElementById('input').value;
+  sentences = splitSentences(text);
+  const resultDiv = document.getElementById('result');
+  const statusDiv = document.getElementById('status');
+  resultDiv.innerHTML = '';
+
+  if (sentences.length === 0) {
+    statusDiv.textContent = '请先输入英文内容';
+    return;
+  }
+
+  statusDiv.textContent = `共 ${sentences.length} 句，翻译中…`;
+
+  sentences.forEach((s, idx) => {
+    const row = document.createElement('div');
+    row.className = 'row';
+    row.innerHTML = `
+      <button class="play-btn" id="play-${idx}" onclick="speak(${idx})">▶</button>
+      <button class="play-btn" id="mic-${idx}" onclick="startRecognition(${idx})" title="跟读检测">🎤</button>
+      <div class="row-content">
+        <div class="row-num">${idx + 1}</div>
+        <div class="en-text">${escapeHtml(s)}</div>
+        <div class="ipa-text loading" id="ipa-${idx}">音标加载中…</div>
+        <div class="zh-text loading" id="zh-${idx}">翻译中…</div>
+        <div class="check-result" id="check-${idx}"></div>
+      </div>
+    `;
+    resultDiv.appendChild(row);
+  });
+
+  // 音标与翻译并行加载，互不阻塞
+  loadAllIpa();
+
+  // 逐句翻译，控制间隔避免免费接口限流
+  for (let i = 0; i < sentences.length; i++) {
+    const zh = await translateSentence(sentences[i]);
+    const el = document.getElementById('zh-' + i);
+    el.textContent = zh;
+    el.classList.remove('loading');
+    statusDiv.textContent = `翻译中… (${i + 1}/${sentences.length})`;
+    await new Promise(r => setTimeout(r, 350));
+  }
+  statusDiv.textContent = `完成，共 ${sentences.length} 句`;
+}
+
+function escapeHtml(str) {
+  const div = document.createElement('div');
+  div.textContent = str;
+  return div.innerHTML;
+}
+
+let currentUtterance = null;
+
+function speak(idx) {
+  speechSynthesis.cancel();
+  document.querySelectorAll('.play-btn').forEach(b => b.classList.remove('playing'));
+
+  const text = sentences[idx];
+  const utter = new SpeechSynthesisUtterance(text);
+  const rate = parseFloat(document.getElementById('rateSelect').value);
+  utter.rate = rate;
+  const pitch = parseFloat(document.getElementById('pitchSelect').value);
+  utter.pitch = pitch;
+  const voiceIdx = document.getElementById('voiceSelect').value;
+  if (voices[voiceIdx]) utter.voice = voices[voiceIdx];
+
+  const btn = document.getElementById('play-' + idx);
+  btn.classList.add('playing');
+  utter.onend = () => btn.classList.remove('playing');
+  utter.onerror = () => btn.classList.remove('playing');
+
+  currentUtterance = utter;
+  speechSynthesis.speak(utter);
+}
+
+const sampleTexts = {
+  learning: "Learning a new language takes patience and consistent practice. Many people give up too early because they expect quick results. However, small daily habits, like reading one paragraph or listening to one short recording, can lead to real progress over time. The key is to stay curious and keep going even when it feels slow.",
+  standup: `Morning everyone! Here's my update.
+Yesterday I completed three items:
+1. The NIR DB Data Dictionary — internal review is done and handed over to Lloyd. No further follow-up needed on my end.
+2. REQ-000069 — the country code incident from Steven. Investigation is done, response sent. Waiting for his reply.
+3. REQ-000065 — the vaccine deletion error. Root cause was that the data was already deleted on 26 May. I've replied to NEHR and will follow up next Monday to close it out.
+Today, I'll be focusing on two items:
+1. REQ-000068 — the webservice HCI code investigation. I'm aiming to wrap this up before lunch.
+2. SR-CDA-NIR-2026-001 — continuing on the regression test cases and test results.
+No major blockers on my end. Just waiting on Steven for his reply.
+That's all from me. Thanks!`,
+  resume: `Good morning/afternoon. My name is Shao Jia. I'm a Java engineer with over a decade of experience in software development, currently working at NCS on the National Immunisation Registry—a mission-critical government healthcare system.
+I've been deeply involved in every stage of the NIR project. I started in 2015 as an intern, relocated to Singapore in 2017, and have served this platform through three major transformations: our GDC phase where I independently developed core features and resolved critical production issues; the GCC cloud migration to Azure, where I led security compliance initiatives including VAPT and OWASP Top 10 remediation—that experience became a key competitive advantage given the sensitivity of healthcare data; and now GCC2, where I'm contributing to the latest infrastructure evolution.
+What I'm most proud of is my ability to wear multiple hats. I code independently on enhancement SRs, I guide teams through complex technical challenges like Dubbo compatibility issues and legacy framework modernisation, and I take ownership of production incidents—using Jira to systematically manage their full lifecycle and coordinate closure with cross-functional stakeholders.
+Beyond the hands-on technical work, I've internalised the unique demands of government healthcare IT: regulatory compliance, zero-downtime deployments, managing large-scale concurrent access during emergencies—like the COVID vaccination module I helped deliver under pandemic pressure.
+I hold certifications in PMP, Scrum PSM, and AWS architectures, and I'm fluent in both English and Mandarin. I'm genuinely excited about the intersection of healthcare and technology, and I'm looking for my next role where I can bring this blend of technical depth, leadership experience, and healthcare domain knowledge.`
+};
+
+function loadSample(key) {
+  document.getElementById('input').value = sampleTexts[key] || '';
+  processText();
+}
+
+function clearAll() {
+  document.getElementById('input').value = '';
+  document.getElementById('result').innerHTML = '';
+  document.getElementById('status').textContent = '';
+  speechSynthesis.cancel();
+  sentences = [];
+}
+
+// ---- 跟读检测（语音识别） ----
+const SpeechRecognitionClass = window.SpeechRecognition || window.webkitSpeechRecognition;
+let currentRecognition = null;
+let currentRecognitionBtn = null;
+let recognitionTimeoutId = null;
+
+function normalizeWords(text) {
+  return text
+    .toLowerCase()
+    .replace(/[.,!?;:"'()]/g, '')
+    .trim()
+    .split(/\s+/)
+    .filter(Boolean);
+}
+
+function compareAndRender(target, spoken) {
+  const targetWords = normalizeWords(target);
+  const spokenWords = normalizeWords(spoken);
+  let matchCount = 0;
+  const rendered = targetWords.map((w, i) => {
+    const ok = spokenWords[i] === w;
+    if (ok) matchCount++;
+    return `<span class="${ok ? 'word-ok' : 'word-bad'}">${escapeHtml(w)}</span>`;
+  }).join(' ');
+  const score = targetWords.length ? Math.round((matchCount / targetWords.length) * 100) : 0;
+  return { score, html: rendered };
+}
+
+function resetRecognitionState() {
+  if (recognitionTimeoutId) {
+    clearTimeout(recognitionTimeoutId);
+    recognitionTimeoutId = null;
+  }
+  if (currentRecognitionBtn) {
+    currentRecognitionBtn.classList.remove('listening');
+  }
+  currentRecognition = null;
+  currentRecognitionBtn = null;
+}
+
+function startRecognition(idx) {
+  if (!SpeechRecognitionClass) {
+    document.getElementById('check-' + idx).innerHTML =
+      '<span style="color:#993c1d;">当前浏览器不支持语音识别，请用 Chrome 或 Edge 打开（且需要 https 网址，本地文件无法使用麦克风）</span>';
+    return;
+  }
+
+  // 如果上一个识别还在跑，先强制停掉，避免报 InvalidStateError
+  if (currentRecognition) {
+    try { currentRecognition.abort(); } catch (e) {}
+    resetRecognitionState();
+  }
+
+  speechSynthesis.cancel();
+  const micBtn = document.getElementById('mic-' + idx);
+  const resultDiv = document.getElementById('check-' + idx);
+
+  const recognition = new SpeechRecognitionClass();
+  recognition.lang = 'en-US';
+  // 持续模式：不会因为句中正常停顿/换气就自动判定结束，适合长句子
+  recognition.continuous = true;
+  recognition.interimResults = true;
+  recognition.maxAlternatives = 1;
+
+  let finalTranscript = '';
+
+  currentRecognition = recognition;
+  currentRecognitionBtn = micBtn;
+
+  micBtn.classList.add('listening');
+  resultDiv.innerHTML = '<span style="color:#888780;">听你读…</span>';
+
+  // 超时时间按句子长度动态给：单词越多，允许的时间越长
+  const wordCount = normalizeWords(sentences[idx]).length;
+  const timeoutMs = Math.min(25000, Math.max(8000, wordCount * 700 + 4000));
+
+  recognitionTimeoutId = setTimeout(() => {
+    // 用 stop() 而不是 abort()，让已经识别到的内容先结算，不直接丢弃
+    try { recognition.stop(); } catch (e) {}
+  }, timeoutMs);
+
+  recognition.onresult = (event) => {
+    for (let i = event.resultIndex; i < event.results.length; i++) {
+      if (event.results[i].isFinal) {
+        finalTranscript += event.results[i][0].transcript + ' ';
+      }
+    }
+  };
+
+  recognition.onerror = (event) => {
+    if (event.error === 'aborted') return; // 我们主动 abort 的情况不算错误
+    if (event.error === 'no-speech' && finalTranscript.trim()) return; // 已经识别到内容，忽略末尾的 no-speech
+    resultDiv.innerHTML = `<span style="color:#993c1d;">识别出错（${event.error}），请检查麦克风权限后重试</span>`;
+  };
+
+  recognition.onend = () => {
+    const spoken = finalTranscript.trim();
+    if (spoken) {
+      const { score, html } = compareAndRender(sentences[idx], spoken);
+      resultDiv.innerHTML =
+        `<span class="check-score" style="color:${score >= 80 ? '#0f6e56' : '#993c1d'}">匹配度 ${score}%</span>` +
+        `你说的：${html}`;
+    } else if (!resultDiv.textContent.includes('识别出错')) {
+      resultDiv.innerHTML = '<span style="color:#993c1d;">没识别到语音，请靠近麦克风重试</span>';
+    }
+    resetRecognitionState();
+  };
+
+  try {
+    recognition.start();
+  } catch (e) {
+    resultDiv.innerHTML = '<span style="color:#993c1d;">启动失败，请稍等一秒再试</span>';
+    resetRecognitionState();
+  }
+}
+
+window.addEventListener('DOMContentLoaded', () => {
+  processText();
+});
+</script>
+
+</body>
+</html>
