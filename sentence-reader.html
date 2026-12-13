@@ -248,8 +248,42 @@ async function translateSentence(text) {
 // ---- 音标：逐词查 dictionaryapi.dev，拼成整句 ----
 const ipaCache = new Map(); // word(lowercase) -> ipa string 或 null
 
+// 词汇抽屉共享的音标：同目录下的 seed-data.json，优先使用
+const vocabIpa = new Map();
+let vocabIpaLoaded = null;
+
+function loadVocabIpa() {
+  if (vocabIpaLoaded) return vocabIpaLoaded;
+  vocabIpaLoaded = (async () => {
+    try {
+      const res = await fetch('seed-data.json', { cache: 'no-cache' });
+      if (!res.ok) return;
+      const data = await res.json();
+      const wordKeys = ['word', '单词', 'term', 'name'];
+      const ipaKeys = ['phonetic', 'ipa', 'phonetics', 'pronunciation', '音标'];
+      (function scan(node) {
+        if (Array.isArray(node)) { node.forEach(scan); return; }
+        if (node && typeof node === 'object') {
+          const wk = wordKeys.find(k => typeof node[k] === 'string' && node[k].trim());
+          const ik = ipaKeys.find(k => typeof node[k] === 'string' && node[k].trim());
+          if (wk && ik) vocabIpa.set(node[wk].trim().toLowerCase(), node[ik].trim());
+          Object.values(node).forEach(scan);
+        }
+      })(data);
+      console.log('词汇抽屉音标已载入：' + vocabIpa.size + ' 个词');
+    } catch (e) {
+      console.warn('读取 seed-data.json 失败，改用在线词典', e);
+    }
+  })();
+  return vocabIpaLoaded;
+}
+
 async function lookupIpa(word) {
   const key = word.toLowerCase();
+  if (vocabIpa.has(key)) {
+    ipaCache.set(key, vocabIpa.get(key));
+    return vocabIpa.get(key);
+  }
   if (ipaCache.has(key)) return ipaCache.get(key);
   let ipa = null;
   try {
@@ -271,6 +305,8 @@ async function lookupIpa(word) {
 
 async function loadAllIpa() {
   const runId = ++ipaRunId;
+  await loadVocabIpa(); // 先读词汇抽屉的音标，命中的词不再请求在线词典
+  if (runId !== ipaRunId) return;
   // 收集所有句子里的不重复单词，限制并发为 4，避免被限流
   const words = new Set();
   sentences.forEach(s => {
