@@ -135,12 +135,35 @@
     margin-bottom: 10px;
   }
   #result { margin-top: 10px; }
+  .standup-panel { background: white; border: 1px solid #e5e4de; border-radius: 10px; padding: 10px 14px; margin-bottom: 14px; }
+  .standup-panel > summary { cursor: pointer; font-size: 15px; font-weight: 500; }
+  .standup-body { margin-top: 10px; }
+  .standup-save-row { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+  .standup-save-row input[type=date] { padding: 6px 8px; border: 1px solid #b4b2a9; border-radius: 8px; font-size: 14px; font-family: inherit; background: white; }
+  .standup-msg { font-size: 13px; color: #888780; }
+  .standup-msg.ok { color: #0f6e56; }
+  .standup-msg.err { color: #993c1d; }
+  .sd-tip, .sd-note, .sd-empty { font-size: 12px; color: #888780; margin: 6px 0; }
+  .sd-row { display: flex; gap: 8px; align-items: center; border-top: 1px solid #efeee8; padding: 8px 0; }
+  .sd-row.active .sd-date { color: #26215c; }
+  .sd-row.active { background: #f7f6ff; }
+  .sd-main { flex: 1; min-width: 0; cursor: pointer; }
+  .sd-date { font-size: 13px; font-weight: 500; }
+  .sd-preview { font-size: 13px; color: #5f5e5a; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .sd-btn { padding: 4px 10px; font-size: 12px; flex-shrink: 0; }
+  .sd-del { color: #993c1d; }
+  .standup-settings { margin-top: 8px; font-size: 13px; }
+  .standup-settings > summary { cursor: pointer; color: #5f5e5a; }
+  .standup-settings-body { display: flex; flex-direction: column; gap: 8px; margin-top: 8px; }
+  .standup-settings-body label { display: flex; flex-direction: column; gap: 4px; font-size: 13px; color: #5f5e5a; }
+  .standup-settings-body input { padding: 7px 10px; border: 1px solid #b4b2a9; border-radius: 8px; font-size: 14px; font-family: inherit; }
+  .standup-settings-body button { align-self: flex-start; }
 </style>
 </head>
 <body>
 
 <h1>句子朗读翻译器</h1>
-<div class="sub">粘贴一段英文，自动按句拆分 · 逐句朗读 · 自动翻译成中文 · Whisper 测试版 v1</div>
+<div class="sub">粘贴一段英文，自动按句拆分 · 逐句朗读 · 自动翻译成中文 · Whisper 测试版 v2</div>
 
 <div class="controls" style="margin-bottom:8px;">
   <span style="color:#888780;font-size:13px;">默认示例：</span>
@@ -170,6 +193,29 @@
   </select>
 </div>
 <div class="sub" style="margin:-14px 0 16px;">提示：Chrome/Edge 里名字带 "Natural" 或 "Online" 的发音人听感更接近真人口语，比系统默认机械音自然</div>
+
+<details class="standup-panel" open>
+  <summary>站会记录<span id="standupCount"></span></summary>
+  <div class="standup-body">
+    <div class="standup-save-row">
+      <input type="date" id="standupDate" aria-label="站会日期">
+      <button onclick="saveStandup()">保存站会</button>
+      <button onclick="syncStandups(false)">同步</button>
+      <span id="standupMsg" class="standup-msg"></span>
+    </div>
+    <div class="sd-tip">把输入框里的内容存为这一天的站会；同一天再保存会覆盖。</div>
+    <div id="standupList"></div>
+    <details class="standup-settings">
+      <summary>同步设置</summary>
+      <div class="standup-settings-body">
+        <label>私有仓库（用户名/仓库名）<input type="text" id="sdRepo" autocomplete="off"></label>
+        <label>令牌 <span id="sdTokenNote" class="sd-note"></span><input type="password" id="sdToken" placeholder="留空则用词汇抽屉里的令牌" autocomplete="off"></label>
+        <button onclick="saveStandupSettings()">保存设置并同步</button>
+        <div class="sd-note">记录存在私有仓库根目录的 standups.json，只通过 GitHub API 读写，不会出现在公开网站上。令牌只存在这台设备的浏览器里。</div>
+      </div>
+    </details>
+  </div>
+</details>
 
 <div id="asrStatus" style="font-size:13px;color:#888780;margin-bottom:6px;"></div>
 <div id="status"></div>
@@ -949,8 +995,266 @@ async function startRecognition(idx) {
   };
 }
 
+// ---- 站会记录：本机保存 + 同步到私有仓库（GitHub API，不经过公开网站）----
+const SD_LOCAL_KEY = 'standup-entries-v1';
+const SD_SETTINGS_KEY = 'standup-settings-v1';
+const SD_FILE = 'standups.json';
+const VOCAB_SETTINGS_KEY = 'vocab-settings-local-backup'; // 词汇抽屉存令牌的位置（同一网址下共用）
+let sdEntries = {};          // 日期 -> { date, text, updatedAt, deleted? }
+let sdActiveDate = '';
+let sdSyncRunning = null;
+let sdSyncAgain = false;
+const SD_WEEKDAYS = ['周日', '周一', '周二', '周三', '周四', '周五', '周六'];
+
+function sdLoadLocal() {
+  try {
+    const p = JSON.parse(localStorage.getItem(SD_LOCAL_KEY) || 'null');
+    sdEntries = (p && p.entries) || {};
+  } catch (e) { sdEntries = {}; }
+}
+function sdSaveLocal() {
+  try { localStorage.setItem(SD_LOCAL_KEY, JSON.stringify({ entries: sdEntries })); } catch (e) {}
+}
+function sdToday() {
+  const d = new Date(), p = n => String(n).padStart(2, '0');
+  return `${d.getFullYear()}-${p(d.getMonth() + 1)}-${p(d.getDate())}`;
+}
+function sdValidDate(s) { return /^\d{4}-\d{2}-\d{2}$/.test(s); }
+
+function sdReadJson(key) {
+  try { return JSON.parse(localStorage.getItem(key) || '{}') || {}; } catch (e) { return {}; }
+}
+// 令牌：优先用这里单独填的；没填就用词汇抽屉里存的那个
+// 仓库：没填就用“词汇抽屉的用户名/standup-notes”
+function sdSettings() {
+  const own = sdReadJson(SD_SETTINGS_KEY);
+  const vocab = sdReadJson(VOCAB_SETTINGS_KEY);
+  const token = (own.token || vocab.githubToken || '').trim();
+  let repo = (own.repo || '').trim();
+  if (!repo) {
+    const owner = (vocab.githubRepo || '').split('/')[0].trim();
+    if (owner) repo = owner + '/standup-notes';
+  }
+  return { token, repo, tokenFrom: own.token ? 'own' : (vocab.githubToken ? 'vocab' : '') };
+}
+
+function sdMsg(text, kind) {
+  const el = document.getElementById('standupMsg');
+  if (!el) return;
+  el.textContent = text;
+  el.className = 'standup-msg' + (kind ? ' ' + kind : '');
+}
+
+function sdRender() {
+  const list = document.getElementById('standupList');
+  const count = document.getElementById('standupCount');
+  if (!list) return;
+  const dates = Object.keys(sdEntries).filter(d => !sdEntries[d].deleted).sort().reverse();
+  if (count) count.textContent = dates.length ? `（${dates.length} 条）` : '';
+  if (!dates.length) {
+    list.innerHTML = '<div class="sd-empty">还没有保存过站会。在上面输入框写好后，点「保存站会」。</div>';
+    return;
+  }
+  list.innerHTML = dates.map(d => {
+    const e = sdEntries[d];
+    const wd = SD_WEEKDAYS[new Date(d + 'T00:00:00').getDay()] || '';
+    const preview = e.text.replace(/\s+/g, ' ').slice(0, 70) + (e.text.length > 70 ? '…' : '');
+    return `<div class="sd-row${d === sdActiveDate ? ' active' : ''}">
+      <div class="sd-main" onclick="loadStandup('${d}')">
+        <div class="sd-date">${d} ${wd}</div>
+        <div class="sd-preview">${escapeHtml(preview)}</div>
+      </div>
+      <button class="sd-btn" onclick="loadStandup('${d}')">载入</button>
+      <button class="sd-btn sd-del" onclick="deleteStandup('${d}')">删除</button>
+    </div>`;
+  }).join('');
+}
+
+function saveStandup() {
+  const text = document.getElementById('input').value.trim();
+  if (!text) { sdMsg('输入框是空的，先写好站会内容', 'err'); return; }
+  let date = document.getElementById('standupDate').value;
+  if (!sdValidDate(date)) date = sdToday();
+  const existed = sdEntries[date] && !sdEntries[date].deleted;
+  sdEntries[date] = { date, text, updatedAt: Date.now() };
+  sdActiveDate = date;
+  sdSaveLocal();
+  sdRender();
+  sdMsg(existed ? `已更新 ${date} 的站会` : `已保存 ${date} 的站会`, 'ok');
+  syncStandups(true);
+}
+
+function loadStandup(date) {
+  const e = sdEntries[date];
+  if (!e || e.deleted) return;
+  document.getElementById('input').value = e.text;
+  document.getElementById('standupDate').value = date;
+  sdActiveDate = date;
+  sdRender();
+  processText();
+  const r = document.getElementById('result');
+  if (r && r.scrollIntoView) r.scrollIntoView({ behavior: 'smooth', block: 'start' });
+}
+
+function deleteStandup(date) {
+  if (!sdEntries[date] || sdEntries[date].deleted) return;
+  if (!confirm(`删除 ${date} 的站会？`)) return;
+  // 留下删除标记，同步时其他设备也会删掉，不会被旧数据“复活”
+  sdEntries[date] = { date, text: '', deleted: true, updatedAt: Date.now() };
+  if (sdActiveDate === date) sdActiveDate = '';
+  sdSaveLocal();
+  sdRender();
+  sdMsg(`已删除 ${date}`, 'ok');
+  syncStandups(true);
+}
+
+// 同一天两边都有时，保留最后修改的那一份（删除也算一次修改）
+function sdMerge(remoteEntries) {
+  let added = 0, updated = 0, removed = 0;
+  Object.keys(remoteEntries || {}).forEach(d => {
+    const r = remoteEntries[d];
+    if (!r || !sdValidDate(d) || typeof r.updatedAt !== 'number') return;
+    const l = sdEntries[d];
+    if (!l || r.updatedAt > l.updatedAt) {
+      if (r.deleted) { if (l && !l.deleted) removed++; }
+      else if (!l || l.deleted) added++;
+      else updated++;
+      sdEntries[d] = { date: d, text: r.text || '', updatedAt: r.updatedAt, ...(r.deleted ? { deleted: true } : {}) };
+    }
+  });
+  return { added, updated, removed };
+}
+
+function sdUtf8ToB64(str) {
+  const bytes = new TextEncoder().encode(str);
+  let bin = '';
+  bytes.forEach(b => { bin += String.fromCharCode(b); });
+  return btoa(bin);
+}
+function sdB64ToUtf8(b64) {
+  const bin = atob(b64.replace(/\n/g, ''));
+  const bytes = new Uint8Array(bin.length);
+  for (let i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
+  return new TextDecoder().decode(bytes);
+}
+function sdHttpError(what, status) {
+  const e = new Error(`GitHub ${what}失败：HTTP ${status}`);
+  e.status = status;
+  return e;
+}
+
+async function sdGetRemote(s) {
+  const res = await fetch(`https://api.github.com/repos/${s.repo}/contents/${SD_FILE}`, {
+    headers: { 'Authorization': `Bearer ${s.token}`, 'Accept': 'application/vnd.github+json' },
+    cache: 'no-store'
+  });
+  if (res.status === 404) return { exists: false, sha: null, entries: {} };
+  if (!res.ok) throw sdHttpError('读取', res.status);
+  const j = await res.json();
+  let entries = {};
+  try { entries = (JSON.parse(sdB64ToUtf8(j.content || '')) || {}).entries || {}; } catch (e) { entries = {}; }
+  return { exists: true, sha: j.sha, entries };
+}
+
+async function sdPutRemote(s, sha) {
+  const body = {
+    message: `站会同步 · ${new Date().toISOString().slice(0, 16).replace('T', ' ')}`,
+    content: sdUtf8ToB64(JSON.stringify({ version: 1, entries: sdEntries }, null, 2))
+  };
+  if (sha) body.sha = sha;
+  const res = await fetch(`https://api.github.com/repos/${s.repo}/contents/${SD_FILE}`, {
+    method: 'PUT',
+    headers: { 'Authorization': `Bearer ${s.token}`, 'Accept': 'application/vnd.github+json', 'Content-Type': 'application/json' },
+    body: JSON.stringify(body)
+  });
+  if (!res.ok) throw sdHttpError('写入', res.status);
+  return res.json();
+}
+
+function sdSameEntries(a, b) {
+  const norm = o => JSON.stringify(Object.keys(o || {}).sort().map(k => [k, o[k].updatedAt, !!o[k].deleted, o[k].text]));
+  return norm(a) === norm(b);
+}
+
+// 双向同步：拉下私有仓库里的记录合并进来，有差别再推回去
+function syncStandups(silent) {
+  if (sdSyncRunning) { sdSyncAgain = true; return sdSyncRunning; }
+  sdSyncRunning = (async () => {
+    const s = sdSettings();
+    if (!s.token || !s.repo) {
+      if (!silent) sdMsg('还没设置同步：在下面「同步设置」填仓库和令牌（或先在词汇抽屉里填好令牌）', 'err');
+      else sdMsg('已存在本机（未设置同步）', '');
+      return;
+    }
+    sdMsg('同步中…', '');
+    try {
+      let remote = await sdGetRemote(s);
+      let summary = sdMerge(remote.entries);
+      sdSaveLocal();
+      sdRender();
+      if (!sdSameEntries(sdEntries, remote.entries)) {
+        try {
+          await sdPutRemote(s, remote.sha);
+        } catch (err) {
+          if (err.status !== 409 && err.status !== 422) throw err;
+          // 刚好别的设备也在写：重新拉一次、合并、再写
+          remote = await sdGetRemote(s);
+          const again = sdMerge(remote.entries);
+          summary = { added: summary.added + again.added, updated: summary.updated + again.updated, removed: summary.removed + again.removed };
+          sdSaveLocal();
+          sdRender();
+          await sdPutRemote(s, remote.sha);
+        }
+      }
+      const got = summary.added + summary.updated + summary.removed;
+      sdMsg(got ? `已同步（从其他设备拿到：新增 ${summary.added}，更新 ${summary.updated}，删除 ${summary.removed}）` : '已同步', 'ok');
+    } catch (err) {
+      console.error('standup sync failed', err);
+      let hint = err.message || String(err);
+      if (err.status === 401) hint = '令牌无效或已过期';
+      if (err.status === 403) hint = '令牌没有这个仓库的写入权限（需要 Contents: Read and write）';
+      if (err.status === 404) hint = `找不到仓库 ${s.repo}，或令牌没加上这个仓库`;
+      if (err instanceof TypeError) hint = '网络连接失败';
+      sdMsg(`同步失败：${hint}。记录仍保存在本机。`, 'err');
+    }
+  })().finally(() => {
+    sdSyncRunning = null;
+    if (sdSyncAgain) { sdSyncAgain = false; syncStandups(true); }
+  });
+  return sdSyncRunning;
+}
+
+function sdFillSettingsForm() {
+  const own = sdReadJson(SD_SETTINGS_KEY);
+  const s = sdSettings();
+  document.getElementById('sdRepo').value = own.repo || '';
+  document.getElementById('sdRepo').placeholder = s.repo || '用户名/standup-notes';
+  document.getElementById('sdToken').value = own.token || '';
+  const note = document.getElementById('sdTokenNote');
+  note.textContent = s.tokenFrom === 'own' ? '正在使用这里填的令牌'
+    : s.tokenFrom === 'vocab' ? '留空：正在使用词汇抽屉里的令牌'
+    : '这台设备还没有令牌，请填写';
+}
+
+function saveStandupSettings() {
+  const repo = document.getElementById('sdRepo').value.trim();
+  const token = document.getElementById('sdToken').value.trim();
+  try { localStorage.setItem(SD_SETTINGS_KEY, JSON.stringify({ repo, token })); } catch (e) {}
+  sdFillSettingsForm();
+  syncStandups(false);
+}
+
+function initStandups() {
+  sdLoadLocal();
+  document.getElementById('standupDate').value = sdToday();
+  sdFillSettingsForm();
+  sdRender();
+  syncStandups(true);
+}
+
 window.addEventListener('DOMContentLoaded', () => {
   startAsrWorker(); // 页面一打开就开始准备语音模型
+  initStandups();
   processText();
 });
 </script>
