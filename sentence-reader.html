@@ -519,19 +519,41 @@ function normalizeWords(text) {
 }
 
 function compareAndRender(target, spoken) {
-  const targetWords = normalizeWords(target);
-  const spokenWords = normalizeWords(spoken);
-  let matchCount = 0;
-  const rendered = targetWords.map((w, i) => {
-    const ok = spokenWords[i] === w;
-    if (ok) matchCount++;
-    return `<span class="${ok ? 'word-ok' : 'word-bad'}">${escapeHtml(w)}</span>`;
+  const norm = t => t.toLowerCase().replace(/[^a-z0-9]/g, '');
+  const tokens = target.trim().split(/\s+/).filter(Boolean); // 原文单词（保留标点显示）
+  const tw = tokens.map(norm);                               // 用来比对的归一化形式
+  const sw = spoken.trim().split(/[\s\-]+/).map(norm).filter(Boolean);
+  const n = tw.length, m = sw.length;
+
+  // 最长公共子序列：漏读/多读一个词，不会让后面所有词都被判错
+  const dp = Array.from({ length: n + 1 }, () => new Array(m + 1).fill(0));
+  for (let i = 1; i <= n; i++) {
+    for (let j = 1; j <= m; j++) {
+      dp[i][j] = (tw[i - 1] && tw[i - 1] === sw[j - 1])
+        ? dp[i - 1][j - 1] + 1
+        : Math.max(dp[i - 1][j], dp[i][j - 1]);
+    }
+  }
+  const ok = new Array(n).fill(false);
+  let i = n, j = m;
+  while (i > 0 && j > 0) {
+    if (tw[i - 1] && tw[i - 1] === sw[j - 1]) { ok[i - 1] = true; i--; j--; }
+    else if (dp[i - 1][j] >= dp[i][j - 1]) i--;
+    else j--;
+  }
+
+  const countable = tw.filter(Boolean).length; // 纯符号（如 —）不计入
+  const matchCount = ok.filter(Boolean).length;
+  const score = countable ? Math.round((matchCount / countable) * 100) : 0;
+  const html = tokens.map((t, k) => {
+    if (!tw[k]) return escapeHtml(t);
+    return `<span class="${ok[k] ? 'word-ok' : 'word-bad'}">${escapeHtml(t)}</span>`;
   }).join(' ');
-  const score = targetWords.length ? Math.round((matchCount / targetWords.length) * 100) : 0;
-  return { score, html: rendered };
+  return { score, html };
 }
 
 let recTimers = { noSpeech: null, silence: null, max: null };
+let lastRecognitionEnd = 0;
 
 function clearRecognitionTimers() {
   Object.keys(recTimers).forEach(k => { clearTimeout(recTimers[k]); recTimers[k] = null; });
@@ -589,7 +611,7 @@ function playRecording(idx) {
   activeAudio.play().catch(() => {});
 }
 
-function startRecognition(idx) {
+function startRecognition(idx, retried) {
   if (!SpeechRecognitionClass) {
     document.getElementById('check-' + idx).innerHTML =
       '<span style="color:#993c1d;">当前浏览器不支持语音识别，请用 Chrome 或 Edge 打开（且需要 https 网址，本地文件无法使用麦克风）</span>';
@@ -601,7 +623,16 @@ function startRecognition(idx) {
 
   // 正在听这一句时再点 🎤：提前结束并出结果（不要重新开始）
   if (currentRecognition && currentRecognitionBtn === micBtn) {
-    try { currentRecognition.stop(); } catch (e) {}
+    const r = currentRecognition;
+    try { r.stop(); } catch (e) {}
+    // 兜底：1.5 秒内没正常结束就强制收尾，避免按钮卡在“听”的状态
+    setTimeout(() => {
+      if (currentRecognition === r && r._finalize) {
+        r._byUs = true;
+        try { r.abort(); } catch (e) {}
+        r._finalize();
+      }
+    }, 1500);
     return;
   }
 
@@ -611,7 +642,15 @@ function startRecognition(idx) {
     try { currentRecognition.abort(); } catch (e) {}
     resetRecognitionState();
     resultDiv.innerHTML = '<span style="color:#888780;">准备中…</span>';
-    setTimeout(() => startRecognition(idx), 400);
+    setTimeout(() => startRecognition(idx), 500);
+    return;
+  }
+
+  // 距离上一次识别结束太近也要等一下（iOS 上连续开启容易被系统中断）
+  const sinceEnd = Date.now() - lastRecognitionEnd;
+  if (sinceEnd < 700) {
+    resultDiv.innerHTML = '<span style="color:#888780;">准备中…</span>';
+    setTimeout(() => startRecognition(idx, retried), 700 - sinceEnd);
     return;
   }
 
@@ -628,6 +667,7 @@ function startRecognition(idx) {
   let finalTranscript = '';
   let interimTranscript = '';
   let lastError = '';
+  let finalized = false;
   let recorderPromise = Promise.resolve(null);
 
   currentRecognition = recognition;
@@ -636,7 +676,47 @@ function startRecognition(idx) {
   micBtn.classList.add('listening');
   resultDiv.innerHTML = '<span style="color:#888780;">听你读…（读完停 3 秒会自动结束，也可再点一次 🎤 结束）</span>';
 
-  const stopNow = () => { try { recognition.stop(); } catch (e) {} };
+  // 收尾：不管是正常结束还是出错，都只执行一次，并一定复位按钮状态
+  const finalize = async () => {
+    if (finalized) return;
+    finalized = true;
+    lastRecognitionEnd = Date.now();
+    if (currentRecognition === recognition) resetRecognitionState();
+
+    const handle = await recorderPromise;
+    const blob = handle ? await handle.stop() : null;
+    let replayHtml = '';
+    if (blob) {
+      if (recordings[idx]) URL.revokeObjectURL(recordings[idx]);
+      recordings[idx] = URL.createObjectURL(blob);
+      replayHtml = `<button class="replay-btn" onclick="playRecording(${idx})">▶ 回放我的读音</button>`;
+    }
+
+    const spoken = finalTranscript.trim() || interimTranscript.trim();
+    if (spoken) {
+      const { score, html } = compareAndRender(sentences[idx], spoken);
+      resultDiv.innerHTML =
+        `<div><span class="check-score" style="color:${score >= 80 ? '#0f6e56' : '#993c1d'}">匹配度 ${score}%</span>${replayHtml}</div>` +
+        `<div class="heard-line">听到的：${escapeHtml(spoken)}</div>` +
+        `<div>对照原文：${html}</div>`;
+    } else if (!/识别出错|被系统中断/.test(resultDiv.textContent)) {
+      const reason = lastError === 'aborted' ? '被系统中断' : (lastError || '没有收到声音');
+      resultDiv.innerHTML = `<span style="color:#993c1d;">没识别到语音（${reason}），请靠近麦克风重试</span>` + replayHtml;
+    }
+  };
+  recognition._finalize = finalize;
+
+  const stopNow = () => {
+    try { recognition.stop(); } catch (e) {}
+    // 兜底：stop() 之后 1.5 秒还没结束，就强制收尾
+    setTimeout(() => {
+      if (!finalized) {
+        recognition._byUs = true;
+        try { recognition.abort(); } catch (e) {}
+        finalize();
+      }
+    }, 1500);
+  };
   // 用 stop() 而不是 abort()，让已经识别到的内容先结算，不直接丢弃
   recTimers.noSpeech = setTimeout(stopNow, 5000);   // 开口前最多等 5 秒
   recTimers.max = setTimeout(stopNow, 30000);       // 总时长兜底 30 秒
@@ -662,34 +742,27 @@ function startRecognition(idx) {
     lastError = event.error;
     if (event.error === 'aborted' && recognition._byUs) return; // 我们主动打断的，不算错误
     if (event.error === 'no-speech') return;                    // 交给 onend 统一提示
-    resultDiv.innerHTML = `<span style="color:#993c1d;">识别出错（${event.error}），请检查麦克风权限后重试</span>`;
-  };
 
-  recognition.onend = async () => {
-    // 只复位属于自己的状态，避免被打断的旧识别把新识别的状态清掉
-    if (currentRecognition === recognition) resetRecognitionState();
-
-    const handle = await recorderPromise;
-    const blob = handle ? await handle.stop() : null;
-    let replayHtml = '';
-    if (blob) {
-      if (recordings[idx]) URL.revokeObjectURL(recordings[idx]);
-      recordings[idx] = URL.createObjectURL(blob);
-      replayHtml = `<button class="replay-btn" onclick="playRecording(${idx})">▶ 回放我的读音</button>`;
+    const hasContent = finalTranscript.trim() || interimTranscript.trim();
+    if (event.error === 'aborted' && !hasContent && !retried) {
+      // 被系统中断且还没听到任何内容：静默重试一次
+      finalized = true;
+      if (currentRecognition === recognition) resetRecognitionState();
+      lastRecognitionEnd = Date.now();
+      recorderPromise.then(h => h && h.stop());
+      resultDiv.innerHTML = '<span style="color:#888780;">准备中…</span>';
+      setTimeout(() => startRecognition(idx, true), 900);
+      return;
     }
 
-    const spoken = finalTranscript.trim() || interimTranscript.trim();
-    if (spoken) {
-      const { score, html } = compareAndRender(sentences[idx], spoken);
-      resultDiv.innerHTML =
-        `<div><span class="check-score" style="color:${score >= 80 ? '#0f6e56' : '#993c1d'}">匹配度 ${score}%</span>${replayHtml}</div>` +
-        `<div class="heard-line">听到的：${escapeHtml(spoken)}</div>` +
-        `<div>对照原文：${html}</div>`;
-    } else if (!resultDiv.textContent.includes('识别出错')) {
-      const reason = lastError === 'aborted' ? '被系统中断' : (lastError || '没有收到声音');
-      resultDiv.innerHTML = `<span style="color:#993c1d;">没识别到语音（${reason}），请靠近麦克风重试</span>` + replayHtml;
-    }
+    resultDiv.innerHTML = event.error === 'aborted'
+      ? '<span style="color:#993c1d;">识别被系统中断，请再点一次 🎤</span>'
+      : `<span style="color:#993c1d;">识别出错（${event.error}），请检查麦克风权限后重试</span>`;
+    // 有些浏览器报错后不再触发 onend，这里保证一定收尾
+    setTimeout(finalize, 800);
   };
+
+  recognition.onend = finalize;
 
   try {
     recognition.start();
@@ -698,6 +771,7 @@ function startRecognition(idx) {
     recorderPromise = wantRecord ? startRecorder() : Promise.resolve(null);
   } catch (e) {
     resultDiv.innerHTML = '<span style="color:#993c1d;">启动失败，请稍等一秒再试</span>';
+    finalized = true;
     resetRecognitionState();
   }
 }
