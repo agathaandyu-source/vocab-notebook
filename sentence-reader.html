@@ -81,6 +81,15 @@
     min-height: 20px;
   }
   .zh-text.loading { color: #b4b2a9; font-style: italic; }
+  .ipa-text {
+    font-size: 13px;
+    color: #3c3489;
+    line-height: 1.7;
+    margin-bottom: 4px;
+    font-family: "Lucida Sans Unicode", "Segoe UI", "Noto Sans", sans-serif;
+  }
+  .ipa-text.loading { color: #b4b2a9; font-style: italic; }
+  .ipa-miss { color: #b4b2a9; }
   .play-btn {
     background: #eeedfe;
     border: 1px solid #cecbf6;
@@ -236,6 +245,63 @@ async function translateSentence(text) {
   return '(翻译失败，请检查网络或按 F12 看控制台报错)';
 }
 
+// ---- 音标：逐词查 dictionaryapi.dev，拼成整句 ----
+const ipaCache = new Map(); // word(lowercase) -> ipa string 或 null
+
+async function lookupIpa(word) {
+  const key = word.toLowerCase();
+  if (ipaCache.has(key)) return ipaCache.get(key);
+  let ipa = null;
+  try {
+    const res = await fetch('https://api.dictionaryapi.dev/api/v2/entries/en/' + encodeURIComponent(key));
+    if (res.ok) {
+      const data = await res.json();
+      const entry = data && data[0];
+      if (entry) {
+        ipa = entry.phonetic ||
+          (entry.phonetics || []).map(p => p.text).find(Boolean) || null;
+      }
+    }
+  } catch (e) {
+    ipa = null;
+  }
+  ipaCache.set(key, ipa);
+  return ipa;
+}
+
+async function loadAllIpa() {
+  const runId = ++ipaRunId;
+  // 收集所有句子里的不重复单词，限制并发为 4，避免被限流
+  const words = new Set();
+  sentences.forEach(s => {
+    (s.match(/[A-Za-z]+(?:'[A-Za-z]+)?/g) || []).forEach(w => words.add(w.toLowerCase()));
+  });
+  const queue = [...words].filter(w => !ipaCache.has(w));
+  let pos = 0;
+  async function worker() {
+    while (pos < queue.length) {
+      const w = queue[pos++];
+      await lookupIpa(w);
+      if (runId !== ipaRunId) return;
+    }
+  }
+  await Promise.all([worker(), worker(), worker(), worker()]);
+  if (runId !== ipaRunId) return; // 已被新一轮拆分取代
+
+  sentences.forEach((s, idx) => {
+    const el = document.getElementById('ipa-' + idx);
+    if (!el) return;
+    const tokens = s.match(/[A-Za-z]+(?:'[A-Za-z]+)?|\d+/g) || [];
+    el.innerHTML = tokens.map(t => {
+      const ipa = ipaCache.get(t.toLowerCase());
+      if (ipa) return escapeHtml(ipa);
+      return `<span class="ipa-miss">${escapeHtml(t)}</span>`;
+    }).join(' ');
+    el.classList.remove('loading');
+  });
+}
+let ipaRunId = 0;
+
 async function processText() {
   const text = document.getElementById('input').value;
   sentences = splitSentences(text);
@@ -259,12 +325,16 @@ async function processText() {
       <div class="row-content">
         <div class="row-num">${idx + 1}</div>
         <div class="en-text">${escapeHtml(s)}</div>
+        <div class="ipa-text loading" id="ipa-${idx}">音标加载中…</div>
         <div class="zh-text loading" id="zh-${idx}">翻译中…</div>
         <div class="check-result" id="check-${idx}"></div>
       </div>
     `;
     resultDiv.appendChild(row);
   });
+
+  // 音标与翻译并行加载，互不阻塞
+  loadAllIpa();
 
   // 逐句翻译，控制间隔避免免费接口限流
   for (let i = 0; i < sentences.length; i++) {
