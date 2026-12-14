@@ -475,6 +475,20 @@
   .icon-btn:hover { background: rgba(27,42,74,0.08); }
   .icon-btn:active { transform: scale(0.92); }
   .icon-btn.playing { color: var(--brass); }
+  .word-mic.listening { color: #c0392b; animation: pronPulse 1s ease-in-out infinite; }
+  .word-mic.processing { color: var(--brass); opacity: 0.6; }
+  @keyframes pronPulse { 0%, 100% { background: rgba(192,57,43,0.12); } 50% { background: rgba(192,57,43,0.28); } }
+  .pron-result { font-size: 13px; line-height: 1.6; margin: 2px 0 8px 4px; color: var(--text-muted); }
+  .pron-result[hidden] { display: none; }
+  .pron-result .pron-ok { color: #3D7A6B; font-weight: 600; }
+  .pron-result .pron-bad { color: #b4463a; font-weight: 600; }
+  .pron-result .pron-err { color: #993c1d; }
+  .pron-result .pron-heard { color: #4a453a; }
+  .pron-result .pron-replay {
+    font: inherit; font-size: 12px; margin-left: 8px; padding: 1px 8px; border-radius: 10px;
+    border: 1px solid currentColor; background: transparent; color: var(--ink); cursor: pointer;
+  }
+  .pron-result .pron-diag { font-size: 11px; opacity: 0.6; margin-top: 2px; }
 
   .meaning-toggle {
     background: none;
@@ -1805,6 +1819,7 @@ function pickUsVoice() {
 let speechRate = 0.9;
 
 function speak(text) {
+  pronStopForPlayback();
   if (!('speechSynthesis' in window) || !text) return;
   window.speechSynthesis.cancel();
   // Chrome (notably on Android) can leave the synthesis queue stuck "paused"
@@ -1872,6 +1887,7 @@ if ('speechSynthesis' in window) {
 }
 
 function playWordAudio(entry, btn) {
+  pronStopForPlayback();
   if (entry.audio) {
     if (currentAudio) currentAudio.pause();
     const audio = new Audio(entry.audio);
@@ -1987,8 +2003,12 @@ function render() {
           <button class="icon-btn word-play" title="播放美式发音" aria-label="播放美式发音">
             <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/></svg>
           </button>
+          <button class="icon-btn word-mic ${pronBtnClass(entry.id)}" title="跟读检测：点一下，读出这个单词" aria-label="跟读检测">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="2" width="6" height="12" rx="3"/><path d="M5 11a7 7 0 0 0 14 0"/><line x1="12" y1="18" x2="12" y2="22"/></svg>
+          </button>
           <button class="meaning-toggle">${isRevealed ? '🙈 隐藏中文' : '👁 显示中文'}</button>
         </div>
+        <div class="pron-result" ${pronState.get(entry.id) && pronState.get(entry.id).html ? '' : 'hidden'}>${pronState.get(entry.id) ? pronState.get(entry.id).html : ''}</div>
         ${isRevealed ? (
           editingMeaningFor === entry.id ? `
             <div class="meaning-edit-row">
@@ -2100,6 +2120,8 @@ function render() {
     const entry = allWords.find(w => w.id === id);
 
     card.querySelector('.word-play').addEventListener('click', (e) => playWordAudio(entry, e.currentTarget));
+    const micBtn = card.querySelector('.word-mic');
+    if (micBtn) micBtn.addEventListener('click', () => startPronCheck(entry));
     const refetchBtn = card.querySelector('.refetch-btn');
     if (refetchBtn) {
       refetchBtn.addEventListener('click', async (e) => {
@@ -2879,6 +2901,350 @@ async function answerQuiz(entry, remembered) {
   quizIndex += 1;
   renderQuizCard();
 }
+
+// ---------- Pronunciation check: record the mic, transcribe with Whisper inside the browser ----------
+// The browser's built-in speech recognition is unreliable on iPad / some Android phones, so this records
+// the audio itself and runs a small Whisper model in a background thread. The model (~41 MB) is only
+// downloaded the first time the mic button is tapped, then cached by the browser.
+const PRON_TRANSFORMERS_URL = 'https://cdn.jsdelivr.net/npm/@huggingface/transformers@4.3.2/dist/transformers.min.js';
+const PRON_MODEL = 'onnx-community/whisper-tiny.en';
+const PRON_WORKER_SRC = `
+import { pipeline, env } from '${PRON_TRANSFORMERS_URL}';
+env.allowLocalModels = false;
+let asr = null;
+async function load() {
+  const t0 = performance.now();
+  asr = await pipeline('automatic-speech-recognition', '${PRON_MODEL}', {
+    device: 'wasm',
+    dtype: 'q8',
+    progress_callback: (p) => postMessage({ type: 'progress', p }),
+  });
+  const loadMs = performance.now() - t0;
+  postMessage({ type: 'warming' });
+  const t1 = performance.now();
+  await asr(new Float32Array(16000));
+  postMessage({ type: 'ready', loadMs, warmMs: performance.now() - t1 });
+}
+const ready = load().catch((e) => { postMessage({ type: 'error', msg: String((e && e.message) || e) }); throw e; });
+self.onmessage = async (e) => {
+  const { id, audio } = e.data;
+  try {
+    await ready;
+    const t = performance.now();
+    const out = await asr(audio);
+    postMessage({ type: 'result', id, text: (out && out.text) || '', ms: performance.now() - t });
+  } catch (err) {
+    postMessage({ type: 'result', id, error: String((err && err.message) || err) });
+  }
+};
+`;
+
+const pronState = new Map();          // entry id -> { status, html }
+const pronRecordings = new Map();     // entry id -> blob URL of the last recording
+let pronWorker = null, pronReady = false, pronFailed = '', pronJobId = 0;
+const pronJobs = new Map();
+const pronDownload = new Map();
+let pronModelMsg = '';
+let pronMicStream = null, pronMicCtx = null, pronMicNode = null, pronRec = null, pronIdleTimer = null, pronAudio = null;
+
+function pronBtnClass(id) {
+  const st = pronState.get(id);
+  if (!st) return '';
+  return st.status === 'listening' ? 'listening' : (st.status === 'processing' || st.status === 'opening') ? 'processing' : '';
+}
+
+// Update one card in place (a full render() would reset other inputs on the page)
+function pronSet(id, status, html) {
+  pronState.set(id, { status, html });
+  const card = document.querySelector('.card[data-id="' + id + '"]');
+  if (!card) return;
+  const box = card.querySelector('.pron-result');
+  if (box) { box.innerHTML = html || ''; box.hidden = !html; }
+  const btn = card.querySelector('.word-mic');
+  if (btn) {
+    btn.classList.toggle('listening', status === 'listening');
+    btn.classList.toggle('processing', status === 'processing' || status === 'opening');
+  }
+}
+
+function pronSetModelMsg(msg) {
+  pronModelMsg = msg;
+  pronState.forEach((st, id) => {
+    if (st.status === 'processing' && !pronReady) pronSet(id, 'processing', '<span>识别中…（' + msg + '）</span>');
+  });
+}
+
+function pronStartWorker() {
+  if (pronWorker || pronFailed) return;
+  if (!window.Worker) { pronFailed = '当前浏览器不支持后台线程（Worker）'; return; }
+  try {
+    const url = URL.createObjectURL(new Blob([PRON_WORKER_SRC], { type: 'text/javascript' }));
+    pronWorker = new Worker(url, { type: 'module' });
+  } catch (e) { pronFailed = String(e.message || e); return; }
+  pronModelMsg = '语音模型准备下载…';
+  pronWorker.onmessage = (e) => {
+    const m = e.data;
+    if (m.type === 'progress') {
+      const p = m.p || {};
+      if (p.status === 'progress' && p.file && p.total) {
+        pronDownload.set(p.file, { loaded: p.loaded, total: p.total });
+        let loaded = 0, total = 0;
+        pronDownload.forEach(v => { loaded += v.loaded; total += v.total; });
+        pronSetModelMsg('语音模型下载中 ' + (loaded / 1048576).toFixed(0) + ' / ' + (total / 1048576).toFixed(0) + ' MB，只有第一次需要');
+      }
+    } else if (m.type === 'warming') {
+      pronSetModelMsg('语音模型预热中…');
+    } else if (m.type === 'ready') {
+      pronReady = true;
+    } else if (m.type === 'error') {
+      pronFailed = m.msg;
+      pronJobs.forEach(cb => cb({ error: m.msg }));
+      pronJobs.clear();
+    } else if (m.type === 'result') {
+      const cb = pronJobs.get(m.id);
+      pronJobs.delete(m.id);
+      if (cb) cb(m);
+    }
+  };
+  pronWorker.onerror = (e) => {
+    pronFailed = (e && e.message) || '后台线程出错';
+    pronJobs.forEach(cb => cb({ error: pronFailed }));
+    pronJobs.clear();
+  };
+}
+
+function pronTranscribe(audio16k) {
+  return new Promise((resolve) => {
+    if (!pronWorker || pronFailed) { resolve({ error: pronFailed || '语音模型不可用' }); return; }
+    const id = ++pronJobId;
+    pronJobs.set(id, resolve);
+    pronWorker.postMessage({ id, audio: audio16k }, [audio16k.buffer]);
+  });
+}
+
+async function pronEnsureMic() {
+  clearTimeout(pronIdleTimer);
+  if (pronMicStream && pronMicStream.getAudioTracks().some(t => t.readyState === 'live')) {
+    if (pronMicCtx.state !== 'running') await pronMicCtx.resume();
+    return;
+  }
+  const AC = window.AudioContext || window.webkitAudioContext;
+  if (!pronMicCtx || pronMicCtx.state === 'closed') pronMicCtx = new AC();
+  const resumed = pronMicCtx.resume(); // must be called during the tap (iOS)
+  pronMicStream = await navigator.mediaDevices.getUserMedia({
+    audio: { channelCount: 1, echoCancellation: true, noiseSuppression: true, autoGainControl: true }
+  });
+  await resumed;
+  const src = pronMicCtx.createMediaStreamSource(pronMicStream);
+  pronMicNode = pronMicCtx.createScriptProcessor(4096, 1, 1);
+  const mute = pronMicCtx.createGain();
+  mute.gain.value = 0;   // capture only, never play the mic back
+  src.connect(pronMicNode);
+  pronMicNode.connect(mute);
+  mute.connect(pronMicCtx.destination);
+  pronMicNode.onaudioprocess = (e) => { if (pronRec) pronRec.onChunk(e.inputBuffer.getChannelData(0)); };
+}
+
+function pronReleaseMic() {
+  clearTimeout(pronIdleTimer);
+  if (pronMicStream) pronMicStream.getTracks().forEach(t => t.stop());
+  pronMicStream = null;
+  if (pronMicNode) { try { pronMicNode.disconnect(); } catch (e) {} pronMicNode = null; }
+}
+
+// Playing sound while the mic is open can make playback quiet on iPad, so any playback closes the mic first.
+function pronStopForPlayback() {
+  if (pronRec) pronRec.finish('manual');
+  pronReleaseMic();
+}
+
+function pronResample16k(data, fromRate) {
+  if (fromRate === 16000) return new Float32Array(data);
+  const ratio = fromRate / 16000;
+  const outLen = Math.floor(data.length / ratio);
+  const out = new Float32Array(outLen);
+  for (let i = 0; i < outLen; i++) {
+    const start = Math.floor(i * ratio);
+    const end = Math.min(data.length, Math.floor((i + 1) * ratio));
+    let sum = 0;
+    for (let k = start; k < end; k++) sum += data[k];
+    out[i] = end > start ? sum / (end - start) : 0;
+  }
+  return out;
+}
+
+function pronEncodeWav(samples, rate) {
+  const buf = new ArrayBuffer(44 + samples.length * 2);
+  const v = new DataView(buf);
+  const w = (o, str) => { for (let i = 0; i < str.length; i++) v.setUint8(o + i, str.charCodeAt(i)); };
+  w(0, 'RIFF'); v.setUint32(4, 36 + samples.length * 2, true); w(8, 'WAVE');
+  w(12, 'fmt '); v.setUint32(16, 16, true); v.setUint16(20, 1, true); v.setUint16(22, 1, true);
+  v.setUint32(24, rate, true); v.setUint32(28, rate * 2, true); v.setUint16(32, 2, true); v.setUint16(34, 16, true);
+  w(36, 'data'); v.setUint32(40, samples.length * 2, true);
+  for (let i = 0; i < samples.length; i++) {
+    const x = Math.max(-1, Math.min(1, samples[i]));
+    v.setInt16(44 + i * 2, x < 0 ? x * 0x8000 : x * 0x7fff, true);
+  }
+  return new Blob([buf], { type: 'audio/wav' });
+}
+
+function playPronRecording(id) {
+  const url = pronRecordings.get(id);
+  if (!url) return;
+  pronStopForPlayback();
+  try { window.speechSynthesis.cancel(); } catch (e) {}
+  if (currentAudio) { try { currentAudio.pause(); } catch (e) {} }
+  if (pronAudio) { try { pronAudio.pause(); } catch (e) {} }
+  pronAudio = new Audio(url);
+  pronAudio.play().catch(() => {});
+}
+
+// Compare what was heard with the target word / phrase. Lenient on case, punctuation and spacing.
+function pronCompare(target, heard) {
+  const norm = t => t.toLowerCase().replace(/[^a-z0-9]/g, '');
+  const tTokens = target.trim().split(/[\s\-]+/).filter(Boolean);
+  const tNorm = tTokens.map(norm);
+  const hNorm = heard.trim().split(/[\s\-]+/).map(norm).filter(Boolean);
+  const n = tNorm.length, m = hNorm.length;
+  const dp = Array.from({ length: n + 1 }, () => new Array(m + 1).fill(0));
+  for (let i = 1; i <= n; i++) for (let j = 1; j <= m; j++) {
+    dp[i][j] = (tNorm[i - 1] && tNorm[i - 1] === hNorm[j - 1]) ? dp[i - 1][j - 1] + 1 : Math.max(dp[i - 1][j], dp[i][j - 1]);
+  }
+  const hit = new Array(n).fill(false);
+  let i = n, j = m;
+  while (i > 0 && j > 0) {
+    if (tNorm[i - 1] && tNorm[i - 1] === hNorm[j - 1]) { hit[i - 1] = true; i--; j--; }
+    else if (dp[i - 1][j] >= dp[i][j - 1]) i--;
+    else j--;
+  }
+  let ok = hit.every(Boolean);
+  if (!ok && tNorm.join('') === hNorm.join('')) { ok = true; hit.fill(true); } // "takeoff" vs "take off"
+  const wordsHtml = tTokens.map((t, k) => '<span class="' + (hit[k] ? 'pron-ok' : 'pron-bad') + '">' + escapeHtml(t) + '</span>').join(' ');
+  return { ok, wordsHtml };
+}
+
+async function startPronCheck(entry) {
+  const id = entry.id;
+  // second tap on the same card while recording = stop and check now
+  if (pronRec && pronRec.entryId === id) { pronRec.finish('manual'); return; }
+  if (pronRec) pronRec.finish('manual');
+
+  if (!navigator.mediaDevices || !navigator.mediaDevices.getUserMedia) {
+    pronSet(id, 'error', '<span class="pron-err">当前浏览器不能录音，请用 https 网址打开</span>');
+    return;
+  }
+  try { window.speechSynthesis.cancel(); } catch (e) {}
+  if (currentAudio) { try { currentAudio.pause(); } catch (e) {} }
+  if (pronAudio) { try { pronAudio.pause(); } catch (e) {} }
+  pronStartWorker();
+
+  pronSet(id, 'opening', '<span>打开麦克风…</span>');
+  try {
+    await pronEnsureMic();
+  } catch (e) {
+    pronSet(id, 'error', '<span class="pron-err">打不开麦克风（' + escapeHtml(e.name || e.message || String(e)) + '），请检查浏览器的麦克风权限</span>');
+    return;
+  }
+
+  const rate = pronMicCtx.sampleRate;
+  const chunks = [];
+  let samples = 0, noiseSum = 0, noiseN = 0, threshold = 0.012, loudRun = 0;
+  let firstLoudAt = -1, lastLoudAt = -1, finished = false;
+  const timers = { noSpeech: null, silence: null, max: null };
+  const rec = { entryId: id };
+  pronRec = rec;
+  pronSet(id, 'listening', '<span>听你读 “' + escapeHtml(entry.word) + '” …（读完停一下会自动结束，也可再点一次 🎤）</span>');
+
+  rec.onChunk = (data) => {
+    if (finished) return;
+    chunks.push(new Float32Array(data));
+    let sq = 0;
+    for (let k = 0; k < data.length; k++) sq += data[k] * data[k];
+    const rms = Math.sqrt(sq / data.length);
+    const chunkStart = samples;
+    samples += data.length;
+    if (samples <= rate * 0.3) {          // first 0.3 s: measure background noise
+      noiseSum += rms; noiseN++;
+      threshold = Math.max(0.012, (noiseSum / noiseN) * 3);
+      return;
+    }
+    if (rms > threshold) {
+      loudRun++;
+      if (loudRun >= 2) {
+        if (firstLoudAt < 0) {
+          firstLoudAt = chunkStart - data.length;
+          clearTimeout(timers.noSpeech);
+        }
+        lastLoudAt = samples;
+        clearTimeout(timers.silence);
+        timers.silence = setTimeout(() => rec.finish('silence'), 1200);   // single words: stop after 1.2 s of quiet
+      }
+    } else {
+      loudRun = 0;
+    }
+  };
+
+  timers.noSpeech = setTimeout(() => rec.finish('nospeech'), 5000);
+  timers.max = setTimeout(() => rec.finish('max'), 10000);
+
+  rec.finish = async (reason) => {
+    if (finished) return;
+    finished = true;
+    Object.keys(timers).forEach(k => clearTimeout(timers[k]));
+    if (pronRec === rec) pronRec = null;
+    clearTimeout(pronIdleTimer);
+    pronIdleTimer = setTimeout(pronReleaseMic, 60000);   // close the mic after a minute of no use
+
+    if (firstLoudAt < 0 && reason !== 'manual') {
+      pronSet(id, 'error', '<span class="pron-err">5 秒内没听到说话，请靠近麦克风再点一次 🎤</span>');
+      return;
+    }
+    const total = new Float32Array(samples);
+    let off = 0;
+    chunks.forEach(c => { total.set(c, off); off += c.length; });
+    // keep only the spoken part (0.3 s before, 0.5 s after): long silences make Whisper invent words
+    let a = 0, b = total.length;
+    if (firstLoudAt >= 0) {
+      a = Math.max(0, firstLoudAt - Math.round(rate * 0.3));
+      b = Math.min(total.length, lastLoudAt + Math.round(rate * 0.5));
+    }
+    const clip = total.subarray(a, b);
+    if (clip.length < rate * 0.2) {
+      pronSet(id, 'error', '<span class="pron-err">录音太短，请再点一次 🎤</span>');
+      return;
+    }
+    const prev = pronRecordings.get(id);
+    if (prev) URL.revokeObjectURL(prev);
+    pronRecordings.set(id, URL.createObjectURL(pronEncodeWav(clip, rate)));
+    const replay = '<button class="pron-replay" data-pron-replay="' + id + '">▶ 回放我的读音</button>';
+
+    pronSet(id, 'processing', '<span>识别中…' + (pronReady ? '' : '（' + (pronModelMsg || '语音模型还在加载') + '）') + '</span>' + replay);
+    const t0 = performance.now();
+    const res = await pronTranscribe(pronResample16k(clip, rate));
+    const waited = ((performance.now() - t0) / 1000).toFixed(1);
+    const diag = '<div class="pron-diag">读完到出结果 ' + waited + 's</div>';
+
+    if (res.error) {
+      pronSet(id, 'error', '<span class="pron-err">识别失败：' + escapeHtml(res.error) + '（需要能访问 cdn.jsdelivr.net 和 huggingface.co）</span>' + replay);
+      return;
+    }
+    const heard = (res.text || '').trim();
+    if (!heard) {
+      pronSet(id, 'error', '<span class="pron-err">没识别出内容，请再读一次</span>' + replay + diag);
+      return;
+    }
+    const cmp = pronCompare(entry.word, heard);
+    pronSet(id, 'done',
+      (cmp.ok ? '<span class="pron-ok">✓ 读对了</span>' : '<span class="pron-bad">✗ 没对上</span>') +
+      ' <span class="pron-heard">听到的是：' + escapeHtml(heard) + '</span>' + replay +
+      '<div>' + cmp.wordsHtml + '</div>' + diag);
+  };
+}
+
+document.addEventListener('click', (e) => {
+  const b = e.target.closest && e.target.closest('[data-pron-replay]');
+  if (b) playPronRecording(b.getAttribute('data-pron-replay'));
+});
 
 // ---------- Bulk paste import ----------
 const BULK_LABELS = {
