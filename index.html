@@ -475,6 +475,11 @@
   .icon-btn:hover { background: rgba(27,42,74,0.08); }
   .icon-btn:active { transform: scale(0.92); }
   .icon-btn.playing { color: var(--brass); }
+  .derived-chip .icon-btn.derived-mic { padding: 4px; color: #6b5178; }
+  .derived-chip .icon-btn.derived-mic:hover { background: rgba(140,106,158,0.15); }
+  .derived-mic.listening { color: #c0392b; animation: pronPulse 1s ease-in-out infinite; }
+  .derived-mic.processing { color: var(--brass); opacity: 0.6; }
+  .pron-result.derived-pron { flex-basis: 100%; width: 100%; margin: 0 0 4px; }
   .word-mic.listening { color: #c0392b; animation: pronPulse 1s ease-in-out infinite; }
   .word-mic.processing { color: var(--brass); opacity: 0.6; }
   @keyframes pronPulse { 0%, 100% { background: rgba(192,57,43,0.12); } 50% { background: rgba(192,57,43,0.28); } }
@@ -2003,12 +2008,12 @@ function render() {
           <button class="icon-btn word-play" title="播放美式发音" aria-label="播放美式发音">
             <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/></svg>
           </button>
-          <button class="icon-btn word-mic ${pronBtnClass(entry.id)}" title="跟读检测：点一下，读出这个单词" aria-label="跟读检测">
+          <button class="icon-btn word-mic ${pronBtnClass(entry.id)}" data-pron-btn="${entry.id}" title="跟读检测：点一下，读出这个单词" aria-label="跟读检测">
             <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="2" width="6" height="12" rx="3"/><path d="M5 11a7 7 0 0 0 14 0"/><line x1="12" y1="18" x2="12" y2="22"/></svg>
           </button>
           <button class="meaning-toggle">${isRevealed ? '🙈 隐藏中文' : '👁 显示中文'}</button>
         </div>
-        <div class="pron-result" ${pronState.get(entry.id) && pronState.get(entry.id).html ? '' : 'hidden'}>${pronState.get(entry.id) ? pronState.get(entry.id).html : ''}</div>
+        <div class="pron-result" data-pron-box="${entry.id}" ${pronState.get(entry.id) && pronState.get(entry.id).html ? '' : 'hidden'}>${pronState.get(entry.id) ? pronState.get(entry.id).html : ''}</div>
         ${isRevealed ? (
           editingMeaningFor === entry.id ? `
             <div class="meaning-edit-row">
@@ -2040,6 +2045,9 @@ function render() {
                   <button class="icon-btn derived-play" title="播放发音" aria-label="播放发音">
                     <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/></svg>
                   </button>
+                  <button class="icon-btn derived-mic ${pronBtnClass(d.id)}" data-pron-btn="${d.id}" title="跟读检测：读出这个单词" aria-label="跟读检测">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="2" width="6" height="12" rx="3"/><path d="M5 11a7 7 0 0 0 14 0"/><line x1="12" y1="18" x2="12" y2="22"/></svg>
+                  </button>
                   <span class="derived-word">${escapeHtml(d.word)}</span>
                   ${cmuPhonetic(d.word) ? `<span class="derived-phonetic">${escapeHtml(cmuPhonetic(d.word))}</span>` : ''}
                   <span class="derived-sep">—</span>
@@ -2048,7 +2056,8 @@ function render() {
                     <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 3a2.85 2.83 0 1 1 4 4L7.5 20.5 2 22l1.5-5.5Z"/></svg>
                   </button>
                   <button class="derived-del" title="删除这个衍生词">×</button>
-                </span>`).join('')}
+                </span>
+                <div class="pron-result derived-pron" data-pron-box="${d.id}" ${pronState.get(d.id) && pronState.get(d.id).html ? '' : 'hidden'}>${pronState.get(d.id) ? pronState.get(d.id).html : ''}</div>`).join('')}
             </div>` : ''}
           <div class="add-derived-row">
             <input type="text" class="new-derived-word-input" placeholder="衍生词，如 difference">
@@ -2229,6 +2238,8 @@ function render() {
       if (playBtn && derived) {
         playBtn.addEventListener('click', (e) => { speak(derived.word); pulseIcon(e.currentTarget); });
       }
+      const dMicBtn = chip.querySelector('.derived-mic');
+      if (dMicBtn && derived) dMicBtn.addEventListener('click', () => startPronCheck({ id: derived.id, word: derived.word }));
       const delBtn = chip.querySelector('.derived-del');
       if (delBtn) delBtn.addEventListener('click', () => deleteDerivedWord(id, did));
 
@@ -2314,6 +2325,10 @@ async function addDerivedWord(entryId, word, translation) {
 async function deleteDerivedWord(entryId, derivedId) {
   const entry = allWords.find(w => w.id === entryId);
   if (!entry) return;
+  const target = entry.derivedWords.find(d => d.id === derivedId);
+  if (!target) return;
+  const label = target.word + (target.translation ? ' — ' + target.translation : '');
+  if (!window.confirm('确定删除衍生词「' + label + '」吗？')) return;
   entry.derivedWords = entry.derivedWords.filter(d => d.id !== derivedId);
   await saveWords();
   render();
@@ -2686,7 +2701,7 @@ function mergeEntry(existing, imported) {
 // word deleted on one device doesn't get silently resurrected by another).
 // Returns {ok, message, added, updated, removed} rather than touching the
 // DOM directly, so callers (file-picker import, GitHub sync, or the bundled
-// seed-data.json auto-load) can each decide how to surface the result.
+// startup pull) can each decide how to surface the result.
 async function applyImportedJson(text) {
   let parsed;
   try {
@@ -2956,11 +2971,9 @@ function pronBtnClass(id) {
 // Update one card in place (a full render() would reset other inputs on the page)
 function pronSet(id, status, html) {
   pronState.set(id, { status, html });
-  const card = document.querySelector('.card[data-id="' + id + '"]');
-  if (!card) return;
-  const box = card.querySelector('.pron-result');
+  const box = document.querySelector('.pron-result[data-pron-box="' + id + '"]');
   if (box) { box.innerHTML = html || ''; box.hidden = !html; }
-  const btn = card.querySelector('.word-mic');
+  const btn = document.querySelector('[data-pron-btn="' + id + '"]');
   if (btn) {
     btn.classList.toggle('listening', status === 'listening');
     btn.classList.toggle('processing', status === 'processing' || status === 'opening');
@@ -3548,33 +3561,37 @@ document.getElementById('gh-save-settings-btn').addEventListener('click', async 
 
 document.getElementById('gh-sync-btn').addEventListener('click', syncWithGithub);
 
-// Loads (and merges) the baseline dataset bundled with the site itself — a
-// seed-data.json file placed next to index.html in the repo. Runs on every
-// load, not just when local storage is empty: applyImportedJson's merge only
-// ever adds new words or advances learned/review progress, so re-merging the
-// same seed file repeatedly is harmless and keeps every device caught up
-// with whatever the seed file was last updated to. Only works over a real
-// http(s) origin (GitHub Pages etc.), since a plain local file or Claude's
-// preview can't fetch a sibling file.
-async function trySeedFromBundledData() {
-  if (!location.protocol.startsWith('http')) return;
+// Pull-only sync when the page opens (data lives in a private GitHub repo, so there is no public
+// seed file any more). Only runs when a token and repo are saved on this device; it merges the cloud
+// copy into the local one and never writes to GitHub. Offline or errors never block the page.
+async function pullFromGithubOnLoad() {
+  try { await settingsReady; } catch (e) {}
+  if (!githubToken || !githubRepo) return;
+  if (navigator.onLine === false) return;
+  const statusMsg = document.getElementById('status-msg');
   try {
-    const res = await fetch('./seed-data.json', { cache: 'no-store' });
-    if (!res.ok) return; // no seed file published — perfectly fine, just start empty
-    const text = await res.text();
-    const result = await applyImportedJson(text);
-    if (result.ok && (result.added || result.updated)) {
-      const statusMsg = document.getElementById('status-msg');
-      statusMsg.textContent = `📦 已从初始数据同步：新增 ${result.added} 个${result.updated ? `，更新 ${result.updated} 个` : ''}`;
+    const remote = await githubGetFile();
+    if (!remote.exists || !remote.content) return;
+    const result = await applyImportedJson(remote.content);
+    if (result.ok && (result.added || result.updated || result.removed)) {
+      statusMsg.textContent = '☁️ 已从云端同步：新增 ' + result.added + ' 个' + (result.updated ? '，更新 ' + result.updated + ' 个' : '') + (result.removed ? '，删除 ' + result.removed + ' 个' : '');
       statusMsg.className = 'status-msg ok';
       setTimeout(() => { statusMsg.textContent = ''; }, 4000);
     }
-  } catch (e) {
-    // no seed-data.json, or the fetch failed — silently continue with whatever's local
+  } catch (err) {
+    let hint = '';
+    if (err.status === 401) hint = '令牌无效或已过期';
+    else if (err.status === 403) hint = '令牌权限不足';
+    else if (err.status === 404) hint = '仓库名不对，或令牌没有该仓库的访问权限';
+    if (hint) {
+      statusMsg.textContent = '云端同步失败：' + hint;
+      statusMsg.className = 'status-msg err';
+      setTimeout(() => { statusMsg.textContent = ''; }, 6000);
+    }
   }
 }
 
-loadSettings();
+const settingsReady = loadSettings();
 // Fill in missing phonetics for existing cards from the bundled dictionary (local only, no network).
 async function backfillMissingPhonetics() {
   const missing = allWords.filter(w => !w.phonetic);
@@ -3591,7 +3608,7 @@ async function backfillMissingPhonetics() {
   }
 }
 
-loadWords().then(() => trySeedFromBundledData()).then(() => backfillMissingPhonetics());
+loadWords().then(() => pullFromGithubOnLoad()).then(() => backfillMissingPhonetics());
 
 // Registers the service worker so the page qualifies as an installable PWA
 // (Android "add to home screen" / "install app" prompt, and what PWABuilder
