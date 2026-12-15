@@ -1,6 +1,6 @@
 {
   "version": 8,
-  "exportedAt": "2026-12-06T12:30:26.513Z",
+  "exportedAt": "2026-12-15T11:55:45.137Z",
   "words": [
     {
       "id": "mrgcs6d8xqakh",
@@ -1540,7 +1540,7 @@
       "word": "issue",
       "phonetic": "/ˈɪʃ(j)u/",
       "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/issue-us.mp3",
-      "meaning": "问题",
+      "meaning": "问题；议题；发行；发布；分发；发出",
       "dateAdded": "2026-07-12T14:02:29.514Z",
       "sentences": [
         {
@@ -1811,7 +1811,7 @@
       "word": "whereas",
       "phonetic": "/(h)wɛɹˈæz/",
       "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/whereas-us.mp3",
-      "meaning": "然而，表示相反",
+      "meaning": "conj. 而；然而（表示相反）；鉴于（法律文书）",
       "dateAdded": "2026-07-12T14:27:17.133Z",
       "sentences": [
         {
@@ -2202,7 +2202,7 @@
       "word": "discrepancy",
       "phonetic": "/dɪsˈkɹɛpənsi/",
       "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/discrepancy-us.mp3",
-      "meaning": "差异",
+      "meaning": "差异；不一致；矛盾；出入（尤指数字或记录之间的差距）",
       "dateAdded": "2026-07-13T10:39:53.941Z",
       "sentences": [
         {
@@ -2651,16 +2651,9 @@
       "word": "Reproduce",
       "phonetic": "/ˌɹi.pɹoʊˈdus/",
       "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/reproduce-us.mp3",
-      "meaning": "再产生一次 （步骤重现、问题重现）",
+      "meaning": "再产生一次 （步骤重现、问题重现）v. 复制；再现；繁殖；生育；",
       "dateAdded": "2026-07-20T13:15:13.328Z",
       "sentences": [
-        {
-          "id": "mrt8zvt4j1uq6",
-          "text": "We reproduced the bug",
-          "translation": "成功复现问题",
-          "usageNote": "",
-          "dateAdded": "2026-07-20T13:16:03.400Z"
-        },
         {
           "id": "mvuct3utcb5x5",
           "text": "The results of the experiment were hard to reproduce.",
@@ -2695,6 +2688,13 @@
           "translation": "未经许可，不得复制本出版物的任何部分。",
           "usageNote": "v. be reproduced 被动语态，被复制；被转载（版权声明常见句式）",
           "dateAdded": "2026-10-30T02:29:21.220Z"
+        },
+        {
+          "id": "mrt8zvt4j1uq6",
+          "text": "We reproduced the bug",
+          "translation": "成功复现问题",
+          "usageNote": "",
+          "dateAdded": "2026-07-20T13:16:03.400Z"
         }
       ],
       "derivedWords": [
@@ -5072,7 +5072,7 @@
       "word": "interim",
       "phonetic": "/ˈɪntəɹɪm/",
       "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/interim-us.mp3",
-      "meaning": "临时的",
+      "meaning": "临时的；过渡性的；中期的；临时措施；中期（报告、结果）",
       "dateAdded": "2026-08-23T12:12:27.078Z",
       "sentences": [
         {
@@ -6379,6 +6379,224 @@
       "learnedAt": null
     },
     {
+      "id": "mvgliv52ao4nx",
+      "word": "defer",
+      "phonetic": "/dɪˈfɝ/",
+      "audio": "",
+      "meaning": "推迟；延期；延后；（出于尊重）听从；顺从",
+      "dateAdded": "2026-10-20T11:24:33.445Z",
+      "sentences": [
+        {
+          "id": "mvgliv527yeih",
+          "text": "The team decided to defer the PROD deployment until after the freeze period.",
+          "translation": "团队决定把生产部署推迟到冻结期结束之后。",
+          "usageNote": "defer sth（推迟某事，项目和会议里的高频用法）",
+          "dateAdded": "2026-10-20T11:24:33.445Z"
+        },
+        {
+          "id": "mvgliv5268lh8",
+          "text": "The CAB has deferred the CR to next month's review.",
+          "translation": "CAB已将该CR推迟到下个月的评审。",
+          "usageNote": "defer to + 日期/事件（推迟到……）",
+          "dateAdded": "2026-10-20T11:24:33.445Z"
+        },
+        {
+          "id": "mvgliv5260wo1",
+          "text": "I'll defer to your judgement on the database design.",
+          "translation": "关于数据库设计，我尊重你的判断。",
+          "usageNote": "defer to sb（听从、尊重某人的意见，较书面）",
+          "dateAdded": "2026-10-20T11:24:33.445Z"
+        },
+        {
+          "id": "mvgliv52pawpq",
+          "text": "Deferred revenue must be recognised in the period the service is delivered.",
+          "translation": "递延收入必须在服务交付的会计期间确认。",
+          "usageNote": "deferred 作形容词，表示\"递延的、延期的\"（deferred payment / deferred revenue）",
+          "dateAdded": "2026-10-20T11:24:33.445Z"
+        },
+        {
+          "id": "mvgliv52i9bd5",
+          "text": "The team will defer to the vendor's recommendation on the licence.",
+          "translation": "团队会听从供应商对许可证的建议。",
+          "usageNote": "defer to 表示\"顺从、以……为准\"",
+          "dateAdded": "2026-10-20T11:24:33.445Z"
+        }
+      ],
+      "derivedWords": [
+        {
+          "id": "mvgliv52kbtyw",
+          "word": "deferment",
+          "translation": "延期；推迟"
+        },
+        {
+          "id": "mvgliv526kwbu",
+          "word": "deference",
+          "translation": "尊重；敬意；顺从"
+        },
+        {
+          "id": "mvgliv52o41vl",
+          "word": "deferential",
+          "translation": "恭敬的；顺从的"
+        },
+        {
+          "id": "mvgliv52k5bkd",
+          "word": "deferral",
+          "translation": "延期；推迟（名词，常见于财务和项目语境）"
+        },
+        {
+          "id": "mvgliv524gndh",
+          "word": "deferrable",
+          "translation": "可延期的"
+        },
+        {
+          "id": "mvgliv523har8",
+          "word": "referral",
+          "translation": "转介；推荐"
+        },
+        {
+          "id": "mvgliv52qssge",
+          "word": "infer",
+          "translation": "推断；推论"
+        }
+      ],
+      "review": null,
+      "learned": false,
+      "learnedAt": null
+    },
+    {
+      "id": "mvglytpsbaljx",
+      "word": "liaison",
+      "phonetic": "/liˈeɪˌzɑn/",
+      "audio": "",
+      "meaning": "联络；联络人；协调；沟通；（非正式）暧昧关系",
+      "dateAdded": "2026-10-20T11:36:58.096Z",
+      "sentences": [
+        {
+          "id": "mvglytpthnmhs",
+          "text": "She acts as the liaison between the project team and LTA.",
+          "translation": "她担任项目团队与LTA之间的联络人。",
+          "usageNote": "act as liaison / serve as liaison（担任联络人，职场高频搭配）",
+          "dateAdded": "2026-10-20T11:36:58.096Z"
+        },
+        {
+          "id": "mvglytpt89nkc",
+          "text": "We need to liaise with the DBA before the freeze period.",
+          "translation": "冻结期前我们需要与DBA进行沟通协调。",
+          "usageNote": "liaise with sb（与某人联络、协调，动词形式）",
+          "dateAdded": "2026-10-20T11:36:58.096Z"
+        },
+        {
+          "id": "mvglytpt6e1ak",
+          "text": "Please liaise with the audit team on the access log request.",
+          "translation": "请与审计团队对接，协调访问日志的请求。",
+          "usageNote": "liaise with / liaise on（动词，新加坡政府邮件常用：please liaise with）",
+          "dateAdded": "2026-10-20T11:36:58.096Z"
+        },
+        {
+          "id": "mvglytptadi74",
+          "text": "There is a liaison meeting with the agency every Thursday.",
+          "translation": "每周四都与该机构有一次联络会议。",
+          "usageNote": "liaison meeting / liaison officer（联络会议 / 联络官）",
+          "dateAdded": "2026-10-20T11:36:58.096Z"
+        },
+        {
+          "id": "mvglytptk9eqd",
+          "text": "The liaison officer will coordinate the handover with the vendor.",
+          "translation": "联络官将与供应商协调交接事宜。",
+          "usageNote": "liaison officer（联络官，政府及大型项目中常见）",
+          "dateAdded": "2026-10-20T11:36:58.096Z"
+        }
+      ],
+      "derivedWords": [
+        {
+          "id": "mvglytptj75kh",
+          "word": "liaise",
+          "translation": "联络；协调（动词，英式和美式都常用）"
+        },
+        {
+          "id": "mvglytptbdo2n",
+          "word": "liaising",
+          "translation": "联络；协调（动名词/现在分词）"
+        },
+        {
+          "id": "mvglytpttrreo",
+          "word": "liaised",
+          "translation": "已联络的（过去式/过去分词）"
+        }
+      ],
+      "review": null,
+      "learned": false,
+      "learnedAt": null
+    },
+    {
+      "id": "mvgmo9cf1qryd",
+      "word": "scrutinize",
+      "phonetic": "/ˈskrutəˌnaɪz/",
+      "audio": "",
+      "meaning": "仔细审查；细查；严格检查；推敲",
+      "dateAdded": "2026-10-20T11:56:44.751Z",
+      "sentences": [
+        {
+          "id": "mvgmo9cfnj5xg",
+          "text": "The auditors will scrutinize every transaction in the access logs.",
+          "translation": "审计人员会仔细审查访问日志中的每一笔记录。",
+          "usageNote": "scrutinize + 名词（仔细检查某对象，常用于审计、合规、审批场景）",
+          "dateAdded": "2026-10-20T11:56:44.751Z"
+        },
+        {
+          "id": "mvgmo9cfnfthv",
+          "text": "The CAB scrutinised the rollback plan before approving the CR.",
+          "translation": "CAB在批准该CR之前，严格审查了回滚方案。",
+          "usageNote": "scrutinise / scrutinize（英式用 -ise，美式用 -ize，新加坡英语多用英式 -ise）",
+          "dateAdded": "2026-10-20T11:56:44.751Z"
+        },
+        {
+          "id": "mvgmo9cf7nu4w",
+          "text": "Every change request is subject to close scrutiny by the review board.",
+          "translation": "每一项变更请求都要接受评审委员会的严格审查。",
+          "usageNote": "close / careful / intense scrutiny（严格的审查，名词搭配）",
+          "dateAdded": "2026-10-20T11:56:44.751Z"
+        },
+        {
+          "id": "mvgmo9cftqpw0",
+          "text": "The vendor's proposal came under scrutiny after the cost overrun.",
+          "translation": "成本超支之后，供应商的提案受到了严格审视。",
+          "usageNote": "come under scrutiny（受到审视、被严格检查）",
+          "dateAdded": "2026-10-20T11:56:44.751Z"
+        }
+      ],
+      "derivedWords": [
+        {
+          "id": "mvgmo9cg598qb",
+          "word": "scrutiny",
+          "translation": "审查；细查；审视（名词）"
+        },
+        {
+          "id": "mvgmo9cgtqrl1",
+          "word": "scrutinizer",
+          "translation": "审查者；细查者（较少用）"
+        },
+        {
+          "id": "mvgmo9cg3yyqk",
+          "word": "scrutinising",
+          "translation": "审查（现在分词，英式）"
+        },
+        {
+          "id": "mvgmo9cgnh0d6",
+          "word": "scrutineer",
+          "translation": "监票员；检票员（较少用，多见于选举语境）"
+        },
+        {
+          "id": "mvgmo9cgoi2y8",
+          "word": "inscrutable",
+          "translation": "难以理解的；莫测高深的"
+        }
+      ],
+      "review": null,
+      "learned": false,
+      "learnedAt": null
+    },
+    {
       "id": "mvfbcjs20tl1s",
       "word": "yet",
       "phonetic": "/jɛt/",
@@ -7417,91 +7635,6 @@
       "learnedAt": null
     },
     {
-      "id": "mvgliv52ao4nx",
-      "word": "defer",
-      "phonetic": "/dɪˈfɝ/",
-      "audio": "",
-      "meaning": "推迟；延期；延后；（出于尊重）听从；顺从",
-      "dateAdded": "2026-10-20T11:24:33.445Z",
-      "sentences": [
-        {
-          "id": "mvgliv527yeih",
-          "text": "The team decided to defer the PROD deployment until after the freeze period.",
-          "translation": "团队决定把生产部署推迟到冻结期结束之后。",
-          "usageNote": "defer sth（推迟某事，项目和会议里的高频用法）",
-          "dateAdded": "2026-10-20T11:24:33.445Z"
-        },
-        {
-          "id": "mvgliv5268lh8",
-          "text": "The CAB has deferred the CR to next month's review.",
-          "translation": "CAB已将该CR推迟到下个月的评审。",
-          "usageNote": "defer to + 日期/事件（推迟到……）",
-          "dateAdded": "2026-10-20T11:24:33.445Z"
-        },
-        {
-          "id": "mvgliv5260wo1",
-          "text": "I'll defer to your judgement on the database design.",
-          "translation": "关于数据库设计，我尊重你的判断。",
-          "usageNote": "defer to sb（听从、尊重某人的意见，较书面）",
-          "dateAdded": "2026-10-20T11:24:33.445Z"
-        },
-        {
-          "id": "mvgliv52pawpq",
-          "text": "Deferred revenue must be recognised in the period the service is delivered.",
-          "translation": "递延收入必须在服务交付的会计期间确认。",
-          "usageNote": "deferred 作形容词，表示\"递延的、延期的\"（deferred payment / deferred revenue）",
-          "dateAdded": "2026-10-20T11:24:33.445Z"
-        },
-        {
-          "id": "mvgliv52i9bd5",
-          "text": "The team will defer to the vendor's recommendation on the licence.",
-          "translation": "团队会听从供应商对许可证的建议。",
-          "usageNote": "defer to 表示\"顺从、以……为准\"",
-          "dateAdded": "2026-10-20T11:24:33.445Z"
-        }
-      ],
-      "derivedWords": [
-        {
-          "id": "mvgliv52kbtyw",
-          "word": "deferment",
-          "translation": "延期；推迟"
-        },
-        {
-          "id": "mvgliv526kwbu",
-          "word": "deference",
-          "translation": "尊重；敬意；顺从"
-        },
-        {
-          "id": "mvgliv52o41vl",
-          "word": "deferential",
-          "translation": "恭敬的；顺从的"
-        },
-        {
-          "id": "mvgliv52k5bkd",
-          "word": "deferral",
-          "translation": "延期；推迟（名词，常见于财务和项目语境）"
-        },
-        {
-          "id": "mvgliv524gndh",
-          "word": "deferrable",
-          "translation": "可延期的"
-        },
-        {
-          "id": "mvgliv523har8",
-          "word": "referral",
-          "translation": "转介；推荐"
-        },
-        {
-          "id": "mvgliv52qssge",
-          "word": "infer",
-          "translation": "推断；推论"
-        }
-      ],
-      "review": null,
-      "learned": false,
-      "learnedAt": null
-    },
-    {
       "id": "mvguh4xck6gjy",
       "word": "efficiency",
       "phonetic": "/ɪˈfɪʃənsi/",
@@ -7735,139 +7868,6 @@
           "id": "mvgujm73hmvxn",
           "word": "renegotiate",
           "translation": "重新谈判；重新协商"
-        }
-      ],
-      "review": null,
-      "learned": false,
-      "learnedAt": null
-    },
-    {
-      "id": "mvglytpsbaljx",
-      "word": "liaison",
-      "phonetic": "/liˈeɪˌzɑn/",
-      "audio": "",
-      "meaning": "联络；联络人；协调；沟通；（非正式）暧昧关系",
-      "dateAdded": "2026-10-20T11:36:58.096Z",
-      "sentences": [
-        {
-          "id": "mvglytpthnmhs",
-          "text": "She acts as the liaison between the project team and LTA.",
-          "translation": "她担任项目团队与LTA之间的联络人。",
-          "usageNote": "act as liaison / serve as liaison（担任联络人，职场高频搭配）",
-          "dateAdded": "2026-10-20T11:36:58.096Z"
-        },
-        {
-          "id": "mvglytpt89nkc",
-          "text": "We need to liaise with the DBA before the freeze period.",
-          "translation": "冻结期前我们需要与DBA进行沟通协调。",
-          "usageNote": "liaise with sb（与某人联络、协调，动词形式）",
-          "dateAdded": "2026-10-20T11:36:58.096Z"
-        },
-        {
-          "id": "mvglytpt6e1ak",
-          "text": "Please liaise with the audit team on the access log request.",
-          "translation": "请与审计团队对接，协调访问日志的请求。",
-          "usageNote": "liaise with / liaise on（动词，新加坡政府邮件常用：please liaise with）",
-          "dateAdded": "2026-10-20T11:36:58.096Z"
-        },
-        {
-          "id": "mvglytptadi74",
-          "text": "There is a liaison meeting with the agency every Thursday.",
-          "translation": "每周四都与该机构有一次联络会议。",
-          "usageNote": "liaison meeting / liaison officer（联络会议 / 联络官）",
-          "dateAdded": "2026-10-20T11:36:58.096Z"
-        },
-        {
-          "id": "mvglytptk9eqd",
-          "text": "The liaison officer will coordinate the handover with the vendor.",
-          "translation": "联络官将与供应商协调交接事宜。",
-          "usageNote": "liaison officer（联络官，政府及大型项目中常见）",
-          "dateAdded": "2026-10-20T11:36:58.096Z"
-        }
-      ],
-      "derivedWords": [
-        {
-          "id": "mvglytptj75kh",
-          "word": "liaise",
-          "translation": "联络；协调（动词，英式和美式都常用）"
-        },
-        {
-          "id": "mvglytptbdo2n",
-          "word": "liaising",
-          "translation": "联络；协调（动名词/现在分词）"
-        },
-        {
-          "id": "mvglytpttrreo",
-          "word": "liaised",
-          "translation": "已联络的（过去式/过去分词）"
-        }
-      ],
-      "review": null,
-      "learned": false,
-      "learnedAt": null
-    },
-    {
-      "id": "mvgmo9cf1qryd",
-      "word": "scrutinize",
-      "phonetic": "/ˈskrutəˌnaɪz/",
-      "audio": "",
-      "meaning": "仔细审查；细查；严格检查；推敲",
-      "dateAdded": "2026-10-20T11:56:44.751Z",
-      "sentences": [
-        {
-          "id": "mvgmo9cfnj5xg",
-          "text": "The auditors will scrutinize every transaction in the access logs.",
-          "translation": "审计人员会仔细审查访问日志中的每一笔记录。",
-          "usageNote": "scrutinize + 名词（仔细检查某对象，常用于审计、合规、审批场景）",
-          "dateAdded": "2026-10-20T11:56:44.751Z"
-        },
-        {
-          "id": "mvgmo9cfnfthv",
-          "text": "The CAB scrutinised the rollback plan before approving the CR.",
-          "translation": "CAB在批准该CR之前，严格审查了回滚方案。",
-          "usageNote": "scrutinise / scrutinize（英式用 -ise，美式用 -ize，新加坡英语多用英式 -ise）",
-          "dateAdded": "2026-10-20T11:56:44.751Z"
-        },
-        {
-          "id": "mvgmo9cf7nu4w",
-          "text": "Every change request is subject to close scrutiny by the review board.",
-          "translation": "每一项变更请求都要接受评审委员会的严格审查。",
-          "usageNote": "close / careful / intense scrutiny（严格的审查，名词搭配）",
-          "dateAdded": "2026-10-20T11:56:44.751Z"
-        },
-        {
-          "id": "mvgmo9cftqpw0",
-          "text": "The vendor's proposal came under scrutiny after the cost overrun.",
-          "translation": "成本超支之后，供应商的提案受到了严格审视。",
-          "usageNote": "come under scrutiny（受到审视、被严格检查）",
-          "dateAdded": "2026-10-20T11:56:44.751Z"
-        }
-      ],
-      "derivedWords": [
-        {
-          "id": "mvgmo9cg598qb",
-          "word": "scrutiny",
-          "translation": "审查；细查；审视（名词）"
-        },
-        {
-          "id": "mvgmo9cgtqrl1",
-          "word": "scrutinizer",
-          "translation": "审查者；细查者（较少用）"
-        },
-        {
-          "id": "mvgmo9cg3yyqk",
-          "word": "scrutinising",
-          "translation": "审查（现在分词，英式）"
-        },
-        {
-          "id": "mvgmo9cgnh0d6",
-          "word": "scrutineer",
-          "translation": "监票员；检票员（较少用，多见于选举语境）"
-        },
-        {
-          "id": "mvgmo9cgoi2y8",
-          "word": "inscrutable",
-          "translation": "难以理解的；莫测高深的"
         }
       ],
       "review": null,
@@ -8212,81 +8212,6 @@
           "id": "mvivk9wr52x98",
           "word": "promptitude",
           "translation": "敏捷；及时（较书面）"
-        }
-      ],
-      "review": null,
-      "learned": false,
-      "learnedAt": null
-    },
-    {
-      "id": "mvjlegx4fquo9",
-      "word": "acknowledge",
-      "phonetic": "/ækˈnɑlɪdʒ/",
-      "audio": "",
-      "meaning": "承认；确认收到；致谢；公开认可",
-      "dateAdded": "2026-10-22T13:44:26.920Z",
-      "sentences": [
-        {
-          "id": "mvjlegx499a8z",
-          "text": "Please acknowledge receipt of the audit report by replying to this email.",
-          "translation": "请回复此邮件，确认已收到审计报告。",
-          "usageNote": "acknowledge receipt of sth（确认收到某物，正式邮件高频句型）",
-          "dateAdded": "2026-10-22T13:44:26.920Z"
-        },
-        {
-          "id": "mvjlegx49snut",
-          "text": "The vendor acknowledged the defect and committed to a fix in the next release.",
-          "translation": "供应商承认了这个缺陷，并承诺在下一个版本中修复。",
-          "usageNote": "acknowledge + 事实/问题（承认、认可某事属实）",
-          "dateAdded": "2026-10-22T13:44:26.920Z"
-        },
-        {
-          "id": "mvjlegx4ik4be",
-          "text": "We acknowledge that the timeline was too tight.",
-          "translation": "我们承认时间表过于紧张。",
-          "usageNote": "acknowledge that + 从句（承认……，较正式）",
-          "dateAdded": "2026-10-22T13:44:26.920Z"
-        },
-        {
-          "id": "mvjlegx4thg4k",
-          "text": "Thanks for the update; I acknowledge the request and will respond by Friday.",
-          "translation": "感谢更新，我已收到你的请求，周五前回复你。",
-          "usageNote": "acknowledge 表示\"确认已收到、已看到\"（工作沟通中常用，比 noted 更正式）",
-          "dateAdded": "2026-10-22T13:44:26.920Z"
-        },
-        {
-          "id": "mvjlegx46zy9m",
-          "text": "The team was acknowledged for its work during the PROD recovery.",
-          "translation": "团队在生产恢复期间的工作受到了表扬。",
-          "usageNote": "be acknowledged for / as（因……而受到认可，被动语态）",
-          "dateAdded": "2026-10-22T13:44:26.920Z"
-        }
-      ],
-      "derivedWords": [
-        {
-          "id": "mvjlegx48kv79",
-          "word": "acknowledgement",
-          "translation": "确认；致谢；承认（英式拼写，新加坡政府文件常用）"
-        },
-        {
-          "id": "mvjlegx4e4hys",
-          "word": "acknowledgment",
-          "translation": "确认；致谢（美式拼写）"
-        },
-        {
-          "id": "mvjlegx4hhb57",
-          "word": "acknowledged",
-          "translation": "公认的；已确认的"
-        },
-        {
-          "id": "mvjlegx4mscwy",
-          "word": "unacknowledged",
-          "translation": "未被承认的；未确认的"
-        },
-        {
-          "id": "mvjlegx47r1ay",
-          "word": "acknowledging",
-          "translation": "承认；确认（现在分词）"
         }
       ],
       "review": null,
@@ -8915,79 +8840,74 @@
       "learnedAt": null
     },
     {
-      "id": "mvjn3do9ntcfg",
-      "word": "identify",
-      "phonetic": "/aɪˈdɛntəˌfaɪ/",
+      "id": "mvjlegx4fquo9",
+      "word": "acknowledge",
+      "phonetic": "/ækˈnɑlɪdʒ/",
       "audio": "",
-      "meaning": "识别；辨认；找出；认定；确定身份",
-      "dateAdded": "2026-10-22T14:31:48.729Z",
+      "meaning": "承认；确认收到；致谢；公开认可",
+      "dateAdded": "2026-10-22T13:44:26.920Z",
       "sentences": [
         {
-          "id": "mvjn3docs07nu",
-          "text": "The team identified the root cause of the timeout within two hours.",
-          "translation": "团队在两小时内找出了超时的根本原因。",
-          "usageNote": "identify + 问题/原因/风险（找出、查明，项目和审计中的高频用法）",
-          "dateAdded": "2026-10-22T14:31:48.729Z"
+          "id": "mvjlegx499a8z",
+          "text": "Please acknowledge receipt of the audit report by replying to this email.",
+          "translation": "请回复此邮件，确认已收到审计报告。",
+          "usageNote": "acknowledge receipt of sth（确认收到某物，正式邮件高频句型）",
+          "dateAdded": "2026-10-22T13:44:26.920Z"
         },
         {
-          "id": "mvjn3doccajja",
-          "text": "Please identify any risks before the CAB meeting.",
-          "translation": "请在CAB会议前找出所有风险。",
-          "usageNote": "identify sth as sth（把某物认定为……）",
-          "dateAdded": "2026-10-22T14:31:48.729Z"
+          "id": "mvjlegx49snut",
+          "text": "The vendor acknowledged the defect and committed to a fix in the next release.",
+          "translation": "供应商承认了这个缺陷，并承诺在下一个版本中修复。",
+          "usageNote": "acknowledge + 事实/问题（承认、认可某事属实）",
+          "dateAdded": "2026-10-22T13:44:26.920Z"
         },
         {
-          "id": "mvjn3doc398q9",
-          "text": "The auditors identified the access logs as incomplete.",
-          "translation": "审计人员认定访问日志不完整。",
-          "usageNote": "identify sb/sth with sb/sth（把两者等同或联系起来，较少用）",
-          "dateAdded": "2026-10-22T14:31:48.729Z"
+          "id": "mvjlegx4ik4be",
+          "text": "We acknowledge that the timeline was too tight.",
+          "translation": "我们承认时间表过于紧张。",
+          "usageNote": "acknowledge that + 从句（承认……，较正式）",
+          "dateAdded": "2026-10-22T13:44:26.920Z"
         },
         {
-          "id": "mvjn3docu8mq8",
-          "text": "The system identifies users by their login credentials.",
-          "translation": "系统通过登录凭证识别用户。",
-          "usageNote": "identify sb by sth（通过某种特征识别某人或某物）",
-          "dateAdded": "2026-10-22T14:31:48.729Z"
+          "id": "mvjlegx4thg4k",
+          "text": "Thanks for the update; I acknowledge the request and will respond by Friday.",
+          "translation": "感谢更新，我已收到你的请求，周五前回复你。",
+          "usageNote": "acknowledge 表示\"确认已收到、已看到\"（工作沟通中常用，比 noted 更正式）",
+          "dateAdded": "2026-10-22T13:44:26.920Z"
         },
         {
-          "id": "mvjn3doc8gejy",
-          "text": "Please show your ID to be identified before entering the site.",
-          "translation": "进入现场前请出示证件以便核实身份。",
-          "usageNote": "be identified（被识别、被核实身份，被动语态）",
-          "dateAdded": "2026-10-22T14:31:48.729Z"
+          "id": "mvjlegx46zy9m",
+          "text": "The team was acknowledged for its work during the PROD recovery.",
+          "translation": "团队在生产恢复期间的工作受到了表扬。",
+          "usageNote": "be acknowledged for / as（因……而受到认可，被动语态）",
+          "dateAdded": "2026-10-22T13:44:26.920Z"
         }
       ],
       "derivedWords": [
         {
-          "id": "mvjn3docg3eqq",
-          "word": "identification",
-          "translation": "识别；身份证明；证件"
+          "id": "mvjlegx48kv79",
+          "word": "acknowledgement",
+          "translation": "确认；致谢；承认（英式拼写，新加坡政府文件常用）"
         },
         {
-          "id": "mvjn3doc8y42c",
-          "word": "identifiable",
-          "translation": "可识别的；可辨认的"
+          "id": "mvjlegx4e4hys",
+          "word": "acknowledgment",
+          "translation": "确认；致谢（美式拼写）"
         },
         {
-          "id": "mvjn3doctgjl6",
-          "word": "identifier",
-          "translation": "标识符；识别码（技术语境高频，如 user identifier）"
+          "id": "mvjlegx4hhb57",
+          "word": "acknowledged",
+          "translation": "公认的；已确认的"
         },
         {
-          "id": "mvjn3doc1bgaf",
-          "word": "identity",
-          "translation": "身份；同一性；特性"
+          "id": "mvjlegx4mscwy",
+          "word": "unacknowledged",
+          "translation": "未被承认的；未确认的"
         },
         {
-          "id": "mvjn3docohbhh",
-          "word": "unidentified",
-          "translation": "未识别的；不明的"
-        },
-        {
-          "id": "mvjn3docxdoyb",
-          "word": "misidentify",
-          "translation": "错误识别；误认"
+          "id": "mvjlegx47r1ay",
+          "word": "acknowledging",
+          "translation": "承认；确认（现在分词）"
         }
       ],
       "review": null,
@@ -9075,11 +8995,91 @@
       "learnedAt": null
     },
     {
+      "id": "mvjn3do9ntcfg",
+      "word": "identify",
+      "phonetic": "/aɪˈdɛntəˌfaɪ/",
+      "audio": "",
+      "meaning": "v. 识别；发现；确认；找出；认出；（identify with）认同；与……有关联",
+      "dateAdded": "2026-10-22T14:31:48.729Z",
+      "sentences": [
+        {
+          "id": "mvjn3docs07nu",
+          "text": "The team identified the root cause of the timeout within two hours.",
+          "translation": "团队在两小时内找出了超时的根本原因。",
+          "usageNote": "identify + 问题/原因/风险（找出、查明，项目和审计中的高频用法）",
+          "dateAdded": "2026-10-22T14:31:48.729Z"
+        },
+        {
+          "id": "mvjn3doccajja",
+          "text": "Please identify any risks before the CAB meeting.",
+          "translation": "请在CAB会议前找出所有风险。",
+          "usageNote": "identify sth as sth（把某物认定为……）",
+          "dateAdded": "2026-10-22T14:31:48.729Z"
+        },
+        {
+          "id": "mvjn3doc398q9",
+          "text": "The auditors identified the access logs as incomplete.",
+          "translation": "审计人员认定访问日志不完整。",
+          "usageNote": "identify sb/sth with sb/sth（把两者等同或联系起来，较少用）",
+          "dateAdded": "2026-10-22T14:31:48.729Z"
+        },
+        {
+          "id": "mvjn3docu8mq8",
+          "text": "The system identifies users by their login credentials.",
+          "translation": "系统通过登录凭证识别用户。",
+          "usageNote": "identify sb by sth（通过某种特征识别某人或某物）",
+          "dateAdded": "2026-10-22T14:31:48.729Z"
+        },
+        {
+          "id": "mvjn3doc8gejy",
+          "text": "Please show your ID to be identified before entering the site.",
+          "translation": "进入现场前请出示证件以便核实身份。",
+          "usageNote": "be identified（被识别、被核实身份，被动语态）",
+          "dateAdded": "2026-10-22T14:31:48.729Z"
+        }
+      ],
+      "derivedWords": [
+        {
+          "id": "mvjn3docg3eqq",
+          "word": "identification",
+          "translation": "n. 识别；身份证明；证件"
+        },
+        {
+          "id": "mvjn3doc8y42c",
+          "word": "identifiable",
+          "translation": "adj. 可识别的；可辨认的"
+        },
+        {
+          "id": "mvjn3doctgjl6",
+          "word": "identifier",
+          "translation": "标识符；识别码（技术语境高频，如 user identifier）"
+        },
+        {
+          "id": "mvjn3doc1bgaf",
+          "word": "identity",
+          "translation": "n. 身份；同一性；特性"
+        },
+        {
+          "id": "mvjn3docohbhh",
+          "word": "unidentified",
+          "translation": "未识别的；不明的"
+        },
+        {
+          "id": "mvjn3docxdoyb",
+          "word": "misidentify",
+          "translation": "错误识别；误认"
+        }
+      ],
+      "review": null,
+      "learned": false,
+      "learnedAt": null
+    },
+    {
       "id": "mvnloz6ihdm56",
       "word": "remain",
       "phonetic": "/rɪˈmeɪn/",
       "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/remain-us.mp3",
-      "meaning": "保持；仍然是；剩余；留下；仍未决定",
+      "meaning": "v. 剩下；留下；保持；仍然；逗留；n. （复数）剩余物；遗迹",
       "dateAdded": "2026-10-25T09:03:41.849Z",
       "sentences": [
         {
@@ -9171,17 +9171,17 @@
         {
           "id": "mvnloz6imc2k7",
           "word": "remainder",
-          "translation": "剩余部分；余数"
+          "translation": "n. 剩余部分；余数（the remainder of the budget 预算的其余部分）"
         },
         {
           "id": "mvnloz6i0w8i4",
           "word": "remaining",
-          "translation": "剩余的；尚存的"
+          "translation": "adj. 剩下的；其余的"
         },
         {
           "id": "mvnloz6ibtc7p",
           "word": "remains",
-          "translation": "遗迹；遗骸；剩余物（复数名词）"
+          "translation": "n. 遗迹；遗骸；剩余物（复数名词）"
         },
         {
           "id": "mvnloz6iao4ey",
@@ -10889,440 +10889,6 @@
       "learnedAt": null
     },
     {
-      "id": "mwriwinckby8h",
-      "word": "present",
-      "phonetic": "/ˈprɛzənt/",
-      "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/present-us-adjective-noun.mp3",
-      "meaning": "v. 呈现；汇报；展示；提交；介绍；颁发；adj. 在场的；出席的；目前的；n. 礼物；现在",
-      "dateAdded": "2026-11-22T07:36:21.863Z",
-      "sentences": [
-        {
-          "id": "mwriwincb59fa",
-          "text": "The vendor will present the proposal to the evaluation panel next Tuesday.",
-          "translation": "供应商下周二会向评审小组陈述标书。",
-          "usageNote": "v. present sth to sb 向某人汇报、陈述某事（标书评审、会议汇报最常用，名词 presentation）",
-          "dateAdded": "2026-11-22T07:36:21.863Z"
-        },
-        {
-          "id": "mwriwincjopz3",
-          "text": "We will present the UAT results in person at the agency's office.",
-          "translation": "我们会到客户机构的办公室当面汇报 UAT 结果。",
-          "usageNote": "v. present in person 亲自到场当面汇报（强调现场、面对面，反义 present online 线上汇报）",
-          "dateAdded": "2026-11-22T07:36:21.863Z"
-        },
-        {
-          "id": "mwriwinciutnx",
-          "text": "Please be ready to present live during the demo, as we will not use a recorded video.",
-          "translation": "请准备好在演示时现场讲解，我们不会用录好的视频。",
-          "usageNote": "v. present live 现场演示、现场讲解（live 作副词，强调不是录播）",
-          "dateAdded": "2026-11-22T07:36:21.863Z"
-        },
-        {
-          "id": "mwriwinc7bbun",
-          "text": "The project manager will present the site progress at the weekly meeting.",
-          "translation": "项目经理会在每周例会上汇报现场进度。",
-          "usageNote": "v. present sth 汇报、展示某事（present the progress/findings/results）",
-          "dateAdded": "2026-11-22T07:36:21.863Z"
-        },
-        {
-          "id": "mwriwinc232ip",
-          "text": "Each tenderer is required to present a valid business registration certificate.",
-          "translation": "每个投标方都需要出示有效的商业注册证书。",
-          "usageNote": "v. present sth 出示、提交（证件、文件，较正式，常见于标书资格要求）",
-          "dateAdded": "2026-11-22T07:36:21.863Z"
-        },
-        {
-          "id": "mwriwincbv5ht",
-          "text": "The minister presented the awards at the ceremony.",
-          "translation": "部长在典礼上颁发了奖项。",
-          "usageNote": "v. present sth to sb / present sb with sth 向某人颁发某物（present an award 颁奖）",
-          "dateAdded": "2026-11-22T07:36:21.863Z"
-        },
-        {
-          "id": "mwriwincvv6uv",
-          "text": "All team members must be present on site during the inspection.",
-          "translation": "巡检期间，所有团队成员必须在现场。",
-          "usageNote": "adj. be present on site/at the meeting 在现场/出席会议（形容词，重音在第一音节 /ˈprezənt/，这才是\"在现场\"的意思）",
-          "dateAdded": "2026-11-22T07:36:21.863Z"
-        }
-      ],
-      "derivedWords": [
-        {
-          "id": "mwriwincojsps",
-          "word": "presentation",
-          "translation": "n. 汇报；陈述；演示文稿"
-        },
-        {
-          "id": "mwriwincw9xvr",
-          "word": "presenter",
-          "translation": "n. 汇报人；演讲者；主持人"
-        },
-        {
-          "id": "mwriwincmknd8",
-          "word": "presence",
-          "translation": "n. 出席；在场；存在（on-site presence 现场驻场）"
-        }
-      ],
-      "review": null,
-      "learned": false,
-      "learnedAt": null
-    },
-    {
-      "id": "mwrj506x6vk2g",
-      "word": "tour",
-      "phonetic": "/tʊr/",
-      "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/tour-us.mp3",
-      "meaning": "n. 旅行；游览；参观；巡视；巡回演出；v. 游览；参观；巡视；巡回演出",
-      "dateAdded": "2026-11-22T07:42:57.849Z",
-      "sentences": [
-        {
-          "id": "mwrj506xphs3f",
-          "text": "The students make a video tour of the camp, visiting the bedrooms, dining halls, and sports fields.",
-          "translation": "学生们制作了一个营地参观视频，带观众看宿舍、食堂和运动场。",
-          "usageNote": "n. a video/virtual tour of sth 某地的视频/虚拟参观（a tour of + 地点，指带着看一遍）",
-          "dateAdded": "2026-11-22T07:42:57.849Z"
-        },
-        {
-          "id": "mwrj506yisjcz",
-          "text": "The agency will take us on a tour of the control centre before the UAT starts.",
-          "translation": "UAT 开始前，客户机构会带我们参观控制中心。",
-          "usageNote": "n. take sb on a tour of sth 带某人参观某处（政府机构、设施参观常用，guided tour 有人带领的参观）",
-          "dateAdded": "2026-11-22T07:42:57.849Z"
-        },
-        {
-          "id": "mwrj506yf1kxh",
-          "text": "Tenderers are invited to join a site tour of the depot on 5 December.",
-          "translation": "欢迎投标方在 12 月 5 日参加车厂的现场参观。",
-          "usageNote": "n. a site tour 现场参观（标书流程里常见，类似 site briefing 或 site visit）",
-          "dateAdded": "2026-11-22T07:42:57.849Z"
-        },
-        {
-          "id": "mwrj506yd4stp",
-          "text": "The project manager gave the visiting delegation a quick tour of the new inspection system.",
-          "translation": "项目经理带来访代表团快速参观了新的巡检系统。",
-          "usageNote": "v. give sb a tour of sth 带某人参观某物（also show sb around 带某人转转，更口语）",
-          "dateAdded": "2026-11-22T07:42:57.849Z"
-        },
-        {
-          "id": "mwrj506ysjmxf",
-          "text": "The minister toured the construction site and spoke with the workers.",
-          "translation": "部长视察了施工现场，并和工人们交谈。",
-          "usageNote": "v. tour + 地点 视察；游览（及物动词，后面直接接地点，不加 to 或 in）",
-          "dateAdded": "2026-11-22T07:42:57.849Z"
-        },
-        {
-          "id": "mwrj506yay9w2",
-          "text": "The band will tour Southeast Asia next year.",
-          "translation": "这支乐队明年将在东南亚巡回演出。",
-          "usageNote": "v. tour + 地区 巡回演出；n. a world tour 世界巡演（on tour 在巡演中）",
-          "dateAdded": "2026-11-22T07:42:57.849Z"
-        }
-      ],
-      "derivedWords": [
-        {
-          "id": "mwrj506y08r5r",
-          "word": "tourist",
-          "translation": "n. 游客"
-        },
-        {
-          "id": "mwrj506y4s65t",
-          "word": "tourism",
-          "translation": "n. 旅游业"
-        },
-        {
-          "id": "mwrj506yzgvlm",
-          "word": "detour",
-          "translation": "n. 绕道；绕行（v. 绕道）"
-        }
-      ],
-      "review": null,
-      "learned": false,
-      "learnedAt": null
-    },
-    {
-      "id": "mwrjn6f01giet",
-      "word": "dine",
-      "phonetic": "/daɪn/",
-      "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/dine-uk.mp3",
-      "meaning": "v. 用餐；进餐；（较正式）在……吃饭；宴请",
-      "dateAdded": "2026-11-22T07:57:05.723Z",
-      "sentences": [
-        {
-          "id": "mwrjn6f13z5l1",
-          "text": "The delegation dined with the agency officials after the meeting.",
-          "translation": "会议结束后，代表团与客户机构的官员共进晚餐。",
-          "usageNote": "v. dine with sb 与某人共餐（较正式，口语更常说 have dinner with sb）",
-          "dateAdded": "2026-11-22T07:57:05.723Z"
-        },
-        {
-          "id": "mwrjn6f1tr6pr",
-          "text": "We usually dine at the hotel restaurant when visiting clients overseas.",
-          "translation": "我们去海外拜访客户时，通常在酒店餐厅用餐。",
-          "usageNote": "v. dine at/in + 地点 在某处用餐（dine out 外出就餐，dine in 在店内用餐）",
-          "dateAdded": "2026-11-22T07:57:05.723Z"
-        },
-        {
-          "id": "mwrjn6f1xi0st",
-          "text": "Many customers prefer to dine in rather than take away.",
-          "translation": "许多顾客更喜欢在店内用餐，而不是外带。",
-          "usageNote": "v. dine in/out 堂食/外出就餐（新加坡餐厅常见：dine in 堂食，takeaway 外带）",
-          "dateAdded": "2026-11-22T07:57:05.723Z"
-        },
-        {
-          "id": "mwrjn6f1zw8p9",
-          "text": "The company will dine and wine the visiting delegation at a local restaurant.",
-          "translation": "公司将在本地餐厅宴请来访代表团。",
-          "usageNote": "v. wine and dine sb 盛情款待某人（商务招待常用，较固定的搭配）",
-          "dateAdded": "2026-11-22T07:57:05.723Z"
-        },
-        {
-          "id": "mwrjn6f1dcdkz",
-          "text": "The dining hall can seat up to two hundred students.",
-          "translation": "这个食堂最多能容纳两百名学生。",
-          "usageNote": "dining + 名词 用餐用的……（dining hall 食堂，dining room 餐厅，dining table 餐桌，dining 作定语）",
-          "dateAdded": "2026-11-22T07:57:05.723Z"
-        }
-      ],
-      "derivedWords": [
-        {
-          "id": "mwrjn6f1ptzce",
-          "word": "diner",
-          "translation": "n. 用餐者；（美式）小餐馆"
-        },
-        {
-          "id": "mwrjn6f1bd1b9",
-          "word": "dining",
-          "translation": "n. 用餐；adj. 用餐用的"
-        },
-        {
-          "id": "mwrjn6f1mnnet",
-          "word": "dinner",
-          "translation": "n. 晚餐；正餐"
-        }
-      ],
-      "review": null,
-      "learned": false,
-      "learnedAt": null
-    },
-    {
-      "id": "mwrkk55zkuq9q",
-      "word": "reflect on",
-      "phonetic": "/rɪˈflɛkt ɑn/",
-      "audio": "",
-      "meaning": "v. 回顾；反思；思考；考虑（reflect on sth）；（reflect badly/well on sb）给某人带来（好或坏的）影响",
-      "dateAdded": "2026-11-22T08:22:43.751Z",
-      "sentences": [
-        {
-          "id": "mwrkk55z69neu",
-          "text": "Students reflect on their personal growth with the help of a writing guide.",
-          "translation": "学生们在写作指南的帮助下回顾自己的个人成长。",
-          "usageNote": "v. reflect on sth 回顾、反思某事（reflect on + 经历/成长/表现，on 不能省）",
-          "dateAdded": "2026-11-22T08:22:43.751Z"
-        },
-        {
-          "id": "mwrkk55zowjsq",
-          "text": "After the UAT, the team will reflect on what went well and what can be improved.",
-          "translation": "UAT 结束后，团队会回顾哪些地方做得好，哪些地方可以改进。",
-          "usageNote": "v. reflect on what went well/what can be improved 复盘做得好和需改进之处（项目复盘 lessons learnt 会议常用）",
-          "dateAdded": "2026-11-22T08:22:43.751Z"
-        },
-        {
-          "id": "mwrkk55ziw44r",
-          "text": "Let's take a moment to reflect on the lessons learnt from this project.",
-          "translation": "我们花点时间回顾一下这个项目的经验教训。",
-          "usageNote": "v. take a moment to reflect on sth 花点时间回顾某事（会议总结、年终回顾常用开场）",
-          "dateAdded": "2026-11-22T08:22:43.751Z"
-        },
-        {
-          "id": "mwrkk55zog4zw",
-          "text": "The delay reflects badly on the whole team.",
-          "translation": "这次延误给整个团队带来了负面影响。",
-          "usageNote": "v. reflect badly/well on sb 对某人的声誉有坏/好影响（reflect on 的另一个意思，主语是事情，宾语是人或团队）",
-          "dateAdded": "2026-11-22T08:22:43.751Z"
-        },
-        {
-          "id": "mwrkk55zb55is",
-          "text": "Delivering on time will reflect well on us when the agency evaluates our performance.",
-          "translation": "按时交付会在客户机构评估我们的表现时给我们加分。",
-          "usageNote": "v. reflect well on sb 给某人加分、使某人声誉更好（绩效评估、客户关系场景）",
-          "dateAdded": "2026-11-22T08:22:43.751Z"
-        },
-        {
-          "id": "mwrkk55zdcgf6",
-          "text": "The mirror reflects the light from the window.",
-          "translation": "镜子反射窗户射进来的光。",
-          "usageNote": "v. reflect sth 反射（光、热、声音）；不加 on，是 reflect 的本义",
-          "dateAdded": "2026-11-22T08:22:43.751Z"
-        }
-      ],
-      "derivedWords": [
-        {
-          "id": "mwrkk55z2i5nm",
-          "word": "reflection",
-          "translation": "n. 反思；反映；倒影"
-        },
-        {
-          "id": "mwrkk55z95clq",
-          "word": "reflective",
-          "translation": "adj. 沉思的；反射的"
-        },
-        {
-          "id": "mwrkk55zj54ot",
-          "word": "reflect",
-          "translation": "v. 反射；反映；反思（reflect 单独用时常指反映，reflect on 才是反思）"
-        }
-      ],
-      "review": null,
-      "learned": false,
-      "learnedAt": null
-    },
-    {
-      "id": "mwrldtpcrmwh4",
-      "word": "appreciation",
-      "phonetic": "/əˌpriʃiˈeɪʃən/",
-      "audio": "",
-      "meaning": "n. 感谢；感激；欣赏；鉴赏；理解；认识；（价值的）增值",
-      "dateAdded": "2026-11-22T08:45:48.575Z",
-      "sentences": [
-        {
-          "id": "mwrldtpcb231w",
-          "text": "Students express appreciation for their new friends.",
-          "translation": "学生们对新朋友表达感谢。",
-          "usageNote": "n. express/show appreciation for sth 对某事表示感谢（appreciation for + 原因，比 thanks 更正式）",
-          "dateAdded": "2026-11-22T08:45:48.575Z"
-        },
-        {
-          "id": "mwrldtpccgjq4",
-          "text": "We would like to record our appreciation for the agency's support during the UAT.",
-          "translation": "我们想对客户机构在 UAT 期间的支持表示感谢。",
-          "usageNote": "n. in appreciation of sth 为感谢某事（in appreciation of your support 感谢您的支持，感谢信、致谢页常用）",
-          "dateAdded": "2026-11-22T08:45:48.575Z"
-        },
-        {
-          "id": "mwrldtpc16ib2",
-          "text": "Please accept this gift as a token of our appreciation.",
-          "translation": "请收下这份礼物，聊表我们的谢意。",
-          "usageNote": "n. a token of appreciation 聊表谢意的小礼物（token 是象征性的心意，商务送礼常用）",
-          "dateAdded": "2026-11-22T08:45:48.575Z"
-        },
-        {
-          "id": "mwrldtpc3r891",
-          "text": "Thank you for your hard work, which is greatly appreciated.",
-          "translation": "谢谢你的辛勤付出，大家非常感激。",
-          "usageNote": "v. be greatly appreciated 非常感激（appreciation 的动词形式 appreciate，邮件结尾常用）",
-          "dateAdded": "2026-11-22T08:45:48.575Z"
-        },
-        {
-          "id": "mwrldtpcdi86e",
-          "text": "The new officers have a good appreciation of how the road inspection system works.",
-          "translation": "新来的官员对巡检系统的运作方式有很好的理解。",
-          "usageNote": "n. an appreciation of sth 对某事的理解和认识（have a good appreciation of 比 understanding 更强调体会到其重要性）",
-          "dateAdded": "2026-11-22T08:45:48.575Z"
-        },
-        {
-          "id": "mwrldtpc3jl6t",
-          "text": "The value of the property has shown steady appreciation over the past five years.",
-          "translation": "这处房产的价值在过去五年稳步增值。",
-          "usageNote": "n. appreciation 增值（房产、资产价值上升，反义 depreciation 贬值，财务和折旧场景）",
-          "dateAdded": "2026-11-22T08:45:48.575Z"
-        }
-      ],
-      "derivedWords": [
-        {
-          "id": "mwrldtpceyhek",
-          "word": "appreciate",
-          "translation": "v. 感激；欣赏；理解；增值"
-        },
-        {
-          "id": "mwrldtpcs0vy1",
-          "word": "appreciative",
-          "translation": ""
-        }
-      ],
-      "review": null,
-      "learned": false,
-      "learnedAt": null
-    },
-    {
-      "id": "mwrm0rx7j2bmk",
-      "word": "facility",
-      "phonetic": "/fəˈsɪlɪti/",
-      "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/facility-us.mp3",
-      "meaning": "n. 设施；场所；机构；便利；才能；（复数）设备、厕所",
-      "dateAdded": "2026-11-22T09:03:39.355Z",
-      "sentences": [
-        {
-          "id": "mwrm0rx84q3oo",
-          "text": "The campus has excellent sports facilities, including a swimming pool and a gym.",
-          "translation": "校园里有出色的体育设施，包括游泳池和健身房。",
-          "usageNote": "n. sports/medical/research facilities 体育/医疗/科研设施（facility 单数指一个设施，facilities 指成套设施）",
-          "dateAdded": "2026-11-22T09:03:39.355Z"
-        },
-        {
-          "id": "mwrm0rx8eb12s",
-          "text": "The new maintenance facility will be built near Tuas to support the rail operations.",
-          "translation": "新的维修设施将建在大士附近，为铁路运营提供支持。",
-          "usageNote": "n. a maintenance/storage/testing facility 维修/仓储/测试设施（LTA、交通基建项目常见，指一个具体的场所）",
-          "dateAdded": "2026-11-22T09:03:39.355Z"
-        },
-        {
-          "id": "mwrm0rx8tp5gr",
-          "text": "All visitors must register at the security counter before entering the facility.",
-          "translation": "所有访客进入设施前必须在保安柜台登记。",
-          "usageNote": "n. enter/access the facility 进入设施（政府机构、数据中心的访客管理，facility 泛指受管控的场所）",
-          "dateAdded": "2026-11-22T09:03:39.355Z"
-        },
-        {
-          "id": "mwrm0rx8pzqk2",
-          "text": "The data is stored in a secure facility with 24-hour monitoring.",
-          "translation": "数据存放在有二十四小时监控的安全设施里。",
-          "usageNote": "n. a secure/data facility 安全设施/数据中心（IT 项目和合同里的数据托管条款常用）",
-          "dateAdded": "2026-11-22T09:03:39.355Z"
-        },
-        {
-          "id": "mwrm0rx8n5h6l",
-          "text": "The bank offered us a credit facility to cover the project's cash flow.",
-          "translation": "银行给我们提供了一笔信贷额度，用来支撑项目的现金流。",
-          "usageNote": "n. a credit/loan facility 信贷额度/贷款安排（金融、融资场景，指银行提供的资金安排）",
-          "dateAdded": "2026-11-22T09:03:39.355Z"
-        },
-        {
-          "id": "mwrm0rx88uky3",
-          "text": "The vendor provides a facility for users to export reports in PDF format.",
-          "translation": "供应商提供了让用户以 PDF 格式导出报告的功能。",
-          "usageNote": "n. a facility for doing sth 做某事的功能或便利（软件功能说明常用，较书面）",
-          "dateAdded": "2026-11-22T09:03:39.355Z"
-        },
-        {
-          "id": "mwrm0rx864t9t",
-          "text": "She has a remarkable facility for languages.",
-          "translation": "她有很强的语言天赋。",
-          "usageNote": "n. a facility for sth 在某方面的才能（较书面，a facility for languages/numbers）",
-          "dateAdded": "2026-11-22T09:03:39.355Z"
-        }
-      ],
-      "derivedWords": [
-        {
-          "id": "mwrm0rx86juy1",
-          "word": "facilitate",
-          "translation": "v. 促进；使便利；主持（facilitate a workshop 主持工作坊）"
-        },
-        {
-          "id": "mwrm0rx89y9ai",
-          "word": "facilitator",
-          "translation": "n. 促进者；（研讨会的）主持人"
-        },
-        {
-          "id": "mwrm0rx8bc1o3",
-          "word": "amenity",
-          "translation": "n. 便利设施（如公寓的泳池、健身房，比 facility 更偏生活舒适）"
-        }
-      ],
-      "review": null,
-      "learned": false,
-      "learnedAt": null
-    },
-    {
       "id": "mwd0zay2p6xjm",
       "word": "hence",
       "phonetic": "/hɛns/",
@@ -12328,13 +11894,6 @@
           "dateAdded": "2026-11-22T09:44:36.210Z"
         },
         {
-          "id": "mwrnhfn6w156z",
-          "text": "Inspired b",
-          "translation": "",
-          "usageNote": "",
-          "dateAdded": "2026-11-22T09:44:36.210Z"
-        },
-        {
           "id": "mx5eusuovgwnb",
           "text": "She has inspired many of today's children's and fantasy authors.",
           "translation": "她启发了许多当今的儿童文学和奇幻作家。",
@@ -12347,6 +11906,13 @@
           "translation": "这个试点项目启发了其他机构采用同一套系统。",
           "usageNote": "",
           "dateAdded": "2026-12-02T00:51:49.776Z"
+        },
+        {
+          "id": "mwrnhfn6w156z",
+          "text": "Inspired b",
+          "translation": "",
+          "usageNote": "",
+          "dateAdded": "2026-11-22T09:44:36.210Z"
         },
         {
           "id": "mx5fxtx1vq6ff",
@@ -16493,6 +16059,789 @@
       "review": null,
       "learned": false,
       "learnedAt": null
+    },
+    {
+      "id": "mwriwinckby8h",
+      "word": "present",
+      "phonetic": "/ˈprɛzənt/",
+      "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/present-us-adjective-noun.mp3",
+      "meaning": "v. 呈现；汇报；展示；提交；介绍；颁发；adj. 在场的；出席的；目前的；n. 礼物；现在",
+      "dateAdded": "2026-11-22T07:36:21.863Z",
+      "sentences": [
+        {
+          "id": "mwriwincb59fa",
+          "text": "The vendor will present the proposal to the evaluation panel next Tuesday.",
+          "translation": "供应商下周二会向评审小组陈述标书。",
+          "usageNote": "v. present sth to sb 向某人汇报、陈述某事（标书评审、会议汇报最常用，名词 presentation）",
+          "dateAdded": "2026-11-22T07:36:21.863Z"
+        },
+        {
+          "id": "mwriwincjopz3",
+          "text": "We will present the UAT results in person at the agency's office.",
+          "translation": "我们会到客户机构的办公室当面汇报 UAT 结果。",
+          "usageNote": "v. present in person 亲自到场当面汇报（强调现场、面对面，反义 present online 线上汇报）",
+          "dateAdded": "2026-11-22T07:36:21.863Z"
+        },
+        {
+          "id": "mwriwinciutnx",
+          "text": "Please be ready to present live during the demo, as we will not use a recorded video.",
+          "translation": "请准备好在演示时现场讲解，我们不会用录好的视频。",
+          "usageNote": "v. present live 现场演示、现场讲解（live 作副词，强调不是录播）",
+          "dateAdded": "2026-11-22T07:36:21.863Z"
+        },
+        {
+          "id": "mwriwinc7bbun",
+          "text": "The project manager will present the site progress at the weekly meeting.",
+          "translation": "项目经理会在每周例会上汇报现场进度。",
+          "usageNote": "v. present sth 汇报、展示某事（present the progress/findings/results）",
+          "dateAdded": "2026-11-22T07:36:21.863Z"
+        },
+        {
+          "id": "mwriwinc232ip",
+          "text": "Each tenderer is required to present a valid business registration certificate.",
+          "translation": "每个投标方都需要出示有效的商业注册证书。",
+          "usageNote": "v. present sth 出示、提交（证件、文件，较正式，常见于标书资格要求）",
+          "dateAdded": "2026-11-22T07:36:21.863Z"
+        },
+        {
+          "id": "mwriwincbv5ht",
+          "text": "The minister presented the awards at the ceremony.",
+          "translation": "部长在典礼上颁发了奖项。",
+          "usageNote": "v. present sth to sb / present sb with sth 向某人颁发某物（present an award 颁奖）",
+          "dateAdded": "2026-11-22T07:36:21.863Z"
+        },
+        {
+          "id": "mwriwincvv6uv",
+          "text": "All team members must be present on site during the inspection.",
+          "translation": "巡检期间，所有团队成员必须在现场。",
+          "usageNote": "adj. be present on site/at the meeting 在现场/出席会议（形容词，重音在第一音节 /ˈprezənt/，这才是\"在现场\"的意思）",
+          "dateAdded": "2026-11-22T07:36:21.863Z"
+        }
+      ],
+      "derivedWords": [
+        {
+          "id": "mwriwincojsps",
+          "word": "presentation",
+          "translation": "n. 汇报；陈述；演示文稿"
+        },
+        {
+          "id": "mwriwincw9xvr",
+          "word": "presenter",
+          "translation": "n. 汇报人；演讲者；主持人"
+        },
+        {
+          "id": "mwriwincmknd8",
+          "word": "presence",
+          "translation": "n. 出席；在场；存在（on-site presence 现场驻场）"
+        }
+      ],
+      "review": null,
+      "learned": false,
+      "learnedAt": null
+    },
+    {
+      "id": "mwrj506x6vk2g",
+      "word": "tour",
+      "phonetic": "/tʊr/",
+      "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/tour-us.mp3",
+      "meaning": "n. 旅行；游览；参观；巡视；巡回演出；v. 游览；参观；巡视；巡回演出",
+      "dateAdded": "2026-11-22T07:42:57.849Z",
+      "sentences": [
+        {
+          "id": "mwrj506xphs3f",
+          "text": "The students make a video tour of the camp, visiting the bedrooms, dining halls, and sports fields.",
+          "translation": "学生们制作了一个营地参观视频，带观众看宿舍、食堂和运动场。",
+          "usageNote": "n. a video/virtual tour of sth 某地的视频/虚拟参观（a tour of + 地点，指带着看一遍）",
+          "dateAdded": "2026-11-22T07:42:57.849Z"
+        },
+        {
+          "id": "mwrj506yisjcz",
+          "text": "The agency will take us on a tour of the control centre before the UAT starts.",
+          "translation": "UAT 开始前，客户机构会带我们参观控制中心。",
+          "usageNote": "n. take sb on a tour of sth 带某人参观某处（政府机构、设施参观常用，guided tour 有人带领的参观）",
+          "dateAdded": "2026-11-22T07:42:57.849Z"
+        },
+        {
+          "id": "mwrj506yf1kxh",
+          "text": "Tenderers are invited to join a site tour of the depot on 5 December.",
+          "translation": "欢迎投标方在 12 月 5 日参加车厂的现场参观。",
+          "usageNote": "n. a site tour 现场参观（标书流程里常见，类似 site briefing 或 site visit）",
+          "dateAdded": "2026-11-22T07:42:57.849Z"
+        },
+        {
+          "id": "mwrj506yd4stp",
+          "text": "The project manager gave the visiting delegation a quick tour of the new inspection system.",
+          "translation": "项目经理带来访代表团快速参观了新的巡检系统。",
+          "usageNote": "v. give sb a tour of sth 带某人参观某物（also show sb around 带某人转转，更口语）",
+          "dateAdded": "2026-11-22T07:42:57.849Z"
+        },
+        {
+          "id": "mwrj506ysjmxf",
+          "text": "The minister toured the construction site and spoke with the workers.",
+          "translation": "部长视察了施工现场，并和工人们交谈。",
+          "usageNote": "v. tour + 地点 视察；游览（及物动词，后面直接接地点，不加 to 或 in）",
+          "dateAdded": "2026-11-22T07:42:57.849Z"
+        },
+        {
+          "id": "mwrj506yay9w2",
+          "text": "The band will tour Southeast Asia next year.",
+          "translation": "这支乐队明年将在东南亚巡回演出。",
+          "usageNote": "v. tour + 地区 巡回演出；n. a world tour 世界巡演（on tour 在巡演中）",
+          "dateAdded": "2026-11-22T07:42:57.849Z"
+        }
+      ],
+      "derivedWords": [
+        {
+          "id": "mwrj506y08r5r",
+          "word": "tourist",
+          "translation": "n. 游客"
+        },
+        {
+          "id": "mwrj506y4s65t",
+          "word": "tourism",
+          "translation": "n. 旅游业"
+        },
+        {
+          "id": "mwrj506yzgvlm",
+          "word": "detour",
+          "translation": "n. 绕道；绕行（v. 绕道）"
+        }
+      ],
+      "review": null,
+      "learned": false,
+      "learnedAt": null
+    },
+    {
+      "id": "mwrjn6f01giet",
+      "word": "dine",
+      "phonetic": "/daɪn/",
+      "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/dine-uk.mp3",
+      "meaning": "v. 用餐；进餐；（较正式）在……吃饭；宴请",
+      "dateAdded": "2026-11-22T07:57:05.723Z",
+      "sentences": [
+        {
+          "id": "mwrjn6f13z5l1",
+          "text": "The delegation dined with the agency officials after the meeting.",
+          "translation": "会议结束后，代表团与客户机构的官员共进晚餐。",
+          "usageNote": "v. dine with sb 与某人共餐（较正式，口语更常说 have dinner with sb）",
+          "dateAdded": "2026-11-22T07:57:05.723Z"
+        },
+        {
+          "id": "mwrjn6f1tr6pr",
+          "text": "We usually dine at the hotel restaurant when visiting clients overseas.",
+          "translation": "我们去海外拜访客户时，通常在酒店餐厅用餐。",
+          "usageNote": "v. dine at/in + 地点 在某处用餐（dine out 外出就餐，dine in 在店内用餐）",
+          "dateAdded": "2026-11-22T07:57:05.723Z"
+        },
+        {
+          "id": "mwrjn6f1xi0st",
+          "text": "Many customers prefer to dine in rather than take away.",
+          "translation": "许多顾客更喜欢在店内用餐，而不是外带。",
+          "usageNote": "v. dine in/out 堂食/外出就餐（新加坡餐厅常见：dine in 堂食，takeaway 外带）",
+          "dateAdded": "2026-11-22T07:57:05.723Z"
+        },
+        {
+          "id": "mwrjn6f1zw8p9",
+          "text": "The company will dine and wine the visiting delegation at a local restaurant.",
+          "translation": "公司将在本地餐厅宴请来访代表团。",
+          "usageNote": "v. wine and dine sb 盛情款待某人（商务招待常用，较固定的搭配）",
+          "dateAdded": "2026-11-22T07:57:05.723Z"
+        },
+        {
+          "id": "mwrjn6f1dcdkz",
+          "text": "The dining hall can seat up to two hundred students.",
+          "translation": "这个食堂最多能容纳两百名学生。",
+          "usageNote": "dining + 名词 用餐用的……（dining hall 食堂，dining room 餐厅，dining table 餐桌，dining 作定语）",
+          "dateAdded": "2026-11-22T07:57:05.723Z"
+        }
+      ],
+      "derivedWords": [
+        {
+          "id": "mwrjn6f1ptzce",
+          "word": "diner",
+          "translation": "n. 用餐者；（美式）小餐馆"
+        },
+        {
+          "id": "mwrjn6f1bd1b9",
+          "word": "dining",
+          "translation": "n. 用餐；adj. 用餐用的"
+        },
+        {
+          "id": "mwrjn6f1mnnet",
+          "word": "dinner",
+          "translation": "n. 晚餐；正餐"
+        }
+      ],
+      "review": null,
+      "learned": false,
+      "learnedAt": null
+    },
+    {
+      "id": "mwrkk55zkuq9q",
+      "word": "reflect on",
+      "phonetic": "/rɪˈflɛkt ɑn/",
+      "audio": "",
+      "meaning": "v. 回顾；反思；思考；考虑（reflect on sth）；（reflect badly/well on sb）给某人带来（好或坏的）影响",
+      "dateAdded": "2026-11-22T08:22:43.751Z",
+      "sentences": [
+        {
+          "id": "mwrkk55z69neu",
+          "text": "Students reflect on their personal growth with the help of a writing guide.",
+          "translation": "学生们在写作指南的帮助下回顾自己的个人成长。",
+          "usageNote": "v. reflect on sth 回顾、反思某事（reflect on + 经历/成长/表现，on 不能省）",
+          "dateAdded": "2026-11-22T08:22:43.751Z"
+        },
+        {
+          "id": "mwrkk55zowjsq",
+          "text": "After the UAT, the team will reflect on what went well and what can be improved.",
+          "translation": "UAT 结束后，团队会回顾哪些地方做得好，哪些地方可以改进。",
+          "usageNote": "v. reflect on what went well/what can be improved 复盘做得好和需改进之处（项目复盘 lessons learnt 会议常用）",
+          "dateAdded": "2026-11-22T08:22:43.751Z"
+        },
+        {
+          "id": "mwrkk55ziw44r",
+          "text": "Let's take a moment to reflect on the lessons learnt from this project.",
+          "translation": "我们花点时间回顾一下这个项目的经验教训。",
+          "usageNote": "v. take a moment to reflect on sth 花点时间回顾某事（会议总结、年终回顾常用开场）",
+          "dateAdded": "2026-11-22T08:22:43.751Z"
+        },
+        {
+          "id": "mwrkk55zog4zw",
+          "text": "The delay reflects badly on the whole team.",
+          "translation": "这次延误给整个团队带来了负面影响。",
+          "usageNote": "v. reflect badly/well on sb 对某人的声誉有坏/好影响（reflect on 的另一个意思，主语是事情，宾语是人或团队）",
+          "dateAdded": "2026-11-22T08:22:43.751Z"
+        },
+        {
+          "id": "mwrkk55zb55is",
+          "text": "Delivering on time will reflect well on us when the agency evaluates our performance.",
+          "translation": "按时交付会在客户机构评估我们的表现时给我们加分。",
+          "usageNote": "v. reflect well on sb 给某人加分、使某人声誉更好（绩效评估、客户关系场景）",
+          "dateAdded": "2026-11-22T08:22:43.751Z"
+        },
+        {
+          "id": "mwrkk55zdcgf6",
+          "text": "The mirror reflects the light from the window.",
+          "translation": "镜子反射窗户射进来的光。",
+          "usageNote": "v. reflect sth 反射（光、热、声音）；不加 on，是 reflect 的本义",
+          "dateAdded": "2026-11-22T08:22:43.751Z"
+        }
+      ],
+      "derivedWords": [
+        {
+          "id": "mwrkk55z2i5nm",
+          "word": "reflection",
+          "translation": "n. 反思；反映；倒影"
+        },
+        {
+          "id": "mwrkk55z95clq",
+          "word": "reflective",
+          "translation": "adj. 沉思的；反射的"
+        },
+        {
+          "id": "mwrkk55zj54ot",
+          "word": "reflect",
+          "translation": "v. 反射；反映；反思（reflect 单独用时常指反映，reflect on 才是反思）"
+        }
+      ],
+      "review": null,
+      "learned": false,
+      "learnedAt": null
+    },
+    {
+      "id": "mwrldtpcrmwh4",
+      "word": "appreciation",
+      "phonetic": "/əˌpriʃiˈeɪʃən/",
+      "audio": "",
+      "meaning": "n. 感谢；感激；欣赏；鉴赏；理解；认识；（价值的）增值",
+      "dateAdded": "2026-11-22T08:45:48.575Z",
+      "sentences": [
+        {
+          "id": "mwrldtpcb231w",
+          "text": "Students express appreciation for their new friends.",
+          "translation": "学生们对新朋友表达感谢。",
+          "usageNote": "n. express/show appreciation for sth 对某事表示感谢（appreciation for + 原因，比 thanks 更正式）",
+          "dateAdded": "2026-11-22T08:45:48.575Z"
+        },
+        {
+          "id": "mwrldtpccgjq4",
+          "text": "We would like to record our appreciation for the agency's support during the UAT.",
+          "translation": "我们想对客户机构在 UAT 期间的支持表示感谢。",
+          "usageNote": "n. in appreciation of sth 为感谢某事（in appreciation of your support 感谢您的支持，感谢信、致谢页常用）",
+          "dateAdded": "2026-11-22T08:45:48.575Z"
+        },
+        {
+          "id": "mwrldtpc16ib2",
+          "text": "Please accept this gift as a token of our appreciation.",
+          "translation": "请收下这份礼物，聊表我们的谢意。",
+          "usageNote": "n. a token of appreciation 聊表谢意的小礼物（token 是象征性的心意，商务送礼常用）",
+          "dateAdded": "2026-11-22T08:45:48.575Z"
+        },
+        {
+          "id": "mwrldtpc3r891",
+          "text": "Thank you for your hard work, which is greatly appreciated.",
+          "translation": "谢谢你的辛勤付出，大家非常感激。",
+          "usageNote": "v. be greatly appreciated 非常感激（appreciation 的动词形式 appreciate，邮件结尾常用）",
+          "dateAdded": "2026-11-22T08:45:48.575Z"
+        },
+        {
+          "id": "mwrldtpcdi86e",
+          "text": "The new officers have a good appreciation of how the road inspection system works.",
+          "translation": "新来的官员对巡检系统的运作方式有很好的理解。",
+          "usageNote": "n. an appreciation of sth 对某事的理解和认识（have a good appreciation of 比 understanding 更强调体会到其重要性）",
+          "dateAdded": "2026-11-22T08:45:48.575Z"
+        },
+        {
+          "id": "mwrldtpc3jl6t",
+          "text": "The value of the property has shown steady appreciation over the past five years.",
+          "translation": "这处房产的价值在过去五年稳步增值。",
+          "usageNote": "n. appreciation 增值（房产、资产价值上升，反义 depreciation 贬值，财务和折旧场景）",
+          "dateAdded": "2026-11-22T08:45:48.575Z"
+        }
+      ],
+      "derivedWords": [
+        {
+          "id": "mwrldtpceyhek",
+          "word": "appreciate",
+          "translation": "v. 感激；欣赏；理解；增值"
+        },
+        {
+          "id": "mwrldtpcs0vy1",
+          "word": "appreciative",
+          "translation": ""
+        }
+      ],
+      "review": null,
+      "learned": false,
+      "learnedAt": null
+    },
+    {
+      "id": "mwrm0rx7j2bmk",
+      "word": "facility",
+      "phonetic": "/fəˈsɪlɪti/",
+      "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/facility-us.mp3",
+      "meaning": "n. 设施；场所；机构；便利；才能；（复数）设备、厕所",
+      "dateAdded": "2026-11-22T09:03:39.355Z",
+      "sentences": [
+        {
+          "id": "mwrm0rx84q3oo",
+          "text": "The campus has excellent sports facilities, including a swimming pool and a gym.",
+          "translation": "校园里有出色的体育设施，包括游泳池和健身房。",
+          "usageNote": "n. sports/medical/research facilities 体育/医疗/科研设施（facility 单数指一个设施，facilities 指成套设施）",
+          "dateAdded": "2026-11-22T09:03:39.355Z"
+        },
+        {
+          "id": "mwrm0rx8eb12s",
+          "text": "The new maintenance facility will be built near Tuas to support the rail operations.",
+          "translation": "新的维修设施将建在大士附近，为铁路运营提供支持。",
+          "usageNote": "n. a maintenance/storage/testing facility 维修/仓储/测试设施（LTA、交通基建项目常见，指一个具体的场所）",
+          "dateAdded": "2026-11-22T09:03:39.355Z"
+        },
+        {
+          "id": "mwrm0rx8tp5gr",
+          "text": "All visitors must register at the security counter before entering the facility.",
+          "translation": "所有访客进入设施前必须在保安柜台登记。",
+          "usageNote": "n. enter/access the facility 进入设施（政府机构、数据中心的访客管理，facility 泛指受管控的场所）",
+          "dateAdded": "2026-11-22T09:03:39.355Z"
+        },
+        {
+          "id": "mwrm0rx8pzqk2",
+          "text": "The data is stored in a secure facility with 24-hour monitoring.",
+          "translation": "数据存放在有二十四小时监控的安全设施里。",
+          "usageNote": "n. a secure/data facility 安全设施/数据中心（IT 项目和合同里的数据托管条款常用）",
+          "dateAdded": "2026-11-22T09:03:39.355Z"
+        },
+        {
+          "id": "mwrm0rx8n5h6l",
+          "text": "The bank offered us a credit facility to cover the project's cash flow.",
+          "translation": "银行给我们提供了一笔信贷额度，用来支撑项目的现金流。",
+          "usageNote": "n. a credit/loan facility 信贷额度/贷款安排（金融、融资场景，指银行提供的资金安排）",
+          "dateAdded": "2026-11-22T09:03:39.355Z"
+        },
+        {
+          "id": "mwrm0rx88uky3",
+          "text": "The vendor provides a facility for users to export reports in PDF format.",
+          "translation": "供应商提供了让用户以 PDF 格式导出报告的功能。",
+          "usageNote": "n. a facility for doing sth 做某事的功能或便利（软件功能说明常用，较书面）",
+          "dateAdded": "2026-11-22T09:03:39.355Z"
+        },
+        {
+          "id": "mwrm0rx864t9t",
+          "text": "She has a remarkable facility for languages.",
+          "translation": "她有很强的语言天赋。",
+          "usageNote": "n. a facility for sth 在某方面的才能（较书面，a facility for languages/numbers）",
+          "dateAdded": "2026-11-22T09:03:39.355Z"
+        }
+      ],
+      "derivedWords": [
+        {
+          "id": "mwrm0rx86juy1",
+          "word": "facilitate",
+          "translation": "v. 促进；使便利；主持（facilitate a workshop 主持工作坊）"
+        },
+        {
+          "id": "mwrm0rx89y9ai",
+          "word": "facilitator",
+          "translation": "n. 促进者；（研讨会的）主持人"
+        },
+        {
+          "id": "mwrm0rx8bc1o3",
+          "word": "amenity",
+          "translation": "n. 便利设施（如公寓的泳池、健身房，比 facility 更偏生活舒适）"
+        }
+      ],
+      "review": null,
+      "learned": false,
+      "learnedAt": null
+    },
+    {
+      "id": "mxhotdiesu0d7",
+      "word": "threaten",
+      "phonetic": "/ˈθrɛtən/",
+      "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/threaten-us.mp3",
+      "meaning": "v. 威胁；危及；扬言；（事物）有……的危险",
+      "dateAdded": "2026-12-10T15:03:53.510Z",
+      "sentences": [
+        {
+          "id": "mxhotdieqikj0",
+          "text": "It was said the Witch had threatened the life of the King's daughter.",
+          "translation": "据说女巫威胁到了国王女儿的性命。",
+          "usageNote": "threaten + 名词 = 危及；threaten sb with sth = 以……威胁某人；threaten to do = 扬言要做，或（事物）有……的危险；名词 threat /θret/，别和 treat 混淆",
+          "dateAdded": "2026-12-10T15:03:53.510Z"
+        },
+        {
+          "id": "mxhotdied1tp5",
+          "text": "If we skip regression testing, a single defect could threaten the whole go-live schedule.",
+          "translation": "如果跳过回归测试，一个缺陷就可能危及整个上线计划。",
+          "usageNote": "会议场景，提示风险；threaten + 名词 = 危及",
+          "dateAdded": "2026-12-10T15:03:53.510Z"
+        },
+        {
+          "id": "mxhotdiexkd9w",
+          "text": "Heavy rain threatens to delay the pavement inspection this week.",
+          "translation": "大雨可能会让本周的路面巡检延期。",
+          "usageNote": "会议场景；事物 + threaten to do = 有……的危险",
+          "dateAdded": "2026-12-10T15:03:53.510Z"
+        },
+        {
+          "id": "mxhotdiens53o",
+          "text": "Kindly note that any further delay in the test data may put the agreed go-live date at risk.",
+          "translation": "请注意，测试数据若再延迟，可能危及已约定的上线日期。",
+          "usageNote": "邮件场景；threaten 偏重，对客户的邮件里更常用 put … at risk、may impact 等较委婉的说法",
+          "dateAdded": "2026-12-10T15:03:53.510Z"
+        }
+      ],
+      "derivedWords": [
+        {
+          "id": "mxhotdieprrns",
+          "word": "threat",
+          "translation": "n. 威胁"
+        },
+        {
+          "id": "mxhotdif8xzk6",
+          "word": "threatening",
+          "translation": "adj. 威胁的；险恶的"
+        },
+        {
+          "id": "mxhotdifsimp9",
+          "word": "threatened",
+          "translation": "adj. 受威胁的"
+        },
+        {
+          "id": "mxhotdif3ak94",
+          "word": "endanger",
+          "translation": "v. 使陷于危险"
+        },
+        {
+          "id": "mxhotdif7nvps",
+          "word": "jeopardise",
+          "translation": "v. 危及（正式）"
+        }
+      ],
+      "review": null,
+      "learned": false,
+      "learnedAt": null
+    },
+    {
+      "id": "mxhoz2cc2k9yd",
+      "word": "command",
+      "phonetic": "/kəˈmænd/",
+      "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/command-us.mp3",
+      "meaning": "v. 命令；指挥；n. 命令；指令；（IT）命令行；掌握；控制",
+      "dateAdded": "2026-12-10T15:08:18.971Z",
+      "sentences": [
+        {
+          "id": "mxhoz2ccfnmql",
+          "text": "The King had commanded his personal magician, Wizard Suliman, to go into the Waste and deal with the Witch.",
+          "translation": "国王命令他的私人魔法师苏利曼巫师进入荒地去对付女巫。",
+          "usageNote": "command sb to do sth = 命令某人做某事，带权威，偏军事或上下级；Wizard Suliman 是同位语；工作里更常用 instruct 或 ask",
+          "dateAdded": "2026-12-10T15:08:18.971Z"
+        },
+        {
+          "id": "mxhoz2ccurepm",
+          "text": "Run this command in the terminal to restart the service.",
+          "translation": "在终端里运行这条命令来重启服务。",
+          "usageNote": "会议场景，IT 常用义；command line = 命令行；run / execute a command = 运行命令",
+          "dateAdded": "2026-12-10T15:08:18.971Z"
+        },
+        {
+          "id": "mxhoz2cc04xc4",
+          "text": "She has a good command of both English and Mandarin, so she can support the Shanghai team directly.",
+          "translation": "她英语和普通话都很好，可以直接支持上海团队。",
+          "usageNote": "会议场景；have a good command of + 语言或技能 = 掌握得很好",
+          "dateAdded": "2026-12-10T15:08:18.971Z"
+        },
+        {
+          "id": "mxhoz2ccpjuvy",
+          "text": "Kindly note that the vendor has been instructed to submit the revised report by Friday.",
+          "translation": "请注意，供应商已被告知周五前提交修订后的报告。",
+          "usageNote": "邮件场景；instruct 比 command 正式又不生硬，邮件里更常用",
+          "dateAdded": "2026-12-10T15:08:18.971Z"
+        }
+      ],
+      "derivedWords": [
+        {
+          "id": "mxhoz2ccmvhzc",
+          "word": "commander",
+          "translation": "n. 指挥官"
+        },
+        {
+          "id": "mxhoz2ccqfafm",
+          "word": "command line",
+          "translation": "n. 命令行"
+        },
+        {
+          "id": "mxhoz2cch6pyf",
+          "word": "commend",
+          "translation": "v. 称赞；表扬（形近词）"
+        },
+        {
+          "id": "mxhoz2cc5qet9",
+          "word": "demand",
+          "translation": "v./n. 要求"
+        },
+        {
+          "id": "mxhoz2ccdsb6v",
+          "word": "recommend",
+          "translation": "v. 推荐；建议"
+        },
+        {
+          "id": "mxhoz2cc1r6cz",
+          "word": "instruct",
+          "translation": "v. 指示；教导"
+        }
+      ],
+      "review": null,
+      "learned": false,
+      "learnedAt": null
+    },
+    {
+      "id": "mxj5egs9mq976",
+      "word": "subtask",
+      "phonetic": "",
+      "audio": "",
+      "meaning": "n. 子任务；分任务（把一个大任务拆分出来的更小的工作项）",
+      "dateAdded": "2026-12-11T15:35:57.560Z",
+      "sentences": [
+        {
+          "id": "mxj5egs9j6e7y",
+          "text": "I've split the migration ticket into three subtasks.",
+          "translation": "我把迁移的工单拆成了三个子任务。",
+          "usageNote": "常见于 Jira 等项目管理工具，subtask 属于一个父任务（parent task）",
+          "dateAdded": "2026-12-11T15:35:57.560Z"
+        },
+        {
+          "id": "mxj5egs9cay0k",
+          "text": "The subtask for the UAT test cases is still in progress.",
+          "translation": "UAT 测试用例的子任务还在进行中。",
+          "usageNote": "in progress = 进行中，常用于站会汇报进度",
+          "dateAdded": "2026-12-11T15:35:57.560Z"
+        },
+        {
+          "id": "mxj5egs9se8wh",
+          "text": "Please create a subtask under this ticket for the DBA review.",
+          "translation": "请在这个工单下为 DBA 评审新建一个子任务。",
+          "usageNote": "create a subtask under 后接父任务，表示「在……下面建子任务」",
+          "dateAdded": "2026-12-11T15:35:57.560Z"
+        }
+      ],
+      "derivedWords": [
+        {
+          "id": "mxj5egs9yclof",
+          "word": "sub-",
+          "translation": "pref. 子；次；下级"
+        },
+        {
+          "id": "mxj5egs9xtph6",
+          "word": "task",
+          "translation": "n. 任务"
+        },
+        {
+          "id": "mxj5egs9r1ueu",
+          "word": "parent task",
+          "translation": "n. 父任务；主任务"
+        }
+      ],
+      "review": null,
+      "learned": false,
+      "learnedAt": null
+    },
+    {
+      "id": "mxn4j7d6m87eh",
+      "word": "scheme",
+      "phonetic": "/skim/",
+      "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/scheme-us.mp3",
+      "meaning": "n. 计划；方案；体系（官方或制度性的）；配色方案；阴谋，诡计；v. 密谋；策划",
+      "dateAdded": "2026-12-14T10:22:43.722Z",
+      "sentences": [
+        {
+          "id": "mxn4j7d6ajkoc",
+          "text": "The government introduced a new scheme to support small businesses.",
+          "translation": "政府推出了一项扶持小企业的新计划。",
+          "usageNote": "中性义：常指官方或有组织的项目，前面多搭配 government、pension、incentive 等词",
+          "dateAdded": "2026-12-14T10:22:43.722Z"
+        },
+        {
+          "id": "mxn4j7d6muil5",
+          "text": "Under the Vehicle Quota Scheme, car buyers must bid for a Certificate of Entitlement.",
+          "translation": "在车辆配额计划下，购车者必须竞标拥车证。",
+          "usageNote": "新加坡 LTA 相关文件中常见，scheme 作为政策或制度名称的一部分",
+          "dateAdded": "2026-12-14T10:22:43.722Z"
+        },
+        {
+          "id": "mxn4j7d61mwhg",
+          "text": "He was caught running a scheme to cheat the system.",
+          "translation": "他因策划骗局钻制度空子而被抓。",
+          "usageNote": "贬义：a scheme to do sth = 做某事的阴谋，常与 cheat、fraud、secret 搭配",
+          "dateAdded": "2026-12-14T10:22:43.722Z"
+        },
+        {
+          "id": "mxn4j7d6zy5vj",
+          "text": "They schemed to take over the company.",
+          "translation": "他们密谋接管这家公司。",
+          "usageNote": "作动词表示「密谋」，多为贬义，常接 to do 或 against sb",
+          "dateAdded": "2026-12-14T10:22:43.722Z"
+        }
+      ],
+      "derivedWords": [
+        {
+          "id": "mxn4j7d64s5jn",
+          "word": "schemer",
+          "translation": "n. 阴谋家；策划者"
+        },
+        {
+          "id": "mxn4j7d6gkgqn",
+          "word": "scheming",
+          "translation": "adj. 诡计多端的"
+        }
+      ],
+      "review": null,
+      "learned": false,
+      "learnedAt": null
+    },
+    {
+      "id": "mxnfs7m3576m8",
+      "word": "frontend",
+      "phonetic": "",
+      "audio": "",
+      "meaning": "n. 前端（用户直接看到和操作的界面部分）；adj. 前端的",
+      "dateAdded": "2026-12-14T15:37:39.722Z",
+      "sentences": [
+        {
+          "id": "mxnfs7m3bvp9c",
+          "text": "The frontend is built with Angular.",
+          "translation": "前端是用 Angular 开发的。",
+          "usageNote": "前端负责页面展示和用户交互，常见技术有 HTML、CSS、JavaScript、Angular、React",
+          "dateAdded": "2026-12-14T15:37:39.722Z"
+        },
+        {
+          "id": "mxnfs7m3z2qx6",
+          "text": "The frontend sends a request to the backend when the user clicks Submit.",
+          "translation": "用户点击提交时，前端会向后端发送请求。",
+          "usageNote": "send a request to 后接接收方，表示「向……发请求」",
+          "dateAdded": "2026-12-14T15:37:39.722Z"
+        },
+        {
+          "id": "mxnfs7m3voohc",
+          "text": "We found a bug on the frontend, not in the API.",
+          "translation": "我们发现的是前端的 bug，不是接口的问题。",
+          "usageNote": "on the frontend 表示「在前端这一侧」，与 in the API、on the backend 对应",
+          "dateAdded": "2026-12-14T15:37:39.722Z"
+        }
+      ],
+      "derivedWords": [
+        {
+          "id": "mxnfs7m39oxun",
+          "word": "front-end developer",
+          "translation": "n. 前端开发工程师"
+        },
+        {
+          "id": "mxnfs7m3zol0k",
+          "word": "UI",
+          "translation": "n. 用户界面（user interface）"
+        }
+      ],
+      "review": null,
+      "learned": false,
+      "learnedAt": null
+    },
+    {
+      "id": "mxo9sk50hqv3u",
+      "word": "submit",
+      "phonetic": "/səbˈmɪt/",
+      "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/submit-us.mp3",
+      "meaning": "v. 提交；递交；呈交；服从，屈服；n. （按钮）提交",
+      "dateAdded": "2026-12-15T05:37:44.436Z",
+      "sentences": [
+        {
+          "id": "mxo9sk503yr3c",
+          "text": "Please submit the form before Friday.",
+          "translation": "请在周五之前提交表格。",
+          "usageNote": "submit sth to sb / to 机构：向某人或某机构提交，常用于文件、申请、报告",
+          "dateAdded": "2026-12-15T05:37:44.436Z"
+        },
+        {
+          "id": "mxo9sk50nhvth",
+          "text": "The user clicks Submit and the frontend sends the data to the backend.",
+          "translation": "用户点击提交后，前端把数据发送给后端。",
+          "usageNote": "在界面里 Submit 是按钮名称，首字母常大写",
+          "dateAdded": "2026-12-15T05:37:44.436Z"
+        },
+        {
+          "id": "mxo9sk5005udv",
+          "text": "We submitted the UAT sign-off request to LTA yesterday.",
+          "translation": "我们昨天向 LTA 提交了 UAT 签核申请。",
+          "usageNote": "submit a request for approval = 提交审批申请，过去式和过去分词是 submitted",
+          "dateAdded": "2026-12-15T05:37:44.436Z"
+        },
+        {
+          "id": "mxo9sk504vdur",
+          "text": "He refused to submit to their demands.",
+          "translation": "他拒绝屈服于他们的要求。",
+          "usageNote": "submit to 后接名词，表示「屈服于、服从」，与「提交」是不同的用法",
+          "dateAdded": "2026-12-15T05:37:44.436Z"
+        }
+      ],
+      "derivedWords": [
+        {
+          "id": "mxo9sk50ej3ai",
+          "word": "submission",
+          "translation": "n. 提交；提交的材料；服从"
+        },
+        {
+          "id": "mxo9sk509moh6",
+          "word": "submitter",
+          "translation": "n. 提交者"
+        },
+        {
+          "id": "mxo9sk50j2uke",
+          "word": "resubmit",
+          "translation": "v. 重新提交"
+        }
+      ],
+      "review": null,
+      "learned": false,
+      "learnedAt": null
     }
   ],
   "tombstones": {
@@ -16514,12 +16863,12 @@
     "mroaox5jv6hbp": "2026-10-22T04:10:48.018Z",
     "mrj3crarpw29v": "2026-10-22T04:11:40.339Z",
     "mvnlkrt0nika7": "2026-10-25T09:02:45.822Z",
-    "mwrit08uxkkoc": "2026-11-22T07:36:07.292Z",
     "mvgufs2yc9hf4": "2026-11-20T05:56:49.763Z",
     "mwrnchy5d8ddi": "2026-11-22T09:40:55.220Z",
     "mx3zzpasro73d": "2026-12-01T01:10:07.185Z",
     "mxa9wxtk1zgfz": "2026-12-05T10:34:07.450Z",
     "mxa8v3q6v7dav": "2026-12-05T10:41:40.097Z",
-    "mxbopjyrf8r5d": "2026-12-06T10:21:11.678Z"
+    "mxbopjyrf8r5d": "2026-12-06T10:21:11.678Z",
+    "mwrit08uxkkoc": "2026-11-22T07:36:07.292Z"
   }
 }
